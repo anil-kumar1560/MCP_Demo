@@ -1,0 +1,895 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]:
+          - generic [ref=e12]:
+            - img
+        - link "YouTube Home" [ref=e14] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e19]:
+            - img
+        - button "Skip navigation" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: Skip navigation
+      - generic [ref=e28]:
+        - search [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - combobox "Search" [expanded] [ref=e33]: krishnaik channel
+              - button "Clear search query" [ref=e111] [cursor=pointer]:
+                - generic [ref=e114]:
+                  - img
+            - button "Search" [ref=e34] [cursor=pointer]:
+              - generic [ref=e37]:
+                - img
+        - generic [ref=e39]:
+          - button "Search with your voice" [ref=e41] [cursor=pointer]:
+            - generic [ref=e118]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e50]:
+        - button "Settings" [ref=e55] [cursor=pointer]:
+          - generic [ref=e58]:
+            - img
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Dkrishnaik%252Bchannel&hl=en&ec=65620
+          - generic [ref=e119]:
+            - img
+          - generic [ref=e66]: Sign in
+  - navigation [ref=e70]:
+    - generic [ref=e71]:
+      - link "Home" [ref=e73] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e120]:
+          - img
+        - generic [ref=e77]: Home
+      - link "Shorts" [ref=e79] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e82]:
+          - img
+        - generic [ref=e83]: Shorts
+      - link "Subscriptions" [ref=e85] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e88]:
+          - img
+        - generic [ref=e89]: Subscriptions
+      - link "You" [ref=e91] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e94]:
+          - img
+        - generic [ref=e95]: You
+  - generic [ref=e96]:
+    - text: •
+    - main [ref=e121]:
+      - generic [ref=e122]:
+        - generic [ref=e124]:
+          - tablist [ref=e129]:
+            - tab "All" [selected] [ref=e133] [cursor=pointer]:
+              - generic [ref=e135]: All
+            - tab "Shorts" [ref=e142] [cursor=pointer]:
+              - generic [ref=e144]: Shorts
+            - tab "Unwatched" [ref=e151] [cursor=pointer]:
+              - generic [ref=e153]: Unwatched
+            - tab "Watched" [ref=e160] [cursor=pointer]:
+              - generic [ref=e162]: Watched
+            - tab "Videos" [ref=e169] [cursor=pointer]:
+              - generic [ref=e171]: Videos
+            - tab "Recently uploaded" [ref=e178] [cursor=pointer]:
+              - generic [ref=e180]: Recently uploaded
+            - tab "Live" [ref=e187] [cursor=pointer]:
+              - generic [ref=e189]: Live
+          - generic [ref=e194]:
+            - button "Search filters" [ref=e196] [cursor=pointer]:
+              - generic [ref=e197]: Filters
+            - tooltip "tooltip"
+        - generic [ref=e206]:
+          - generic [ref=e208]:
+            - generic [ref=e210]:
+              - text: Showing results for
+              - link "krish naik channel" [ref=e211] [cursor=pointer]:
+                - /url: /results?search_query=krish+naik+channel
+                - generic [ref=e212]: krish naik channel
+              - text: Search instead for
+              - link "krishnaik channel" [ref=e213] [cursor=pointer]:
+                - /url: /results?search_query=krishnaik+channel&sp=QgIIAQ%253D%253D
+            - generic [ref=e218]:
+              - img [ref=e224]
+              - generic [ref=e226] [cursor=pointer]:
+                - generic [ref=e227]:
+                  - link "AI-Native ERP Software" [ref=e230]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CRqVs_pITasWnIIWK7L4Po9m-wQ_5tr2YhwHOq7rT1xWwkB8QASAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYuAoes_qAMEyAMKqgSfAk_QHqbna5fpqPlfRko0-yqkzP1Fqte4U7zVwsj7IBMoxLdvOOkvQVW8t2JK920-VnqAZBNJScwMu-6gvc702zV44ONfkLI6aGvts0rwZ-8o4drl1vWEu1XIhhqT_LvNIb9oLo8ZKIoLbvwtc1XZ84GbZqlb5SrLEz706gr9j6aBwcbNDxL53n2MqkF9bo0b9Rxwz30-vedXK0xIXGt7URFHC0G-fufja4_QpfSON11hIZibjR0uzJAJ6QwJxa9AFNH9ZhkBgN9QvxbrP1a_3AJzzlWvxcAkvYqENt0_c4wEX34cCUWYjLGoB_KRcJT81C8X6cEchTMQhAU3MBg8loFgq1I8KgglNuP_3sImG6VtVR1NZsZF25YFaixhN0kniAXEgqTEWJIFCAgTeKelvOIaoAZugAeLuPHKGpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgktaHR0cHM6Ly93d3cucmlsbGV0LmNvbS9wbGF0Zm9ybS9haS1uYXRpdmUtZXJwsQl9qsuIFeKkUsgJAMgJigKYCwG6C0EIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDCXZpYXRsemFhYdALEtIMAhAB2gwmCgsQwNS0uOrn3cffARICAQMaDRjEgqTEWCCJ7ZuU5gVAAUoCEB-aDQESqg0CVVPIDQHSDcUDaHR0cHM6Ly93d3cucmlsbGV0LmNvbS9wbGF0Zm9ybS9haS1uYXRpdmUtZXJwP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09c2lhJnV0bV9jYW1wYWlnbj1kZW1hbmRnZW4maHN0a19jcmVhdGl2ZT04MDU4NzUyMzczNTMmaHN0a19jYW1wYWlnbj0yMzc2NTUxNjYxMiZoc3RrX25ldHdvcms9Z29vZ2xlQWRzJnV0bV90ZXJtPSZ1dG1fY2FtcGFpZ249JTVCRGVtYW5kK0dlbiU1RCtIeXBlKyUyQitQcm9kdWN0K0RlbW8mdXRtX3NvdXJjZT1hZHdvcmRzJnV0bV9tZWRpdW09cHBjJmhzYV9hY2M9MzM0NDY2NjQzMSZoc2FfY2FtPTIzNzY1NTE2NjEyJmhzYV9ncnA9MTk5MjIxNTA3NzIxJmhzYV9hZD04MDU4NzUyMzczNTMmaHNhX3NyYz0maHNhX3RndD0maHNhX2t3PSZoc2FfbXQ9JmhzYV9uZXQ9YWR3b3JkcyZoc2FfdmVyPTMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNzY1NTE2NjEyuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxYIAxgBIAEoATABOAFAAUgBUAFYAWACoBcBqRewyo8Zku_tSboXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYASAAEgJvNPD_BwE&num=1&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&sig=AOD64_22yShbVAG2IknAZ2hYvxdxetWVbA&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - link "The only AI-native ERP built for modern finance teams. Stay audit-ready with Rillet." [ref=e233]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CRqVs_pITasWnIIWK7L4Po9m-wQ_5tr2YhwHOq7rT1xWwkB8QASAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAYuAoes_qAMEyAMKqgSfAk_QHqbna5fpqPlfRko0-yqkzP1Fqte4U7zVwsj7IBMoxLdvOOkvQVW8t2JK920-VnqAZBNJScwMu-6gvc702zV44ONfkLI6aGvts0rwZ-8o4drl1vWEu1XIhhqT_LvNIb9oLo8ZKIoLbvwtc1XZ84GbZqlb5SrLEz706gr9j6aBwcbNDxL53n2MqkF9bo0b9Rxwz30-vedXK0xIXGt7URFHC0G-fufja4_QpfSON11hIZibjR0uzJAJ6QwJxa9AFNH9ZhkBgN9QvxbrP1a_3AJzzlWvxcAkvYqENt0_c4wEX34cCUWYjLGoB_KRcJT81C8X6cEchTMQhAU3MBg8loFgq1I8KgglNuP_3sImG6VtVR1NZsZF25YFaixhN0kniAXEgqTEWJIFCAgTeKelvOIaoAZugAeLuPHKGpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgktaHR0cHM6Ly93d3cucmlsbGV0LmNvbS9wbGF0Zm9ybS9haS1uYXRpdmUtZXJwsQl9qsuIFeKkUsgJAMgJigKYCwG6C0EIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDCXZpYXRsemFhYdALEtIMAhAB2gwmCgsQwNS0uOrn3cffARICAQMaDRjEgqTEWCCJ7ZuU5gVAAUoCEB-aDQESqg0CVVPIDQHSDcUDaHR0cHM6Ly93d3cucmlsbGV0LmNvbS9wbGF0Zm9ybS9haS1uYXRpdmUtZXJwP3V0bV9zb3VyY2U9Z29vZ2xlJnV0bV9tZWRpdW09c2lhJnV0bV9jYW1wYWlnbj1kZW1hbmRnZW4maHN0a19jcmVhdGl2ZT04MDU4NzUyMzczNTMmaHN0a19jYW1wYWlnbj0yMzc2NTUxNjYxMiZoc3RrX25ldHdvcms9Z29vZ2xlQWRzJnV0bV90ZXJtPSZ1dG1fY2FtcGFpZ249JTVCRGVtYW5kK0dlbiU1RCtIeXBlKyUyQitQcm9kdWN0K0RlbW8mdXRtX3NvdXJjZT1hZHdvcmRzJnV0bV9tZWRpdW09cHBjJmhzYV9hY2M9MzM0NDY2NjQzMSZoc2FfY2FtPTIzNzY1NTE2NjEyJmhzYV9ncnA9MTk5MjIxNTA3NzIxJmhzYV9hZD04MDU4NzUyMzczNTMmaHNhX3NyYz0maHNhX3RndD0maHNhX2t3PSZoc2FfbXQ9JmhzYV9uZXQ9YWR3b3JkcyZoc2FfdmVyPTMmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNzY1NTE2NjEyuBP___________8BiBQCsBQDwBWBgIBA0BUB2BUB4hYCCAGAFwGKFxYIAxgBIAEoATABOAFAAUgBUAFYAWACoBcBqRewyo8Zku_tSboXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYASAAEgJvNPD_BwE&num=1&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&sig=AOD64_22yShbVAG2IknAZ2hYvxdxetWVbA&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e234]:
+                    - generic [ref=e236]:
+                      - generic [ref=e237]: Sponsored
+                      - text: ·
+                    - generic [ref=e239]: Rillet
+                - button "My Ad Center" [ref=e242]:
+                  - generic [ref=e246]:
+                    - img
+            - generic [ref=e251]:
+              - link [ref=e253] [cursor=pointer]:
+                - /url: /@krishnaik06
+              - generic [ref=e256]:
+                - link "Krish Naik Verified @krishnaik06•1.42M subscribers I am the Founder of KrishAI Technologies Private Limited and my experience is pioneering in machine learning, deep learning, ..." [ref=e257] [cursor=pointer]:
+                  - /url: /@krishnaik06
+                  - generic [ref=e258]:
+                    - generic [ref=e259]:
+                      - generic [ref=e262]: Krish Naik
+                      - img "Verified" [ref=e267]
+                    - generic [ref=e269]: "@krishnaik06•1.42M subscribers"
+                    - generic [ref=e270]: I am the Founder of KrishAI Technologies Private Limited and my experience is pioneering in machine learning, deep learning, ...
+                - link "Subscribe" [ref=e275] [cursor=pointer]:
+                  - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Dkrishnaik%252Bchannel%26continue_action%3DQUFFLUhqa29ZU1dYcjVJQ1FfODF1OWxlTFI5U0lRRV9DZ3xBQ3Jtc0tsUnViRHdqdVNoczhvMk9SYV9qbWxMeENFczlQVjdoZkhVdGpxcXBkZmNWWWFZR1dDdkt2X3d1cFFpRmlObHM4cl8tTHZWdnhTelVJVmFHRElpNWlNNkFhUmZ2UXdPVXdtR0NldGRfblR0cTBzclVEUUdmOWpPSVU2QmRlUFFjODd1UXFHckZIMWo4b3U5MHNfbnNpeFZ6NHVYUVVaZVVYdkE1QlFINjVTZTBBalhFQjZhN0VXOTU4dTFOcUNPLTNUNjNYbzQ&hl=en
+                  - generic [ref=e276]: Subscribe
+            - generic [ref=e281]:
+              - link [ref=e283] [cursor=pointer]:
+                - /url: /@krishnaikhindi
+              - generic [ref=e286]:
+                - link "Krish Naik Hindi @krishnaikhindi•175K subscribers In this channel you will be seeing data science and other tech related content in hindi language. Subscribe and Support the ..." [ref=e287] [cursor=pointer]:
+                  - /url: /@krishnaikhindi
+                  - generic [ref=e288]:
+                    - generic [ref=e292]: Krish Naik Hindi
+                    - generic [ref=e293]: "@krishnaikhindi•175K subscribers"
+                    - generic [ref=e294]: In this channel you will be seeing data science and other tech related content in hindi language. Subscribe and Support the ...
+                - link "Subscribe" [ref=e299] [cursor=pointer]:
+                  - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Dkrishnaik%252Bchannel%26continue_action%3DQUFFLUhqa3B1Y2drVi1Ebl8tZm5BVnZPSU0zSjVOYU9MZ3xBQ3Jtc0ttaWYyUlluYUZCY2F3WjdFbkg4bGxoVTdUdWxQWXdYZHJMNk5idUVBRENxeXFab2oyYWIxMk5RaVE4ckVYcmlkY1VueXlKa1lBVDEzbnViV18tR01ueUpScGROVjY2SXJUcWRRT21HTnFBUzRWUlhKVVlGUU5CUGYxdFhoNHNWVzgwbHZuSEkzeUVTYm5SV3dxblpZYkZtVEpiRHFqMWlROWI2SkFaXzZrSmlybWFPYjRyb3ZqS3pveWdOTUxaT2VkUzFJRzM&hl=en
+                  - generic [ref=e300]: Subscribe
+          - generic [ref=e310]:
+            - img [ref=e316]
+            - generic [ref=e318] [cursor=pointer]:
+              - generic [ref=e319]:
+                - link "Krish Naik | Chief AI Engineer | Udemy" [ref=e322]:
+                  - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwjT2-ztktOUAxX_UkcBHR8BC84YACICCAEQABoCcXU&co=1&ase=2&gclid=EAIaIQobChMI09vs7ZLTlAMV_1JHAR0fAQvOEAEYASAAEgLmXPD_BwE&num=1&cid=CAASuwHkaD-lwsFiAHYVK-epY9-JVSQPEXJ6QCsk8qVAUqeV7US9dGDQwjH65GwYcHUhdTMCkqW4dfReEX7HbWOPGRSUtWwfqeVBQWNtKLugQVu14aoZF8La6ah9j2SnS_zoeSxICfn2bZ1vZTXECAkdoSZb_-Pe-BmbtkqUoOqEdWXloJ4d-8Wu6GnhoE8V3OqX1xEbIm-uzUpv-QaNqip-hCTMGrZRr4-KpjKXmslmVaZiXsMX1PWTkCyZb5xe&cce=2&category=acrcp_v1_32&sig=AOD64_1AUGnN9QiY6e1LrahySJwc5Lo-lw&adurl=https://www.udemy.com/user/krish-naik/%3Futm_campaign%3DSearch_Keyword_Gamma_NonP_la.EN_cc.US%26utm_source%3Dgoogle%26utm_medium%3Dpaid-search%26portfolio%3DUSA%26utm_audience%3Dmx%26utm_tactic%3Dnb%26utm_term%3D_._ag_165123034732_._ad_693775141679_._kw_%26utm_content%3Ds%26funnel%3D%26test%3D%26gad_source%3D2%26gad_campaignid%3D21096554129&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=0
+                - link "Krish Naik is a Udemy instructor with educational courses available for enrollment. Check out the latest courses taught by Krish Naik" [ref=e325]:
+                  - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwjT2-ztktOUAxX_UkcBHR8BC84YACICCAEQABoCcXU&co=1&ase=2&gclid=EAIaIQobChMI09vs7ZLTlAMV_1JHAR0fAQvOEAEYASAAEgLmXPD_BwE&num=1&cid=CAASuwHkaD-lwsFiAHYVK-epY9-JVSQPEXJ6QCsk8qVAUqeV7US9dGDQwjH65GwYcHUhdTMCkqW4dfReEX7HbWOPGRSUtWwfqeVBQWNtKLugQVu14aoZF8La6ah9j2SnS_zoeSxICfn2bZ1vZTXECAkdoSZb_-Pe-BmbtkqUoOqEdWXloJ4d-8Wu6GnhoE8V3OqX1xEbIm-uzUpv-QaNqip-hCTMGrZRr4-KpjKXmslmVaZiXsMX1PWTkCyZb5xe&cce=2&category=acrcp_v1_32&sig=AOD64_1AUGnN9QiY6e1LrahySJwc5Lo-lw&adurl=https://www.udemy.com/user/krish-naik/%3Futm_campaign%3DSearch_Keyword_Gamma_NonP_la.EN_cc.US%26utm_source%3Dgoogle%26utm_medium%3Dpaid-search%26portfolio%3DUSA%26utm_audience%3Dmx%26utm_tactic%3Dnb%26utm_term%3D_._ag_165123034732_._ad_693775141679_._kw_%26utm_content%3Ds%26funnel%3D%26test%3D%26gad_source%3D2%26gad_campaignid%3D21096554129&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=7
+                - generic [ref=e326]:
+                  - generic [ref=e328]:
+                    - generic [ref=e329]: Sponsored
+                    - text: ·
+                  - generic [ref=e331]: https://www.udemy.com/
+              - button "My Ad Center" [ref=e334]:
+                - generic [ref=e338]:
+                  - img
+          - generic [ref=e343]:
+            - generic [ref=e345] [cursor=pointer]:
+              - link [ref=e346]:
+                - /url: /watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB
+                - generic [ref=e358]: 58 lessons
+              - generic [ref=e361]:
+                - heading "Complete Python Playlist" [level=3] [ref=e362]:
+                  - link "Complete Python Playlist" [ref=e363]:
+                    - /url: /watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB
+                - generic [ref=e365]:
+                  - group [ref=e366]:
+                    - link "Krish Naik" [ref=e369]:
+                      - /url: /@krishnaik06
+                      - text: Krish Naik
+                      - img [ref=e372]
+                    - generic [ref=e373]: •
+                    - link "Course" [ref=e376]:
+                      - /url: /@krishnaik06
+                  - group [ref=e377]
+                  - group [ref=e378]:
+                    - link "Complete Road Map To Be Expert In Python- Follow My Way · 29:11" [ref=e380]:
+                      - /url: /watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB
+                  - group [ref=e381]:
+                    - link "Tutorial 1- Anaconda Installation and Python Basics · 19:05" [ref=e383]:
+                      - /url: /watch?v=7S865QCGL74&list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB
+                  - group [ref=e384]
+                  - group [ref=e385]:
+                    - link "View full course" [ref=e388]:
+                      - /url: /playlist?list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB
+            - generic [ref=e389]:
+              - generic [ref=e392]:
+                - img [ref=e394]
+                - heading "Shorts" [level=2] [ref=e397]
+              - generic [ref=e399]:
+                - generic [ref=e402]:
+                  - link [ref=e403] [cursor=pointer]:
+                    - /url: /shorts/iQes2Q-ml2c
+                  - generic [ref=e407] [cursor=pointer]:
+                    - link "Just Change Your Approach" [ref=e408]:
+                      - /url: /shorts/iQes2Q-ml2c
+                    - generic [ref=e409]: 115K views
+                  - button "More actions" [ref=e411] [cursor=pointer]:
+                    - generic [ref=e415]:
+                      - img
+                - generic [ref=e421]:
+                  - link [ref=e422] [cursor=pointer]:
+                    - /url: /shorts/buX06pnB2GQ
+                  - generic [ref=e426] [cursor=pointer]:
+                    - link "Reinforcement Learning Live Example With My Baby 👶👶👶" [ref=e427]:
+                      - /url: /shorts/buX06pnB2GQ
+                    - generic [ref=e428]: 203K views
+                  - button "More actions" [ref=e430] [cursor=pointer]:
+                    - generic [ref=e434]:
+                      - img
+                - generic [ref=e440]:
+                  - link [ref=e441] [cursor=pointer]:
+                    - /url: /shorts/uXEg8TF-2ZA
+                  - generic [ref=e445] [cursor=pointer]:
+                    - 'link "Biral Video- Too Much Automation #shorts" [ref=e446]':
+                      - /url: /shorts/uXEg8TF-2ZA
+                    - generic [ref=e447]: 77K views
+                  - button "More actions" [ref=e449] [cursor=pointer]:
+                    - generic [ref=e453]:
+                      - img
+                - generic [ref=e459]:
+                  - link [ref=e460] [cursor=pointer]:
+                    - /url: /shorts/K7BpO0xUvYY
+                  - generic [ref=e464] [cursor=pointer]:
+                    - 'link "These Robots Are Really Smart|Museum Of the Future|Dubai #shorts" [ref=e465]':
+                      - /url: /shorts/K7BpO0xUvYY
+                    - generic [ref=e466]: 42K views
+                  - button "More actions" [ref=e468] [cursor=pointer]:
+                    - generic [ref=e472]:
+                      - img
+                - generic [ref=e478]:
+                  - link [ref=e479] [cursor=pointer]:
+                    - /url: /shorts/C4JyyCdbagk
+                  - generic [ref=e483] [cursor=pointer]:
+                    - 'link "From mechanical ⚙️ ➡️ To Data Science👨‍💻 @krishnaik06 #technology #informationtechnology #success" [ref=e484]':
+                      - /url: /shorts/C4JyyCdbagk
+                    - generic [ref=e485]: 30K views
+                  - button "More actions" [ref=e487] [cursor=pointer]:
+                    - generic [ref=e491]:
+                      - img
+            - generic [ref=e503] [cursor=pointer]:
+              - link [ref=e504]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CMnOV_pITasWnIIWK7L4Po9m-wQ_xyJPnhgGzseyz5hVkEAIgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHr_e3iAagDBMgDCqoEwQJP0B6m52uX6aj5X0ZKNPsqpMz9RarXuFO81cLI-yATKMS3bzjpL0FVvLdiSvdtPlZ6gGQTSUnMDLvuoL3O9Ns1eODjX5CyOmhr7bNK8GfvKOHa5db1hLtVyIYak_y7zSG_aC6PGSiKC278LXNV2fOBm2apW-UqyxM-9OoK_Y-mgcHGzQ8S-d59jKpBfW6NG_UccM99Pr3nVytMSFxre1ERRwtBvn7n42uP0KX0jjddYSGYm40dLsyQCekMCcWvQBTR_WYZAYDfUL8W6z9Wv9wCc85Vr8XAJL2KhDbdP1imBF96HAlxuYXerBXxPZchFs7yHP97gvvq-IBNtqWNwvVTS4_kn0bnxoHKrqpyJCCpy38Jfp_5kDZf3UzYN2lfpWEtr4mWUKUGS4i2RhR3ci5BxR61UFwPPdY-aCGKKTD8-jyIBaro9NZYkgUICBN40ou2nQKgBqEBgAf9gZKdApAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLZUZZMzNOQmNmaW-oCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgkqaHR0cHM6Ly93d3cueGZpbml0eS5jb20vbGVhcm4vZGVhbHMvb2ZmZXJzsQnPBpdL03gZosgJF8gJjwHICcIBugtBCAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAgW6Awl2aWF0bHphYWHQCxLgCwGiDDNiFAoSY29tLmNvbWNhc3QuY2ltLngyahYKFGNvbS54ZmluaXR5LmNsb3VkdHZyeACIAQDSDAIQAdoMJQoKENDbvszXj_GVMxICAQMaDRiq6PTWWCCa-faK4AVAAUoCEB-aDQESqg0CVVPIDQHSDc4EaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL044NjY3LjM5ODAxNzVJTl9IT1VTRV9DTVNURFYzL0IzNDc0NzA4MC40MzUwMzkxODk7ZGNfdHJrX2FpZD02MjgzNDA4MDY7ZGNfdHJrX2NpZD02MTY0OTY4NztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE2Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlxdWowMWxpb0F0S0x0cDBDc0FMNGo5SG9BMEE3RUpiRVByQXRqN21sMC1RVzk1azMyVERYSElnPTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xOztkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCVG9LeEdhWjZ4dG9qeWx1NlVUdFNGRngzV2FycTk5VkM1T0F0TDR4c0k1d21NTWJMbnBxeWFIUlBWb0c4ZENFUGF2T0lWUFViWkdaUHIyQTtkY19wdWJpZD02P2h0dHBzOi8vd3d3LnhmaW5pdHkuY29tL2xlYXJuL2RlYWxzL29mZmVycz9DTVA9QkFDOkRFTS0zNDc0NzA4MC02NTIyMjg2LTQzNTAzOTE4OS02MTY0OTY4NyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MDQ1ODkwOTiwE5OXriG4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF33WaZv6ROn3uhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYAiAAEgLELfD_BwE&num=2&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&ad_cpn=%5BCPN%5D&sig=AOD64_1egT26wKCKanR0UACLjoROSXhm2g&ctype=110&video_id=eFY33NBcfio&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - button [ref=e509]
+              - generic [ref=e515]:
+                - generic [ref=e516]:
+                  - generic [ref=e517]:
+                    - link "Get online in minutes in your new home with same-day WiFi." [ref=e520]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CMnOV_pITasWnIIWK7L4Po9m-wQ_xyJPnhgGzseyz5hVkEAIgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHr_e3iAagDBMgDCqoEwQJP0B6m52uX6aj5X0ZKNPsqpMz9RarXuFO81cLI-yATKMS3bzjpL0FVvLdiSvdtPlZ6gGQTSUnMDLvuoL3O9Ns1eODjX5CyOmhr7bNK8GfvKOHa5db1hLtVyIYak_y7zSG_aC6PGSiKC278LXNV2fOBm2apW-UqyxM-9OoK_Y-mgcHGzQ8S-d59jKpBfW6NG_UccM99Pr3nVytMSFxre1ERRwtBvn7n42uP0KX0jjddYSGYm40dLsyQCekMCcWvQBTR_WYZAYDfUL8W6z9Wv9wCc85Vr8XAJL2KhDbdP1imBF96HAlxuYXerBXxPZchFs7yHP97gvvq-IBNtqWNwvVTS4_kn0bnxoHKrqpyJCCpy38Jfp_5kDZf3UzYN2lfpWEtr4mWUKUGS4i2RhR3ci5BxR61UFwPPdY-aCGKKTD8-jyIBaro9NZYkgUICBN40ou2nQKgBqEBgAf9gZKdApAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLZUZZMzNOQmNmaW-oCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgkqaHR0cHM6Ly93d3cueGZpbml0eS5jb20vbGVhcm4vZGVhbHMvb2ZmZXJzsQnPBpdL03gZosgJF8gJjwHICcIBugtBCAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAgW6Awl2aWF0bHphYWHQCxLgCwGiDDNiFAoSY29tLmNvbWNhc3QuY2ltLngyahYKFGNvbS54ZmluaXR5LmNsb3VkdHZyeACIAQDSDAIQAdoMJQoKENDbvszXj_GVMxICAQMaDRiq6PTWWCCa-faK4AVAAUoCEB-aDQESqg0CVVPIDQHSDc4EaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL044NjY3LjM5ODAxNzVJTl9IT1VTRV9DTVNURFYzL0IzNDc0NzA4MC40MzUwMzkxODk7ZGNfdHJrX2FpZD02MjgzNDA4MDY7ZGNfdHJrX2NpZD02MTY0OTY4NztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE2Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlxdWowMWxpb0F0S0x0cDBDc0FMNGo5SG9BMEE3RUpiRVByQXRqN21sMC1RVzk1azMyVERYSElnPTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xOztkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCVG9LeEdhWjZ4dG9qeWx1NlVUdFNGRngzV2FycTk5VkM1T0F0TDR4c0k1d21NTWJMbnBxeWFIUlBWb0c4ZENFUGF2T0lWUFViWkdaUHIyQTtkY19wdWJpZD02P2h0dHBzOi8vd3d3LnhmaW5pdHkuY29tL2xlYXJuL2RlYWxzL29mZmVycz9DTVA9QkFDOkRFTS0zNDc0NzA4MC02NTIyMjg2LTQzNTAzOTE4OS02MTY0OTY4NyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MDQ1ODkwOTiwE5OXriG4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF33WaZv6ROn3uhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYAiAAEgLELfD_BwE&num=2&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&ad_cpn=%5BCPN%5D&sig=AOD64_1egT26wKCKanR0UACLjoROSXhm2g&ctype=110&video_id=eFY33NBcfio&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - link "Get same-day WiFi. Be online in minutes. One internet price for 5 years. Guaranteed." [ref=e523]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CMnOV_pITasWnIIWK7L4Po9m-wQ_xyJPnhgGzseyz5hVkEAIgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHr_e3iAagDBMgDCqoEwQJP0B6m52uX6aj5X0ZKNPsqpMz9RarXuFO81cLI-yATKMS3bzjpL0FVvLdiSvdtPlZ6gGQTSUnMDLvuoL3O9Ns1eODjX5CyOmhr7bNK8GfvKOHa5db1hLtVyIYak_y7zSG_aC6PGSiKC278LXNV2fOBm2apW-UqyxM-9OoK_Y-mgcHGzQ8S-d59jKpBfW6NG_UccM99Pr3nVytMSFxre1ERRwtBvn7n42uP0KX0jjddYSGYm40dLsyQCekMCcWvQBTR_WYZAYDfUL8W6z9Wv9wCc85Vr8XAJL2KhDbdP1imBF96HAlxuYXerBXxPZchFs7yHP97gvvq-IBNtqWNwvVTS4_kn0bnxoHKrqpyJCCpy38Jfp_5kDZf3UzYN2lfpWEtr4mWUKUGS4i2RhR3ci5BxR61UFwPPdY-aCGKKTD8-jyIBaro9NZYkgUICBN40ou2nQKgBqEBgAf9gZKdApAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLZUZZMzNOQmNmaW-oCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgkqaHR0cHM6Ly93d3cueGZpbml0eS5jb20vbGVhcm4vZGVhbHMvb2ZmZXJzsQnPBpdL03gZosgJF8gJjwHICcIBugtBCAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAgW6Awl2aWF0bHphYWHQCxLgCwGiDDNiFAoSY29tLmNvbWNhc3QuY2ltLngyahYKFGNvbS54ZmluaXR5LmNsb3VkdHZyeACIAQDSDAIQAdoMJQoKENDbvszXj_GVMxICAQMaDRiq6PTWWCCa-faK4AVAAUoCEB-aDQESqg0CVVPIDQHSDc4EaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL044NjY3LjM5ODAxNzVJTl9IT1VTRV9DTVNURFYzL0IzNDc0NzA4MC40MzUwMzkxODk7ZGNfdHJrX2FpZD02MjgzNDA4MDY7ZGNfdHJrX2NpZD02MTY0OTY4NztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE2Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlxdWowMWxpb0F0S0x0cDBDc0FMNGo5SG9BMEE3RUpiRVByQXRqN21sMC1RVzk1azMyVERYSElnPTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xOztkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCVG9LeEdhWjZ4dG9qeWx1NlVUdFNGRngzV2FycTk5VkM1T0F0TDR4c0k1d21NTWJMbnBxeWFIUlBWb0c4ZENFUGF2T0lWUFViWkdaUHIyQTtkY19wdWJpZD02P2h0dHBzOi8vd3d3LnhmaW5pdHkuY29tL2xlYXJuL2RlYWxzL29mZmVycz9DTVA9QkFDOkRFTS0zNDc0NzA4MC02NTIyMjg2LTQzNTAzOTE4OS02MTY0OTY4NyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MDQ1ODkwOTiwE5OXriG4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF33WaZv6ROn3uhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYAiAAEgLELfD_BwE&num=2&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&ad_cpn=%5BCPN%5D&sig=AOD64_1egT26wKCKanR0UACLjoROSXhm2g&ctype=110&video_id=eFY33NBcfio&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=e524]:
+                      - button "Xfinity" [ref=e528]
+                      - generic [ref=e532]:
+                        - generic [ref=e533]: Sponsored
+                        - text: ·
+                      - generic [ref=e535]: Xfinity
+                  - button "My Ad Center" [ref=e538]:
+                    - generic [ref=e542]:
+                      - img
+                - generic [ref=e548]:
+                  - link "Watch" [ref=e551]:
+                    - /url: /watch?v=eFY33NBcfio
+                    - generic [ref=e552]: Watch
+                  - link "Learn more" [ref=e558]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CMnOV_pITasWnIIWK7L4Po9m-wQ_xyJPnhgGzseyz5hVkEAIgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHr_e3iAagDBMgDCqoEwQJP0B6m52uX6aj5X0ZKNPsqpMz9RarXuFO81cLI-yATKMS3bzjpL0FVvLdiSvdtPlZ6gGQTSUnMDLvuoL3O9Ns1eODjX5CyOmhr7bNK8GfvKOHa5db1hLtVyIYak_y7zSG_aC6PGSiKC278LXNV2fOBm2apW-UqyxM-9OoK_Y-mgcHGzQ8S-d59jKpBfW6NG_UccM99Pr3nVytMSFxre1ERRwtBvn7n42uP0KX0jjddYSGYm40dLsyQCekMCcWvQBTR_WYZAYDfUL8W6z9Wv9wCc85Vr8XAJL2KhDbdP1imBF96HAlxuYXerBXxPZchFs7yHP97gvvq-IBNtqWNwvVTS4_kn0bnxoHKrqpyJCCpy38Jfp_5kDZf3UzYN2lfpWEtr4mWUKUGS4i2RhR3ci5BxR61UFwPPdY-aCGKKTD8-jyIBaro9NZYkgUICBN40ou2nQKgBqEBgAf9gZKdApAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECkggLZUZZMzNOQmNmaW-oCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgkqaHR0cHM6Ly93d3cueGZpbml0eS5jb20vbGVhcm4vZGVhbHMvb2ZmZXJzsQnPBpdL03gZosgJF8gJjwHICcIBugtBCAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAgW6Awl2aWF0bHphYWHQCxLgCwGiDDNiFAoSY29tLmNvbWNhc3QuY2ltLngyahYKFGNvbS54ZmluaXR5LmNsb3VkdHZyeACIAQDSDAIQAdoMJQoKENDbvszXj_GVMxICAQMaDRiq6PTWWCCa-faK4AVAAUoCEB-aDQESqg0CVVPIDQHSDc4EaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL044NjY3LjM5ODAxNzVJTl9IT1VTRV9DTVNURFYzL0IzNDc0NzA4MC40MzUwMzkxODk7ZGNfdHJrX2FpZD02MjgzNDA4MDY7ZGNfdHJrX2NpZD02MTY0OTY4NztkY19kYm1fdG9rZW49QU9qZUxORUFBQUE2Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUlxdWowMWxpb0F0S0x0cDBDc0FMNGo5SG9BMEE3RUpiRVByQXRqN21sMC1RVzk1azMyVERYSElnPTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xOztkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNCVG9LeEdhWjZ4dG9qeWx1NlVUdFNGRngzV2FycTk5VkM1T0F0TDR4c0k1d21NTWJMbnBxeWFIUlBWb0c4ZENFUGF2T0lWUFViWkdaUHIyQTtkY19wdWJpZD02P2h0dHBzOi8vd3d3LnhmaW5pdHkuY29tL2xlYXJuL2RlYWxzL29mZmVycz9DTVA9QkFDOkRFTS0zNDc0NzA4MC02NTIyMjg2LTQzNTAzOTE4OS02MTY0OTY4NyZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM4MDQ1ODkwOTiwE5OXriG4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF33WaZv6ROn3uhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYAiAAEgLELfD_BwE&num=2&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&ad_cpn=%5BCPN%5D&sig=AOD64_1egT26wKCKanR0UACLjoROSXhm2g&ctype=110&video_id=eFY33NBcfio&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=e559]: Learn more
+            - generic [ref=e564] [cursor=pointer]:
+              - link [ref=e565]:
+                - /url: /watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe
+                - generic [ref=e577]: 153 lessons
+              - generic [ref=e580]:
+                - heading "Complete Machine Learning playlist" [level=3] [ref=e581]:
+                  - link "Complete Machine Learning playlist" [ref=e582]:
+                    - /url: /watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe
+                - generic [ref=e584]:
+                  - group [ref=e585]:
+                    - link "Krish Naik" [ref=e588]:
+                      - /url: /@krishnaik06
+                      - text: Krish Naik
+                      - img [ref=e591]
+                    - generic [ref=e592]: •
+                    - link "Course" [ref=e595]:
+                      - /url: /@krishnaik06
+                  - group [ref=e596]
+                  - group [ref=e597]:
+                    - link "Complete Road Map To Be Expert In Python- Follow My Way · 29:11" [ref=e599]:
+                      - /url: /watch?v=bPrmA1SEN2k&list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe
+                  - group [ref=e600]:
+                    - link "Complete Roadmap To Follow To Prepare Machine Learning With All Videos And Materials · 18:56" [ref=e602]:
+                      - /url: /watch?v=VOpETRQGXy0&list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe
+                  - group [ref=e603]
+                  - group [ref=e604]:
+                    - link "View full course" [ref=e607]:
+                      - /url: /playlist?list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe
+            - generic [ref=e609] [cursor=pointer]:
+              - link [ref=e610]:
+                - /url: /watch?v=HEHUpBO8UVc&list=PLA1lVIthbM1D5I6r5uY2K89X1KD2w5LNh
+                - generic [ref=e622]: 27 videos
+              - generic [ref=e625]:
+                - heading "Generative AI by Krish Naik" [level=3] [ref=e626]:
+                  - link "Generative AI by Krish Naik" [ref=e627]:
+                    - /url: /watch?v=HEHUpBO8UVc&list=PLA1lVIthbM1D5I6r5uY2K89X1KD2w5LNh
+                - generic [ref=e629]:
+                  - group [ref=e630]:
+                    - link "Anime Watchers" [ref=e633]:
+                      - /url: /@animewatchers_YT
+                    - generic [ref=e634]: •
+                    - link "Playlist" [ref=e637]:
+                      - /url: /@animewatchers_YT
+                  - group [ref=e638]
+                  - group [ref=e639]:
+                    - link "Things Required To Master Generative AI- A Must Skill In 2024 · 15:01" [ref=e641]:
+                      - /url: /watch?v=HEHUpBO8UVc&list=PLA1lVIthbM1D5I6r5uY2K89X1KD2w5LNh
+                  - group [ref=e642]:
+                    - link "Exploring Job Market Of Generative AI Engineers- Must Skillset Required By Companies · 11:43" [ref=e644]:
+                      - /url: /watch?v=BvI5qxMxHSU&list=PLA1lVIthbM1D5I6r5uY2K89X1KD2w5LNh
+                  - group [ref=e645]
+                  - group [ref=e646]:
+                    - link "View full playlist" [ref=e649]:
+                      - /url: /playlist?list=PLA1lVIthbM1D5I6r5uY2K89X1KD2w5LNh
+            - generic [ref=e651] [cursor=pointer]:
+              - link [ref=e652]:
+                - /url: /watch?v=7uwa9aPbBRU&list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+                - generic [ref=e664]: 38 lessons
+              - generic [ref=e667]:
+                - heading "Machine Learning Playlist" [level=3] [ref=e668]:
+                  - link "Machine Learning Playlist" [ref=e669]:
+                    - /url: /watch?v=7uwa9aPbBRU&list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+                - generic [ref=e671]:
+                  - group [ref=e672]:
+                    - link "Krish Naik Hindi" [ref=e675]:
+                      - /url: /@krishnaikhindi
+                    - generic [ref=e676]: •
+                    - link "Course" [ref=e679]:
+                      - /url: /@krishnaikhindi
+                  - group [ref=e680]
+                  - group [ref=e681]:
+                    - link "Introduction To Machine Learning Algorithms In Hindi · 19:00" [ref=e683]:
+                      - /url: /watch?v=7uwa9aPbBRU&list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+                  - group [ref=e684]:
+                    - link "Simple Linear Regression Algorithm Indepth Maths Intuition With Notes In Hindi · 52:20" [ref=e686]:
+                      - /url: /watch?v=jerPVDaHbEA&list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+                  - group [ref=e687]
+                  - group [ref=e688]:
+                    - link "View full course" [ref=e691]:
+                      - /url: /playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+            - generic [ref=e692]:
+              - generic [ref=e695]:
+                - img [ref=e697]
+                - heading "Shorts" [level=2] [ref=e700]
+              - generic [ref=e701]:
+                - generic [ref=e702]:
+                  - generic [ref=e705]:
+                    - link [ref=e706] [cursor=pointer]:
+                      - /url: /shorts/68oW7VTV4BQ
+                    - generic [ref=e710] [cursor=pointer]:
+                      - 'link "Why Dont Machine learning models have a secret 🤔 #genai #machinelearning" [ref=e711]':
+                        - /url: /shorts/68oW7VTV4BQ
+                      - generic [ref=e712]: 155K views
+                    - button "More actions" [ref=e714] [cursor=pointer]:
+                      - generic [ref=e718]:
+                        - img
+                  - generic [ref=e724]:
+                    - link [ref=e725] [cursor=pointer]:
+                      - /url: /shorts/s0RxGFdpSjE
+                    - generic [ref=e729] [cursor=pointer]:
+                      - 'link "How To Apply For Data Science Jobs? #mlprojects #datascience #machinelearning" [ref=e730]':
+                        - /url: /shorts/s0RxGFdpSjE
+                      - generic [ref=e731]: 25K views
+                    - button "More actions" [ref=e733] [cursor=pointer]:
+                      - generic [ref=e737]:
+                        - img
+                  - generic [ref=e743]:
+                    - link [ref=e744] [cursor=pointer]:
+                      - /url: /shorts/P6FptviXUBA
+                    - generic [ref=e748] [cursor=pointer]:
+                      - 'link "Amazing Initiative For Kids- Ineuron K-12 Youtube Channel- Free Content #shorts" [ref=e749]':
+                        - /url: /shorts/P6FptviXUBA
+                      - generic [ref=e750]: 10K views
+                    - button "More actions" [ref=e752] [cursor=pointer]:
+                      - generic [ref=e756]:
+                        - img
+                  - generic [ref=e762]:
+                    - link [ref=e763] [cursor=pointer]:
+                      - /url: /shorts/hVx7E3kFn1Y
+                    - generic [ref=e767] [cursor=pointer]:
+                      - link "The Best Generative AI Course For Leaders And Professionals" [ref=e768]:
+                        - /url: /shorts/hVx7E3kFn1Y
+                      - generic [ref=e769]: 13K views
+                    - button "More actions" [ref=e771] [cursor=pointer]:
+                      - generic [ref=e775]:
+                        - img
+                  - generic [ref=e781]:
+                    - link [ref=e782] [cursor=pointer]:
+                      - /url: /shorts/SHLyTry7QqI
+                    - generic [ref=e786] [cursor=pointer]:
+                      - 'link "Perfect Roadmap To Learn Data Science With Free Videos #freedatasciencecourse #shorts #python" [ref=e787]':
+                        - /url: /shorts/SHLyTry7QqI
+                      - generic [ref=e788]: 65K views
+                    - button "More actions" [ref=e790] [cursor=pointer]:
+                      - generic [ref=e794]:
+                        - img
+                - generic [ref=e798]:
+                  - generic [ref=e801]:
+                    - link [ref=e802] [cursor=pointer]:
+                      - /url: /shorts/A0kDpPMXyY0
+                    - generic [ref=e806] [cursor=pointer]:
+                      - 'link "Importance of following process while learning data science #artificialintelligence #mlprojects" [ref=e807]':
+                        - /url: /shorts/A0kDpPMXyY0
+                      - generic [ref=e808]: 19K views
+                    - button "More actions" [ref=e810] [cursor=pointer]:
+                      - generic [ref=e814]:
+                        - img
+                  - generic [ref=e820]:
+                    - link [ref=e821] [cursor=pointer]:
+                      - /url: /shorts/EN7ohkc36KY
+                    - generic [ref=e825] [cursor=pointer]:
+                      - link "Vision Behind Krish Naik Academy" [ref=e826]:
+                        - /url: /shorts/EN7ohkc36KY
+                      - generic [ref=e827]: 23K views
+                    - button "More actions" [ref=e829] [cursor=pointer]:
+                      - generic [ref=e833]:
+                        - img
+                  - generic [ref=e839]:
+                    - link [ref=e840] [cursor=pointer]:
+                      - /url: /shorts/ogjO1evIX_c
+                    - generic [ref=e844] [cursor=pointer]:
+                      - 'link "Is Linkedin The Best Platform For Applying Data Science Jobs #datascience" [ref=e845]':
+                        - /url: /shorts/ogjO1evIX_c
+                      - generic [ref=e846]: 56K views
+                    - button "More actions" [ref=e848] [cursor=pointer]:
+                      - generic [ref=e852]:
+                        - img
+                  - generic [ref=e858]:
+                    - link [ref=e859] [cursor=pointer]:
+                      - /url: /shorts/1K1iqNvC8rw
+                    - generic [ref=e863] [cursor=pointer]:
+                      - 'link "A Brief Intro About My Channel If You Are New- Data Science #shorts" [ref=e864]':
+                        - /url: /shorts/1K1iqNvC8rw
+                      - generic [ref=e865]: 22K views
+                    - button "More actions" [ref=e867] [cursor=pointer]:
+                      - generic [ref=e871]:
+                        - img
+                  - generic [ref=e877]:
+                    - link [ref=e878] [cursor=pointer]:
+                      - /url: /shorts/6I2m7VtGLU4
+                    - generic [ref=e882] [cursor=pointer]:
+                      - link "Judging India's Largest Hackathon @physicswallah" [ref=e883]:
+                        - /url: /shorts/6I2m7VtGLU4
+                      - generic [ref=e884]: 64K views
+                    - button "More actions" [ref=e886] [cursor=pointer]:
+                      - generic [ref=e890]:
+                        - img
+              - button "Show more" [ref=e897] [cursor=pointer]:
+                - generic [ref=e898]: Show more
+                - generic [ref=e902]:
+                  - img
+            - generic [ref=e907] [cursor=pointer]:
+              - link [ref=e908]:
+                - /url: /watch?v=7y3XckjaVOw&list=PLTDARY42LDV6YHSRo669_uDDGmUEmQnDJ&pp=0gcJCdAEOCosWNin
+                - generic [ref=e920]: 27 lessons
+              - generic [ref=e923]:
+                - heading "Stats For Data Science" [level=3] [ref=e924]:
+                  - link "Stats For Data Science" [ref=e925]:
+                    - /url: /watch?v=7y3XckjaVOw&list=PLTDARY42LDV6YHSRo669_uDDGmUEmQnDJ&pp=0gcJCdAEOCosWNin
+                - generic [ref=e927]:
+                  - group [ref=e928]:
+                    - link "Krish Naik Hindi" [ref=e931]:
+                      - /url: /@krishnaikhindi
+                    - generic [ref=e932]: •
+                    - link "Course" [ref=e935]:
+                      - /url: /@krishnaikhindi
+                  - group [ref=e936]
+                  - group [ref=e937]:
+                    - link "Starter Roadmap For Learning Statistics For Data Analyst & Data Science In Hindi · 11:01" [ref=e939]:
+                      - /url: /watch?v=7y3XckjaVOw&list=PLTDARY42LDV6YHSRo669_uDDGmUEmQnDJ
+                  - group [ref=e940]:
+                    - link "Tutorial 1- What Is Statistics And What Are Its Types In Hindi? · 15:32" [ref=e942]:
+                      - /url: /watch?v=7V5jtI-ihm0&list=PLTDARY42LDV6YHSRo669_uDDGmUEmQnDJ&pp=0gcJCRoBOCosWNin
+                  - group [ref=e943]
+                  - group [ref=e944]:
+                    - link "View full course" [ref=e947]:
+                      - /url: /playlist?list=PLTDARY42LDV6YHSRo669_uDDGmUEmQnDJ
+            - generic [ref=e956] [cursor=pointer]:
+              - link [ref=e957]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CsjEs_pITasWnIIWK7L4Po9m-wQ-TweWehwGind7q4xWwkB8QAyAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZuBib0DqAMEyAMKqgSkAk_QHqbna5fpqPlfRko0-yqkzP1Fqte4U7zVwsj7IBMoxLdvOOkvQVW8t2JK920-VnqAZBNJScwMu-6gvc702zV44ONfkLI6aGvts0rwZ-8o4drl1vWEu1XIhhqT_LvNIb9oLo8ZKIoLbvwtc1XZ84GbZqlb5SrLEz706gr9j6aBwcbNDxL53n2MqkF9bo0b9Rxwz30-vedXK0xIXGt7URFHC0G-fufja4_QpfSON11hIZibjR0uzJAJ6QwJxa9AFNH9ZhkBgN9QvxbrP1a_3AJzzlWvxcAkvYqENt0_NaoEX34cCUqz27-qB_LOZMat0C8XWuIChjMQhB804Y3ColH9k9lGAmTzCS_EHQEZM3984aGig-GDZFzqTfrH5fEH1em_A4uIBffy-sRYkgUICBN4-LHusx6gBqEBgAeVkZGQHpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLWXhzdERMVW9jQWuoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgkgaHR0cHM6Ly9tb25kYXkuY29tL3cvc2VydmljZS12YXKxCeqTGGvP09l0yAkXyAmPAcgJwgHICZcCugtBCAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6Awl2aWF0bHphYWHQCxLgCwGiDC9iEwoRY29tLm1vbmRheS5tb25kYXlqEwoRY29tLm1vbmRheS5tb25kYXl4AIgBANIMAhAB2gwmCgsQ4Jvmr9jG6tKxARICAQMaDRj38vrEWCDi0PSO3QVAAUoCEB-aDQESqg0CVVPIDQHSDekEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL043Mjg5MDkuMTI3NzMzR09PR0xFLVlPVVRVQkUvQjM0ODAwMjU2LjQ0NTcwOTEzNTtkY190cmtfYWlkPTYzMDU3NTMwODtkY190cmtfY2lkPTI0NzQ2NzE0NTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtnZHByPSR7R0RQUn07Z2Rwcl9jb25zZW50PSR7R0RQUl9DT05TRU5UXzc1NX07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xOztkY19ydWk9MTtkY19lcHM9QUhhczhjQzdvVXBsZEdyOHp2aFJMMDFsdzF0ajN3ek5FeklNc0d5c2prRjNSRlY5bzlxVzNoZ0ZsSTVpTXp2VHNrSnd3RGEyUFp3UFBFVndDc05rSVE7ZGNfcHViaWQ9Nj9odHRwczovL21vbmRheS5jb20vdy9zZXJ2aWNlLXZhcj91dG1fbWVkaXVtPWNwYyZ1dG1fc291cmNlPWFkd29yZHN5b3V0dWJlc2VydmljZSZ1dG1fY2FtcGFpZ249dXMtZW4tc2VydmljZS1zZXJ2aWNlLWRlc2t0b3AtbWFpbi1kZyZ1dG1fYWRncm91cD1Jbk1hcmtldF9TZXJ2aWNlX0lNJnV0bV9iYW5uZXI9QVRfSW5mbHVlbmNlcjJfU2VydmljZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM3NjY5NDAwMjO4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF0bu9fNJm23luhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYAyAAEgLXSvD_BwE&num=3&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&ad_cpn=%5BCPN%5D&sig=AOD64_2-UQdrVEuTFfnY0A8Qdsra1UKSYA&ctype=110&video_id=YxstDLUocAk&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - button [ref=e962]
+              - generic [ref=e968]:
+                - generic [ref=e969]:
+                  - generic [ref=e970]:
+                    - link "Automate your manual service tasks and focus on real impact" [ref=e973]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CsjEs_pITasWnIIWK7L4Po9m-wQ-TweWehwGind7q4xWwkB8QAyAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZuBib0DqAMEyAMKqgSkAk_QHqbna5fpqPlfRko0-yqkzP1Fqte4U7zVwsj7IBMoxLdvOOkvQVW8t2JK920-VnqAZBNJScwMu-6gvc702zV44ONfkLI6aGvts0rwZ-8o4drl1vWEu1XIhhqT_LvNIb9oLo8ZKIoLbvwtc1XZ84GbZqlb5SrLEz706gr9j6aBwcbNDxL53n2MqkF9bo0b9Rxwz30-vedXK0xIXGt7URFHC0G-fufja4_QpfSON11hIZibjR0uzJAJ6QwJxa9AFNH9ZhkBgN9QvxbrP1a_3AJzzlWvxcAkvYqENt0_NaoEX34cCUqz27-qB_LOZMat0C8XWuIChjMQhB804Y3ColH9k9lGAmTzCS_EHQEZM3984aGig-GDZFzqTfrH5fEH1em_A4uIBffy-sRYkgUICBN4-LHusx6gBqEBgAeVkZGQHpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLWXhzdERMVW9jQWuoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgkgaHR0cHM6Ly9tb25kYXkuY29tL3cvc2VydmljZS12YXKxCeqTGGvP09l0yAkXyAmPAcgJwgHICZcCugtBCAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6Awl2aWF0bHphYWHQCxLgCwGiDC9iEwoRY29tLm1vbmRheS5tb25kYXlqEwoRY29tLm1vbmRheS5tb25kYXl4AIgBANIMAhAB2gwmCgsQ4Jvmr9jG6tKxARICAQMaDRj38vrEWCDi0PSO3QVAAUoCEB-aDQESqg0CVVPIDQHSDekEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL043Mjg5MDkuMTI3NzMzR09PR0xFLVlPVVRVQkUvQjM0ODAwMjU2LjQ0NTcwOTEzNTtkY190cmtfYWlkPTYzMDU3NTMwODtkY190cmtfY2lkPTI0NzQ2NzE0NTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtnZHByPSR7R0RQUn07Z2Rwcl9jb25zZW50PSR7R0RQUl9DT05TRU5UXzc1NX07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xOztkY19ydWk9MTtkY19lcHM9QUhhczhjQzdvVXBsZEdyOHp2aFJMMDFsdzF0ajN3ek5FeklNc0d5c2prRjNSRlY5bzlxVzNoZ0ZsSTVpTXp2VHNrSnd3RGEyUFp3UFBFVndDc05rSVE7ZGNfcHViaWQ9Nj9odHRwczovL21vbmRheS5jb20vdy9zZXJ2aWNlLXZhcj91dG1fbWVkaXVtPWNwYyZ1dG1fc291cmNlPWFkd29yZHN5b3V0dWJlc2VydmljZSZ1dG1fY2FtcGFpZ249dXMtZW4tc2VydmljZS1zZXJ2aWNlLWRlc2t0b3AtbWFpbi1kZyZ1dG1fYWRncm91cD1Jbk1hcmtldF9TZXJ2aWNlX0lNJnV0bV9iYW5uZXI9QVRfSW5mbHVlbmNlcjJfU2VydmljZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM3NjY5NDAwMjO4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF0bu9fNJm23luhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYAyAAEgLXSvD_BwE&num=3&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&ad_cpn=%5BCPN%5D&sig=AOD64_2-UQdrVEuTFfnY0A8Qdsra1UKSYA&ctype=110&video_id=YxstDLUocAk&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - link "See how monday.com helps you automate ticket routing and resolution." [ref=e976]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CsjEs_pITasWnIIWK7L4Po9m-wQ-TweWehwGind7q4xWwkB8QAyAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZuBib0DqAMEyAMKqgSkAk_QHqbna5fpqPlfRko0-yqkzP1Fqte4U7zVwsj7IBMoxLdvOOkvQVW8t2JK920-VnqAZBNJScwMu-6gvc702zV44ONfkLI6aGvts0rwZ-8o4drl1vWEu1XIhhqT_LvNIb9oLo8ZKIoLbvwtc1XZ84GbZqlb5SrLEz706gr9j6aBwcbNDxL53n2MqkF9bo0b9Rxwz30-vedXK0xIXGt7URFHC0G-fufja4_QpfSON11hIZibjR0uzJAJ6QwJxa9AFNH9ZhkBgN9QvxbrP1a_3AJzzlWvxcAkvYqENt0_NaoEX34cCUqz27-qB_LOZMat0C8XWuIChjMQhB804Y3ColH9k9lGAmTzCS_EHQEZM3984aGig-GDZFzqTfrH5fEH1em_A4uIBffy-sRYkgUICBN4-LHusx6gBqEBgAeVkZGQHpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLWXhzdERMVW9jQWuoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgkgaHR0cHM6Ly9tb25kYXkuY29tL3cvc2VydmljZS12YXKxCeqTGGvP09l0yAkXyAmPAcgJwgHICZcCugtBCAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6Awl2aWF0bHphYWHQCxLgCwGiDC9iEwoRY29tLm1vbmRheS5tb25kYXlqEwoRY29tLm1vbmRheS5tb25kYXl4AIgBANIMAhAB2gwmCgsQ4Jvmr9jG6tKxARICAQMaDRj38vrEWCDi0PSO3QVAAUoCEB-aDQESqg0CVVPIDQHSDekEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL043Mjg5MDkuMTI3NzMzR09PR0xFLVlPVVRVQkUvQjM0ODAwMjU2LjQ0NTcwOTEzNTtkY190cmtfYWlkPTYzMDU3NTMwODtkY190cmtfY2lkPTI0NzQ2NzE0NTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtnZHByPSR7R0RQUn07Z2Rwcl9jb25zZW50PSR7R0RQUl9DT05TRU5UXzc1NX07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xOztkY19ydWk9MTtkY19lcHM9QUhhczhjQzdvVXBsZEdyOHp2aFJMMDFsdzF0ajN3ek5FeklNc0d5c2prRjNSRlY5bzlxVzNoZ0ZsSTVpTXp2VHNrSnd3RGEyUFp3UFBFVndDc05rSVE7ZGNfcHViaWQ9Nj9odHRwczovL21vbmRheS5jb20vdy9zZXJ2aWNlLXZhcj91dG1fbWVkaXVtPWNwYyZ1dG1fc291cmNlPWFkd29yZHN5b3V0dWJlc2VydmljZSZ1dG1fY2FtcGFpZ249dXMtZW4tc2VydmljZS1zZXJ2aWNlLWRlc2t0b3AtbWFpbi1kZyZ1dG1fYWRncm91cD1Jbk1hcmtldF9TZXJ2aWNlX0lNJnV0bV9iYW5uZXI9QVRfSW5mbHVlbmNlcjJfU2VydmljZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM3NjY5NDAwMjO4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF0bu9fNJm23luhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYAyAAEgLXSvD_BwE&num=3&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&ad_cpn=%5BCPN%5D&sig=AOD64_2-UQdrVEuTFfnY0A8Qdsra1UKSYA&ctype=110&video_id=YxstDLUocAk&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=e977]:
+                      - button "monday service" [ref=e981]
+                      - generic [ref=e985]:
+                        - generic [ref=e986]: Sponsored
+                        - text: ·
+                      - generic [ref=e988]: monday service
+                  - button "My Ad Center" [ref=e991]:
+                    - generic [ref=e995]:
+                      - img
+                - generic [ref=e1001]:
+                  - link "Watch" [ref=e1004]:
+                    - /url: /watch?v=YxstDLUocAk
+                    - generic [ref=e1005]: Watch
+                  - link "Learn more" [ref=e1011]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CsjEs_pITasWnIIWK7L4Po9m-wQ-TweWehwGind7q4xWwkB8QAyAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZuBib0DqAMEyAMKqgSkAk_QHqbna5fpqPlfRko0-yqkzP1Fqte4U7zVwsj7IBMoxLdvOOkvQVW8t2JK920-VnqAZBNJScwMu-6gvc702zV44ONfkLI6aGvts0rwZ-8o4drl1vWEu1XIhhqT_LvNIb9oLo8ZKIoLbvwtc1XZ84GbZqlb5SrLEz706gr9j6aBwcbNDxL53n2MqkF9bo0b9Rxwz30-vedXK0xIXGt7URFHC0G-fufja4_QpfSON11hIZibjR0uzJAJ6QwJxa9AFNH9ZhkBgN9QvxbrP1a_3AJzzlWvxcAkvYqENt0_NaoEX34cCUqz27-qB_LOZMat0C8XWuIChjMQhB804Y3ColH9k9lGAmTzCS_EHQEZM3984aGig-GDZFzqTfrH5fEH1em_A4uIBffy-sRYkgUICBN4-LHusx6gBqEBgAeVkZGQHpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbECqAfCyLECkggLWXhzdERMVW9jQWuoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFj47NDtktOUA2ABmgkgaHR0cHM6Ly9tb25kYXkuY29tL3cvc2VydmljZS12YXKxCeqTGGvP09l0yAkXyAmPAcgJwgHICZcCugtBCAMQBRgEIAcoATAcQAFIAFh9YABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAga6Awl2aWF0bHphYWHQCxLgCwGiDC9iEwoRY29tLm1vbmRheS5tb25kYXlqEwoRY29tLm1vbmRheS5tb25kYXl4AIgBANIMAhAB2gwmCgsQ4Jvmr9jG6tKxARICAQMaDRj38vrEWCDi0PSO3QVAAUoCEB-aDQESqg0CVVPIDQHSDekEaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQvZGRtL3RyYWNrY2xrL043Mjg5MDkuMTI3NzMzR09PR0xFLVlPVVRVQkUvQjM0ODAwMjU2LjQ0NTcwOTEzNTtkY190cmtfYWlkPTYzMDU3NTMwODtkY190cmtfY2lkPTI0NzQ2NzE0NTtkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtnZHByPSR7R0RQUn07Z2Rwcl9jb25zZW50PSR7R0RQUl9DT05TRU5UXzc1NX07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xOztkY19ydWk9MTtkY19lcHM9QUhhczhjQzdvVXBsZEdyOHp2aFJMMDFsdzF0ajN3ek5FeklNc0d5c2prRjNSRlY5bzlxVzNoZ0ZsSTVpTXp2VHNrSnd3RGEyUFp3UFBFVndDc05rSVE7ZGNfcHViaWQ9Nj9odHRwczovL21vbmRheS5jb20vdy9zZXJ2aWNlLXZhcj91dG1fbWVkaXVtPWNwYyZ1dG1fc291cmNlPWFkd29yZHN5b3V0dWJlc2VydmljZSZ1dG1fY2FtcGFpZ249dXMtZW4tc2VydmljZS1zZXJ2aWNlLWRlc2t0b3AtbWFpbi1kZyZ1dG1fYWRncm91cD1Jbk1hcmtldF9TZXJ2aWNlX0lNJnV0bV9iYW5uZXI9QVRfSW5mbHVlbmNlcjJfU2VydmljZSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM3NjY5NDAwMjO4E____________wGIFAOwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF0bu9fNJm23luhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYAyAAEgLXSvD_BwE&num=3&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&ad_cpn=%5BCPN%5D&sig=AOD64_2-UQdrVEuTFfnY0A8Qdsra1UKSYA&ctype=110&video_id=YxstDLUocAk&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=e1012]: Learn more
+            - generic [ref=e1017]:
+              - link [ref=e1019] [cursor=pointer]:
+                - /url: /watch?v=JxgmHe2NyeY&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+              - generic [ref=e1021] [cursor=pointer]:
+                - generic [ref=e1022]:
+                  - heading "Complete Machine Learning In 6 Hours| Krish Naik 6 hours, 37 minutes" [level=3] [ref=e1024]:
+                    - link "Complete Machine Learning In 6 Hours| Krish Naik 6 hours, 37 minutes" [ref=e1025]:
+                      - /url: /watch?v=JxgmHe2NyeY&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+                      - text: Complete Machine Learning In 6 Hours| Krish Naik
+                  - generic [ref=e1028]:
+                    - generic [ref=e1029]: 1.9M views
+                    - generic [ref=e1030]: •3 years ago
+                - generic [ref=e1031]:
+                  - link "Go to channel Krish Naik" [ref=e1032]:
+                    - /url: /@krishnaik06
+                  - generic [ref=e1033]:
+                    - link "Krish Naik" [ref=e1037]:
+                      - /url: /@krishnaik06
+                    - img "Verified" [ref=e1042]
+                - generic [ref=e1044]:
+                  - text: All the materials are available in the below link ...
+                  - tooltip "tooltip"
+                - generic [ref=e1047]:
+                  - generic [ref=e1048]:
+                    - generic [ref=e1052]: 26 chapters
+                    - button [ref=e1053]
+                  - button "More" [ref=e1058]:
+                    - generic [ref=e1062]:
+                      - img
+            - generic [ref=e1067] [cursor=pointer]:
+              - link [ref=e1068]:
+                - /url: /watch?v=YFNKnUhm_-s&list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi
+                - generic [ref=e1080]: 88 lessons
+              - generic [ref=e1083]:
+                - heading "Complete Deep Learning" [level=3] [ref=e1084]:
+                  - link "Complete Deep Learning" [ref=e1085]:
+                    - /url: /watch?v=YFNKnUhm_-s&list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi
+                - generic [ref=e1087]:
+                  - group [ref=e1088]:
+                    - link "Krish Naik" [ref=e1091]:
+                      - /url: /@krishnaik06
+                      - text: Krish Naik
+                      - img [ref=e1094]
+                    - generic [ref=e1095]: •
+                    - link "Course" [ref=e1098]:
+                      - /url: /@krishnaik06
+                  - group [ref=e1099]
+                  - group [ref=e1100]:
+                    - link "Why Deep Learning Is Becoming So Popular?🔥🔥🔥🔥🔥🔥 · 14:03" [ref=e1102]:
+                      - /url: /watch?v=YFNKnUhm_-s&list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi
+                  - group [ref=e1103]:
+                    - link "Complete Road Map To Prepare For Deep Learning🔥🔥🔥🔥 · 16:23" [ref=e1105]:
+                      - /url: /watch?v=9jA0KjS7V_c&list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi
+                  - group [ref=e1106]
+                  - group [ref=e1107]:
+                    - link "View full course" [ref=e1110]:
+                      - /url: /playlist?list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi
+            - generic [ref=e1112] [cursor=pointer]:
+              - link [ref=e1113]:
+                - /url: /watch?v=S_F_c9e2bz4&list=PLZoTAELRMXVPS-dOaVbAux22vzqdgoGhG&pp=0gcJCdAEOCosWNin
+                - generic [ref=e1125]: 21 videos
+              - generic [ref=e1128]:
+                - heading "End To End Data Science Playlist- Get Prepared With Industry Ready Projects" [level=3] [ref=e1129]:
+                  - link "End To End Data Science Playlist- Get Prepared With Industry Ready Projects" [ref=e1130]:
+                    - /url: /watch?v=S_F_c9e2bz4&list=PLZoTAELRMXVPS-dOaVbAux22vzqdgoGhG&pp=0gcJCdAEOCosWNin
+                - generic [ref=e1132]:
+                  - group [ref=e1133]:
+                    - link "Krish Naik" [ref=e1136]:
+                      - /url: /@krishnaik06
+                      - text: Krish Naik
+                      - img [ref=e1139]
+                    - generic [ref=e1140]: •
+                    - link "Playlist" [ref=e1143]:
+                      - /url: /@krishnaik06
+                  - group [ref=e1144]
+                  - group [ref=e1145]:
+                    - link "Now you Can Crack Any ML Interviews- Announcing 7 Days End To End ML Project With Deployment · 4:25" [ref=e1147]:
+                      - /url: /watch?v=S_F_c9e2bz4&list=PLZoTAELRMXVPS-dOaVbAux22vzqdgoGhG
+                  - group [ref=e1148]:
+                    - link "Tutorial 1- End To End ML Project With Deployment-Github And Code Set Up · 39:01" [ref=e1150]:
+                      - /url: /watch?v=Rv6UFGNmNZg&list=PLZoTAELRMXVPS-dOaVbAux22vzqdgoGhG
+                  - group [ref=e1151]
+                  - group [ref=e1152]:
+                    - link "View full playlist" [ref=e1155]:
+                      - /url: /playlist?list=PLZoTAELRMXVPS-dOaVbAux22vzqdgoGhG
+            - generic [ref=e1157] [cursor=pointer]:
+              - link [ref=e1158]:
+                - /url: /watch?v=MJd9d9Mpxg0&list=PLTDARY42LDV4qqiJd1Z1tShm3mp9-rP4v
+                - generic [ref=e1170]: 24 lessons
+              - generic [ref=e1173]:
+                - heading "Python Playlist" [level=3] [ref=e1174]:
+                  - link "Python Playlist" [ref=e1175]:
+                    - /url: /watch?v=MJd9d9Mpxg0&list=PLTDARY42LDV4qqiJd1Z1tShm3mp9-rP4v
+                - generic [ref=e1177]:
+                  - group [ref=e1178]:
+                    - link "Krish Naik Hindi" [ref=e1181]:
+                      - /url: /@krishnaikhindi
+                    - generic [ref=e1182]: •
+                    - link "Course" [ref=e1185]:
+                      - /url: /@krishnaikhindi
+                  - group [ref=e1186]
+                  - group [ref=e1187]:
+                    - link "Tutorial 1- Python Overview in Hindi · 14:12" [ref=e1189]:
+                      - /url: /watch?v=MJd9d9Mpxg0&list=PLTDARY42LDV4qqiJd1Z1tShm3mp9-rP4v
+                  - group [ref=e1190]:
+                    - link "Tutorial 2- Python Basics In Hindi · 24:54" [ref=e1192]:
+                      - /url: /watch?v=XBiSIM44iqw&list=PLTDARY42LDV4qqiJd1Z1tShm3mp9-rP4v
+                  - group [ref=e1193]
+                  - group [ref=e1194]:
+                    - link "View full course" [ref=e1197]:
+                      - /url: /playlist?list=PLTDARY42LDV4qqiJd1Z1tShm3mp9-rP4v
+            - generic [ref=e1199] [cursor=pointer]:
+              - link [ref=e1200]:
+                - /url: /watch?v=Qs_j5wRbVr8&list=PLZoTAELRMXVMBr14UQ30AFlnlQ7eL5wjl
+                - generic [ref=e1212]: 14 videos
+              - generic [ref=e1215]:
+                - heading "Agentic AI" [level=3] [ref=e1216]:
+                  - link "Agentic AI" [ref=e1217]:
+                    - /url: /watch?v=Qs_j5wRbVr8&list=PLZoTAELRMXVMBr14UQ30AFlnlQ7eL5wjl
+                - generic [ref=e1219]:
+                  - group [ref=e1220]:
+                    - link "Krish Naik" [ref=e1223]:
+                      - /url: /@krishnaik06
+                      - text: Krish Naik
+                      - img [ref=e1226]
+                    - generic [ref=e1227]: •
+                    - link "Playlist" [ref=e1230]:
+                      - /url: /@krishnaik06
+                  - group [ref=e1231]
+                  - group [ref=e1232]:
+                    - link "Detailed Prerequisites To Start Learning Agentic AI With Free Videos And Materials · 10:19" [ref=e1234]:
+                      - /url: /watch?v=Qs_j5wRbVr8&list=PLZoTAELRMXVMBr14UQ30AFlnlQ7eL5wjl
+                  - group [ref=e1235]:
+                    - link "What is Agentic AI? Important For GEN AI In 2025 · 22:36" [ref=e1237]:
+                      - /url: /watch?v=xOS0BhhdUbo&list=PLZoTAELRMXVMBr14UQ30AFlnlQ7eL5wjl
+                  - group [ref=e1238]
+                  - group [ref=e1239]:
+                    - link "View full playlist" [ref=e1242]:
+                      - /url: /playlist?list=PLZoTAELRMXVMBr14UQ30AFlnlQ7eL5wjl
+            - generic [ref=e1247]:
+              - img [ref=e1253]
+              - generic [ref=e1255] [cursor=pointer]:
+                - generic [ref=e1256]:
+                  - link "Free Online CRM" [ref=e1259]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CAf4i_pITasWnIIWK7L4Po9m-wQ-CxKyUhwG93tOwthWwkB8QBCAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAdyv5J8DqAMEyAMKqgSXAk_QHqbna5fpqPlfRko0-yqkzP1Fqte4U7zVwsj7IBMoxLdvOOkvQVW8t2JK920-VnqAZBNJScwMu-6gvc702zV44ONfkLI6aGvts0rwZ-8o4drl1vWEu1XIhhqT_LvNIb9oLo8ZKIoLbvwtc1XZ84GbZqlb5SrLEz706gr9j6aBwcbNDxL53n2MqkF9bo0b9Rxwz30-vedXK0xIXGt7URFHC0G-fufja4_QpfSON11hIZibjR0uzJAJ6QwJxa9AFNH9ZhkBgN9QvxbrP1a_3AJzzlWvxcAkvYqENt0_X6gEX3McCTHizStU4VjhUAPGxuCF3fSRXn2bBIw1n-hA5mz-F1uIlufAEU-LXzYZOal1zblPEXLtwIgF0NCU7lSSBQcIE3is14UroAZugAfM26oqkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB77ZsQKoB6vFG6gHt6GxAqgH1amxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWPjs0O2S05QDYAGaCSFodHRwczovL3d3dy5odWJzcG90LmNvbS9jcm0vZTAxMGGxCd7GyJye5taQyAkAyAmKApgLAboLQQgDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIGugMJdmlhdGx6YWFh0AsSogw5YhsKGWNvbS5odWJzcG90LkNSTUFwcFJlbGVhc2VqFQoTY29tLmh1YnNwb3QuYW5kcm9pZHgAiAEA0gwCEAHaDCUKChDw95yB0bTVlhkSAgEDGg0Y0NCU7lQgtoOSmq4FQAFKAhAfmg0BEqoNAlVTyA0B0g2IAmh0dHBzOi8vd3d3Lmh1YnNwb3QuY29tL2NybS9lMDEwYT91dG1fc291cmNlPWRlbWFuZGdlbiZ1dG1fbWVkaXVtPXBhaWQmdXRtX2NhbXBhaWduPUNSTV9Qb3J0YWxzX0VOX05BTV9OQU1fRGVtYW5kR2VuX1ZhcmlvdXNfZ2cwMTEwX2NfMjI3Nzk2MDMwMjRfJnV0bV9pZD04MDAxMjMxNTU2NDMmdXRtX2NvbnRlbnQ9e2NvbnRlbnR9JmNxX2NtcD0yMjc3OTYwMzAyNCZjcV9wbGFjPSZjcV9uZXQ9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMjc3OTYwMzAyNLgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcWCAMYASABKAEwATgBQAFIAVABWAFgAqAXAakXFTKFYaWu8V66FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYBCAAEgJdwfD_BwE&num=4&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&sig=AOD64_0hUR1-olkZWaP1P5LECcSppdPGsA&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - link "HubSpot's Smart CRM software is built to help you grow better." [ref=e1262]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CAf4i_pITasWnIIWK7L4Po9m-wQ-CxKyUhwG93tOwthWwkB8QBCAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAdyv5J8DqAMEyAMKqgSXAk_QHqbna5fpqPlfRko0-yqkzP1Fqte4U7zVwsj7IBMoxLdvOOkvQVW8t2JK920-VnqAZBNJScwMu-6gvc702zV44ONfkLI6aGvts0rwZ-8o4drl1vWEu1XIhhqT_LvNIb9oLo8ZKIoLbvwtc1XZ84GbZqlb5SrLEz706gr9j6aBwcbNDxL53n2MqkF9bo0b9Rxwz30-vedXK0xIXGt7URFHC0G-fufja4_QpfSON11hIZibjR0uzJAJ6QwJxa9AFNH9ZhkBgN9QvxbrP1a_3AJzzlWvxcAkvYqENt0_X6gEX3McCTHizStU4VjhUAPGxuCF3fSRXn2bBIw1n-hA5mz-F1uIlufAEU-LXzYZOal1zblPEXLtwIgF0NCU7lSSBQcIE3is14UroAZugAfM26oqkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsdwbqAewm7ECqAeusbECqAf9srECqAfIz7ECqAfJz7ECqAfNx7ECqAfx0bECqAf81bECqAf71bECqAeM1rECqAeL1rECqAea4rECqAeb4rECqAed17ECqAed1LECqAeBxhuoB_yvsQKoB77ZsQKoB6vFG6gHt6GxAqgH1amxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxAtIILgiAQRABGF4yAoICOg-AQoDAgICAgICAAqqAgBBI2aDSNVAUWPjs0O2S05QDYAGaCSFodHRwczovL3d3dy5odWJzcG90LmNvbS9jcm0vZTAxMGGxCd7GyJye5taQyAkAyAmKApgLAboLQQgDEAUYBCAIKAEwHEABSABYTmAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIGugMJdmlhdGx6YWFh0AsSogw5YhsKGWNvbS5odWJzcG90LkNSTUFwcFJlbGVhc2VqFQoTY29tLmh1YnNwb3QuYW5kcm9pZHgAiAEA0gwCEAHaDCUKChDw95yB0bTVlhkSAgEDGg0Y0NCU7lQgtoOSmq4FQAFKAhAfmg0BEqoNAlVTyA0B0g2IAmh0dHBzOi8vd3d3Lmh1YnNwb3QuY29tL2NybS9lMDEwYT91dG1fc291cmNlPWRlbWFuZGdlbiZ1dG1fbWVkaXVtPXBhaWQmdXRtX2NhbXBhaWduPUNSTV9Qb3J0YWxzX0VOX05BTV9OQU1fRGVtYW5kR2VuX1ZhcmlvdXNfZ2cwMTEwX2NfMjI3Nzk2MDMwMjRfJnV0bV9pZD04MDAxMjMxNTU2NDMmdXRtX2NvbnRlbnQ9e2NvbnRlbnR9JmNxX2NtcD0yMjc3OTYwMzAyNCZjcV9wbGFjPSZjcV9uZXQ9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMjc3OTYwMzAyNLgT____________AbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcWCAMYASABKAEwATgBQAFIAVABWAFgAqAXAakXFTKFYaWu8V66FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIxZ7R7ZLTlAMVBQXbAR2jrC_4EAEYBCAAEgJdwfD_BwE&num=4&cid=CAASqwHkaGbGAvnJrx16gX30CseWHXhpkxGGPDTEBFZE77mkTGa82ymXJMp41lQVj1wDfvm2URKl2l2YVQrEEn3zjFy7g7k2kfOrYhLnxxbphLxzMlGypBk9Uy0qqtuKkNKMjPstVa3h4qKSKg_Lvg9qsR50EvvVLx-jH6RjFltg3ioY728QW-sWe10Ib2D_wVMRRv75YdyTonpeDgdYGAwTmRi3taImQLyLjNzT_dg&sig=AOD64_0hUR1-olkZWaP1P5LECcSppdPGsA&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                  - generic [ref=e1263]:
+                    - generic [ref=e1265]:
+                      - generic [ref=e1266]: Sponsored
+                      - text: ·
+                    - generic [ref=e1268]: HubSpot
+                - button "My Ad Center" [ref=e1271]:
+                  - generic [ref=e1275]:
+                    - img
+            - generic [ref=e1280] [cursor=pointer]:
+              - link [ref=e1281]:
+                - /url: /watch?v=fZM3oX4xEyg&list=PLZoTAELRMXVM8Pf4U67L4UuDRgV4TNX9D
+                - generic [ref=e1293]: 8 videos
+              - generic [ref=e1296]:
+                - heading "Complete RAG Playlist" [level=3] [ref=e1297]:
+                  - link "Complete RAG Playlist" [ref=e1298]:
+                    - /url: /watch?v=fZM3oX4xEyg&list=PLZoTAELRMXVM8Pf4U67L4UuDRgV4TNX9D
+                - generic [ref=e1300]:
+                  - group [ref=e1301]:
+                    - link "Krish Naik" [ref=e1304]:
+                      - /url: /@krishnaik06
+                      - text: Krish Naik
+                      - img [ref=e1307]
+                    - generic [ref=e1308]: •
+                    - link "Playlist" [ref=e1311]:
+                      - /url: /@krishnaik06
+                  - group [ref=e1312]
+                  - group [ref=e1313]:
+                    - link "Introduction To Undertsanding RAG(Retrieval-Augmented Generation) · 20:40" [ref=e1315]:
+                      - /url: /watch?v=fZM3oX4xEyg&list=PLZoTAELRMXVM8Pf4U67L4UuDRgV4TNX9D
+                  - group [ref=e1316]:
+                    - link "2-Build RAG Pipeline From Scratch-Data Ingestion to Vector DB Pipeline-Part 1 · 59:08" [ref=e1318]:
+                      - /url: /watch?v=MykcjWPJ6T4&list=PLZoTAELRMXVM8Pf4U67L4UuDRgV4TNX9D
+                  - group [ref=e1319]
+                  - group [ref=e1320]:
+                    - link "View full playlist" [ref=e1323]:
+                      - /url: /playlist?list=PLZoTAELRMXVM8Pf4U67L4UuDRgV4TNX9D
+            - generic [ref=e1325] [cursor=pointer]:
+              - link [ref=e1326]:
+                - /url: /watch?v=z8sxaUw_f-M&list=PLZoTAELRMXVPjaAzURB77Kz0YXxj65tYz
+                - generic [ref=e1338]: 10 lessons
+              - generic [ref=e1341]:
+                - heading "Live Machine Learning" [level=3] [ref=e1342]:
+                  - link "Live Machine Learning" [ref=e1343]:
+                    - /url: /watch?v=z8sxaUw_f-M&list=PLZoTAELRMXVPjaAzURB77Kz0YXxj65tYz
+                - generic [ref=e1345]:
+                  - group [ref=e1346]:
+                    - link "Krish Naik" [ref=e1349]:
+                      - /url: /@krishnaik06
+                      - text: Krish Naik
+                      - img [ref=e1352]
+                    - generic [ref=e1353]: •
+                    - link "Course" [ref=e1356]:
+                      - /url: /@krishnaik06
+                  - group [ref=e1357]
+                  - group [ref=e1358]:
+                    - link "Announcing 7 Days Live Sessions On Machine Learning Algorithms(Feb 1- Feb7th) · 3:23" [ref=e1360]:
+                      - /url: /watch?v=z8sxaUw_f-M&list=PLZoTAELRMXVPjaAzURB77Kz0YXxj65tYz
+                  - group [ref=e1361]:
+                    - link "Live Day 1- Introduction To Machine Learning Algorithms For Data Science · 1:45:39" [ref=e1363]:
+                      - /url: /watch?v=4UJelID_ICw&list=PLZoTAELRMXVPjaAzURB77Kz0YXxj65tYz
+                  - group [ref=e1364]
+                  - group [ref=e1365]:
+                    - link "View full course" [ref=e1368]:
+                      - /url: /playlist?list=PLZoTAELRMXVPjaAzURB77Kz0YXxj65tYz
+            - generic [ref=e1370]:
+              - link [ref=e1372] [cursor=pointer]:
+                - /url: /watch?v=p4pHsuEf4Ms&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+              - generic [ref=e1374] [cursor=pointer]:
+                - generic [ref=e1375]:
+                  - heading "Generative AI Vs Agentic AI Vs AI Agents 17 minutes" [level=3] [ref=e1377]:
+                    - link "Generative AI Vs Agentic AI Vs AI Agents 17 minutes" [ref=e1378]:
+                      - /url: /watch?v=p4pHsuEf4Ms&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+                      - text: Generative AI Vs Agentic AI Vs AI Agents
+                  - generic [ref=e1381]:
+                    - generic [ref=e1382]: 568K views
+                    - generic [ref=e1383]: •1 year ago
+                - generic [ref=e1384]:
+                  - link "Go to channel Krish Naik" [ref=e1385]:
+                    - /url: /@krishnaik06
+                  - generic [ref=e1386]:
+                    - link "Krish Naik" [ref=e1390]:
+                      - /url: /@krishnaik06
+                    - img "Verified" [ref=e1395]
+                - generic [ref=e1397]:
+                  - text: In this video we will discuss about the differences between generative ai vs agentic ai vs AI agents. Agentic AI is an AI system that ...
+                  - tooltip "tooltip"
+                - generic [ref=e1400]:
+                  - generic [ref=e1401]:
+                    - generic [ref=e1404]: Summary
+                    - button "Krish Naik explores the fundamental differences between these concepts, explaining how LLMs generate content while agents utilize tool calls for specific tasks. The discussion highlights the collaborative nature of agentic systems in managing complex workflows, including the integration of human feedback." [ref=e1405]
+                    - text: ·
+                  - button "More" [ref=e1410]:
+                    - generic [ref=e1414]:
+                      - img
+            - generic [ref=e1419]:
+              - link [ref=e1421] [cursor=pointer]:
+                - /url: /watch?v=7FruOP4Vybg&pp=ygURa3Jpc2huYWlrIGNoYW5uZWzSBwkJBAsBhyohjO8%3D
+              - generic [ref=e1423] [cursor=pointer]:
+                - generic [ref=e1424]:
+                  - 'heading "Learn Claude before it replace you | Master Claude From Scratch | AI for Everyone: Session 1 2 hours, 4 minutes" [level=3] [ref=e1426]':
+                    - 'link "Learn Claude before it replace you | Master Claude From Scratch | AI for Everyone: Session 1 2 hours, 4 minutes" [ref=e1427]':
+                      - /url: /watch?v=7FruOP4Vybg&pp=ygURa3Jpc2huYWlrIGNoYW5uZWzSBwkJBAsBhyohjO8%3D
+                      - text: "Learn Claude before it replace you | Master Claude From Scratch | AI for Everyone: Session 1"
+                  - generic [ref=e1430]:
+                    - generic [ref=e1431]: 76K views
+                    - generic [ref=e1432]: •Streamed 1 month ago
+                - generic [ref=e1433]:
+                  - link "Go to channel Krish Naik" [ref=e1434]:
+                    - /url: /@krishnaik06
+                  - generic [ref=e1435]:
+                    - link "Krish Naik" [ref=e1439]:
+                      - /url: /@krishnaik06
+                    - img "Verified" [ref=e1444]
+                - generic [ref=e1446]:
+                  - text: "We're going LIVE today. Session 1 of AI for Everyone: From Tools to Systems. Today's topic: Claude - the most powerful AI ..."
+                  - tooltip "tooltip"
+                - generic [ref=e1449]:
+                  - generic [ref=e1450]:
+                    - generic [ref=e1453]: Summary
+                    - button "Krish Naik introduces an AI-powered, no-code learning series designed to make professionals AI-ready across various domains. This first session explores the Claude ecosystem, demonstrating how to treat the AI like an intern to build reusable skills, manage specialized tasks, and create interactive dashboards without needing any programming background." [ref=e1454]
+                    - text: ·
+                  - button "More" [ref=e1459]:
+                    - generic [ref=e1463]:
+                      - img
+            - generic [ref=e1468]:
+              - link [ref=e1470] [cursor=pointer]:
+                - /url: /watch?v=d2kxUVwWWwU&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+              - generic [ref=e1472] [cursor=pointer]:
+                - generic [ref=e1473]:
+                  - heading "Deep Learning Indepth Tutorials In 5 Hours With Krish Naik 5 hours, 42 minutes" [level=3] [ref=e1475]:
+                    - link "Deep Learning Indepth Tutorials In 5 Hours With Krish Naik 5 hours, 42 minutes" [ref=e1476]:
+                      - /url: /watch?v=d2kxUVwWWwU&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+                      - text: Deep Learning Indepth Tutorials In 5 Hours With Krish Naik
+                  - generic [ref=e1479]:
+                    - generic [ref=e1480]: 750K views
+                    - generic [ref=e1481]: •4 years ago
+                - generic [ref=e1482]:
+                  - link "Go to channel Krish Naik" [ref=e1483]:
+                    - /url: /@krishnaik06
+                  - generic [ref=e1484]:
+                    - link "Krish Naik" [ref=e1488]:
+                      - /url: /@krishnaik06
+                    - img "Verified" [ref=e1493]
+                - generic [ref=e1495]:
+                  - text: Please get all the materials and pdfs in the below link which is for free.
+                  - tooltip "tooltip"
+                - generic [ref=e1498]:
+                  - generic [ref=e1499]:
+                    - generic [ref=e1503]: 15 chapters
+                    - button "Introduction | AI vs ML vs DL vs Data Science | Why Deep Learning Is Becoming Popular? | Introduction To Perceptron | Working Of Perceptron With Weights And Bias | Forward Propogation,Backward Propogation And Weight Updateion Formula | Chain Rule Of Derivatives | Vanishing Gradient Problem | Different types Of Activation Functions | Different types Of Loss functions | Different type Of Optimizers | Practical Implementation OF ANN | Black Box Models VsWhite Box Models | Convolutional Neural Network | Practical Implementation Of CNN" [ref=e1504]
+                  - button "More" [ref=e1509]:
+                    - generic [ref=e1513]:
+                      - img
+            - generic [ref=e1518]:
+              - link [ref=e1520] [cursor=pointer]:
+                - /url: /watch?v=fQw1_U22URk&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+              - generic [ref=e1522] [cursor=pointer]:
+                - generic [ref=e1523]:
+                  - heading "Live Day 1-Building AI Agents Crash Course 2 hours, 26 minutes" [level=3] [ref=e1525]:
+                    - link "Live Day 1-Building AI Agents Crash Course 2 hours, 26 minutes" [ref=e1526]:
+                      - /url: /watch?v=fQw1_U22URk&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+                      - text: Live Day 1-Building AI Agents Crash Course
+                  - generic [ref=e1529]:
+                    - generic [ref=e1530]: 54K views
+                    - generic [ref=e1531]: •Streamed 3 months ago
+                - generic [ref=e1532]:
+                  - link "Go to channel Krish Naik" [ref=e1533]:
+                    - /url: /@krishnaik06
+                  - generic [ref=e1534]:
+                    - link "Krish Naik" [ref=e1538]:
+                      - /url: /@krishnaik06
+                    - img "Verified" [ref=e1543]
+                - generic [ref=e1545]:
+                  - text: "Enroll in the free course: https://learn.krishnaikacademy.com/l/7fde04a122 We're launching the Modern Route-Full Stack ..."
+                  - tooltip "tooltip"
+                - generic [ref=e1548]:
+                  - generic [ref=e1549]:
+                    - generic [ref=e1552]: Summary
+                    - button "Sunny Savvita kicks off a two-week crash course on building AI agents, focusing on the core concepts, framework differences, and real-world project implementation. Participants will set up their development environment, explore the agentic workflow, and learn to use GitHub Copilot for code generation." [ref=e1553]
+                    - text: ·
+                  - button "More" [ref=e1558]:
+                    - generic [ref=e1562]:
+                      - img
+            - generic [ref=e1567]:
+              - link [ref=e1569] [cursor=pointer]:
+                - /url: /watch?v=uaRKRE8oDZ4&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+              - generic [ref=e1571] [cursor=pointer]:
+                - generic [ref=e1572]:
+                  - heading "AI Learning Path For 2026- Data Science, Generative and Agentic AI Roadmap 14 minutes, 43 seconds" [level=3] [ref=e1574]:
+                    - link "AI Learning Path For 2026- Data Science, Generative and Agentic AI Roadmap 14 minutes, 43 seconds" [ref=e1575]:
+                      - /url: /watch?v=uaRKRE8oDZ4&pp=ygURa3Jpc2huYWlrIGNoYW5uZWw%3D
+                      - text: AI Learning Path For 2026- Data Science, Generative and Agentic AI Roadmap
+                  - generic [ref=e1578]:
+                    - generic [ref=e1579]: 86K views
+                    - generic [ref=e1580]: •2 months ago
+                - generic [ref=e1581]:
+                  - link "Go to channel Krish Naik" [ref=e1582]:
+                    - /url: /@krishnaik06
+                  - generic [ref=e1583]:
+                    - link "Krish Naik" [ref=e1587]:
+                      - /url: /@krishnaik06
+                    - img "Verified" [ref=e1592]
+                - generic [ref=e1594]:
+                  - text: "Check out the roadmap: https://www.krishnaik.in/ai-roadmaps Just a day left The Wait Is Over – Learn AI the MODERN Way in ..."
+                  - tooltip "tooltip"
+                - generic [ref=e1597]:
+                  - generic [ref=e1598]:
+                    - generic [ref=e1601]: Summary
+                    - button "Krish Naik outlines structured learning paths for mastering Data Science, Generative AI, and Agentic AI, categorized by experience level. The interactive roadmap provides direct access to free YouTube playlists, Udemy courses, and comprehensive live bootcamps for hands-on project experience." [ref=e1602]
+                    - text: ·
+                  - button "More" [ref=e1607]:
+                    - generic [ref=e1611]:
+                      - img
+            - generic [ref=e1616] [cursor=pointer]:
+              - link [ref=e1617]:
+                - /url: /watch?v=4UJelID_ICw&list=PL_7lAqjuyAkkbINx4QmYcLs8W5_SC-zwa
+                - generic [ref=e1629]: 8 videos
+              - generic [ref=e1632]:
+                - heading "Machine learning Algorithms Krish Naik" [level=3] [ref=e1633]:
+                  - link "Machine learning Algorithms Krish Naik" [ref=e1634]:
+                    - /url: /watch?v=4UJelID_ICw&list=PL_7lAqjuyAkkbINx4QmYcLs8W5_SC-zwa
+                - generic [ref=e1636]:
+                  - group [ref=e1637]:
+                    - link "Mangaljit Singh" [ref=e1640]:
+                      - /url: /@cinematoart1621
+                    - generic [ref=e1641]: •
+                    - link "Playlist" [ref=e1644]:
+                      - /url: /@cinematoart1621
+                  - group [ref=e1645]
+                  - group [ref=e1646]:
+                    - link "Live Day 1- Introduction To Machine Learning Algorithms For Data Science · 1:45:39" [ref=e1648]:
+                      - /url: /watch?v=4UJelID_ICw&list=PL_7lAqjuyAkkbINx4QmYcLs8W5_SC-zwa
+                  - group [ref=e1649]:
+                    - link "Live Day 2- Discussing Ridge, Lasso And Logistic Regression Machine Learning Algorithms · 1:52:41" [ref=e1651]:
+                      - /url: /watch?v=vaQxdBEcBzU&list=PL_7lAqjuyAkkbINx4QmYcLs8W5_SC-zwa
+                  - group [ref=e1652]
+                  - group [ref=e1653]:
+                    - link "View full playlist" [ref=e1656]:
+                      - /url: /playlist?list=PL_7lAqjuyAkkbINx4QmYcLs8W5_SC-zwa

@@ -1,0 +1,1199 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]:
+          - generic [ref=e237]:
+            - img
+        - link "YouTube Home" [ref=e238] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e243]:
+            - img
+        - button "Skip navigation" [ref=e247] [cursor=pointer]:
+          - generic [ref=e248]: Skip navigation
+      - generic [ref=e12]:
+        - search [ref=e13]:
+          - generic [ref=e14]:
+            - combobox "Search" [expanded] [ref=e252]
+            - button "Search" [ref=e18] [cursor=pointer]:
+              - generic [ref=e254]:
+                - img
+        - generic [ref=e256]:
+          - button "Search with your voice" [ref=e258] [cursor=pointer]:
+            - generic [ref=e262]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e266]:
+        - button "Settings" [ref=e271] [cursor=pointer]:
+          - generic [ref=e274]:
+            - img
+        - link "Sign in" [ref=e277] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fwatch%253Fv%253DrV3HJ4LEZ7k&hl=en&ec=65620
+          - generic [ref=e281]:
+            - img
+          - generic [ref=e282]: Sign in
+  - main [ref=e286]:
+    - generic [ref=e287]:
+      - generic [ref=e289]:
+        - complementary [ref=e296]:
+          - generic "YouTube Video Player" [ref=e299]:
+            - button "Channel watermark" [ref=e1458] [cursor=pointer]:
+              - img "Channel watermark" [ref=e1459]
+            - generic [ref=e1463]: Hello all, my name is Krishna and
+            - generic [ref=e327]:
+              - slider "Seek slider" [ref=e329] [cursor=pointer]
+              - generic [ref=e339]:
+                - generic [ref=e340]:
+                  - button "Play keyboard shortcut k" [ref=e1502] [cursor=pointer]:
+                    - img
+                  - generic [ref=e342]:
+                    - button "Mute (m)" [ref=e344] [cursor=pointer]:
+                      - img
+                    - slider "Volume"
+                  - button "0 Minutes 2 Seconds of 11 Hours 13 Minutes 25 Seconds" [ref=e1503] [cursor=pointer]: 0:02 / 11:13:25
+                  - button "Introduction" [ref=e1505] [cursor=pointer]:
+                    - generic "Introduction" [ref=e1506]
+                    - generic [ref=e1507]:
+                      - img
+                - generic [ref=e349]:
+                  - generic [ref=e350]:
+                    - button "Autoplay is on" [ref=e1508] [cursor=pointer]
+                    - button "Subtitles/closed captions unavailable" [pressed] [ref=e351] [cursor=pointer]:
+                      - generic [ref=e352]:
+                        - img
+                    - button "Settings" [ref=e353] [cursor=pointer]:
+                      - img
+                  - generic [ref=e354]:
+                    - button "Theater mode (t)" [ref=e355] [cursor=pointer]:
+                      - img
+                    - button "Full screen (f)" [ref=e356] [cursor=pointer]:
+                      - img
+        - generic [ref=e357]:
+          - generic [ref=e358]:
+            - generic [ref=e360]:
+              - heading "Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals" [level=1] [ref=e362]
+              - generic [ref=e363]:
+                - generic [ref=e364]:
+                  - generic [ref=e365]:
+                    - link [ref=e366] [cursor=pointer]:
+                      - /url: /@krishnaik06
+                    - generic [ref=e368]:
+                      - generic [ref=e369]:
+                        - generic "Krish Naik" [ref=e372]:
+                          - link "Krish Naik" [ref=e373] [cursor=pointer]:
+                            - /url: /@krishnaik06
+                        - img "Verified" [ref=e378]:
+                          - generic [ref=e381]:
+                            - img
+                      - generic "1.42 million subscribers" [ref=e382]: 1.42M subscribers
+                    - button "Join this channel" [ref=e389] [cursor=pointer]:
+                      - generic [ref=e390]: Join
+                  - generic [ref=e397]:
+                    - button "Subscribe to Krish Naik." [ref=e399] [cursor=pointer]:
+                      - generic [ref=e400]: Subscribe
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img
+                      - generic:
+                        - img
+                - generic [ref=e407]:
+                  - generic [ref=e408]:
+                    - generic [ref=e412]:
+                      - button "like this video along with 5,539 other people" [ref=e416] [cursor=pointer]:
+                        - generic [ref=e420]:
+                          - img
+                        - generic [ref=e421]: 5.5K
+                      - button "Dislike this video" [ref=e428] [cursor=pointer]:
+                        - generic [ref=e432]:
+                          - img
+                    - button "Share" [ref=e438] [cursor=pointer]:
+                      - generic [ref=e442]:
+                        - img
+                      - generic [ref=e443]: Share
+                  - button "Save to playlist" [ref=e450] [cursor=pointer]:
+                    - generic [ref=e454]:
+                      - img
+                    - generic [ref=e455]: Save
+                  - button "More actions" [ref=e471] [cursor=pointer]:
+                    - generic [ref=e475]:
+                      - img
+              - generic [ref=e481] [cursor=pointer]:
+                - generic [ref=e482]:
+                  - generic [ref=e484]: 88K views 3 days ago
+                  - tooltip "tooltip"
+                - generic [ref=e485]:
+                  - generic [ref=e486]:
+                    - generic [ref=e1511]: This is a complete course on learning Generative ai and agentic with Langchain and Langgraph. We have included all the topics from RAG, vectorless rag, Deep agents, Guardrails, LLM Evaluation and LLM Gateways Techniques
+                    - generic: …
+                  - button "...more" [ref=e490]
+            - text: •
+          - generic [ref=e493]:
+            - generic [ref=e494]:
+              - generic [ref=e495]:
+                - heading "152 Comments" [level=2] [ref=e1513]:
+                  - generic [ref=e498]: 152 Comments
+                - generic [ref=e1516]:
+                  - tooltip "tooltip"
+                  - group [ref=e1518]:
+                    - button "Sort comments" [ref=e1520] [cursor=pointer]:
+                      - generic [ref=e1523]:
+                        - img
+                      - generic [ref=e1524]: Sort by
+              - generic [ref=e1526]:
+                - img "Default profile photo" [ref=e1528]
+                - textbox [ref=e1530]
+            - generic [ref=e499]:
+              - generic [ref=e1531]:
+                - generic [ref=e1535]:
+                  - button "@krishnaik06" [ref=e1537] [cursor=pointer]
+                  - generic [ref=e1541]:
+                    - generic [ref=e1542]:
+                      - generic [ref=e1544]:
+                        - generic [ref=e1547]:
+                          - img
+                        - generic [ref=e1548]: Pinned by @krishnaik06
+                      - generic [ref=e1549]:
+                        - heading [level=3]
+                        - generic [ref=e1551]:
+                          - link "@krishnaik06" [ref=e1552] [cursor=pointer]:
+                            - /url: /@krishnaik06
+                            - generic "@krishnaik06" [ref=e1556]
+                          - generic [ref=e1559]:
+                            - img
+                        - link "3 days ago (edited)" [ref=e1561] [cursor=pointer]:
+                          - /url: /watch?v=rV3HJ4LEZ7k&lc=UgyYfg1GqZcad-BHQHl4AaABAg&pp=0gcJCSIANpG00pGi
+                    - generic [ref=e1565]:
+                      - text: Join our Agentic AI Specialization bootcamp Visit
+                      - link "https://krishnaik.in/liveclasses" [ref=e1567] [cursor=pointer]:
+                        - /url: https://www.youtube.com/redirect?event=comments&redir_token=QUFFLUhqbFZraGpEcmtsTnZoWUpYT0JvZnpySHBnazUzQXxBQ3Jtc0trR1U4SGhrSkpDQVltSkVpcm1TSG5kQjFHNGo4T1NHUkxxejlEeGNYOG1CbTFBS0FGVnRTRzF1V0ZLN1NUak9valdWSU5NdzN0MVJRUktOcVJnczNURkFBNzdoU09HSzZfNjRGY1pBRjhHYnVqRXIzNA&q=https%3A%2F%2Fkrishnaik.in%2Fliveclasses
+                    - generic [ref=e1569]:
+                      - generic [ref=e1570]:
+                        - button "Like this comment along with 14 other people" [ref=e1572] [cursor=pointer]:
+                          - generic [ref=e1576]:
+                            - img
+                        - tooltip "tooltip"
+                      - generic [ref=e1580]: "14"
+                      - generic [ref=e1581]:
+                        - button "Dislike this comment" [ref=e1583] [cursor=pointer]:
+                          - generic [ref=e1587]:
+                            - img
+                        - tooltip "tooltip"
+                      - generic [ref=e1592]:
+                        - generic [ref=e1593]:
+                          - button "Heart" [disabled]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img
+                        - tooltip "tooltip"
+                      - button "Reply" [ref=e1596] [cursor=pointer]:
+                        - generic [ref=e1597]: Reply
+                - button "2 replies" [ref=e1611] [cursor=pointer]:
+                  - generic [ref=e1612]: 2 replies
+                  - generic [ref=e1616]:
+                    - img
+              - generic [ref=e1621]:
+                - generic [ref=e1625]:
+                  - button "@ganeshsuresh4723" [ref=e1627] [cursor=pointer]
+                  - generic [ref=e1631]:
+                    - generic [ref=e1633]:
+                      - heading "@ganeshsuresh4723" [level=3] [ref=e1634]:
+                        - link "@ganeshsuresh4723" [ref=e1635] [cursor=pointer]:
+                          - /url: /@ganeshsuresh4723
+                      - link "6 hours ago" [ref=e1637] [cursor=pointer]:
+                        - /url: /watch?v=rV3HJ4LEZ7k&lc=UgzKsSPpO1-OL-FK4r14AaABAg
+                    - generic [ref=e1640]: Krish because of you I got a job. Huge respect. God will give everything to u .
+                    - generic [ref=e1642]:
+                      - generic [ref=e1643]:
+                        - button "Like this comment along with 1 other person" [ref=e1645] [cursor=pointer]:
+                          - generic [ref=e1649]:
+                            - img
+                        - tooltip "tooltip"
+                      - generic [ref=e1653]: "1"
+                      - generic [ref=e1654]:
+                        - button "Dislike this comment" [ref=e1656] [cursor=pointer]:
+                          - generic [ref=e1660]:
+                            - img
+                        - tooltip "tooltip"
+                      - generic [ref=e1665]:
+                        - generic [ref=e1666]:
+                          - button "Heart" [disabled]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - img
+                        - tooltip "tooltip"
+                      - button "Reply" [ref=e1669] [cursor=pointer]:
+                        - generic [ref=e1670]: Reply
+                - button "1 reply" [ref=e1684] [cursor=pointer]:
+                  - generic [ref=e1685]: 1 reply
+                  - generic [ref=e1689]:
+                    - img
+              - generic [ref=e1698]:
+                - button "@AVYugesh" [ref=e1700] [cursor=pointer]
+                - generic [ref=e1702]:
+                  - generic [ref=e1704]:
+                    - heading "@AVYugesh" [level=3] [ref=e1705]:
+                      - link "@AVYugesh" [ref=e1706] [cursor=pointer]:
+                        - /url: /@AVYugesh
+                    - link "1 day ago" [ref=e1708] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgzN9TytvVqlPtXNC4p4AaABAg
+                  - generic [ref=e1711]: Awesome to see all in a single video.
+                  - generic [ref=e1713]:
+                    - generic [ref=e1714]:
+                      - button "Like this comment along with 1 other person" [ref=e1716] [cursor=pointer]:
+                        - generic [ref=e1720]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e1724]: "1"
+                    - generic [ref=e1725]:
+                      - button "Dislike this comment" [ref=e1727] [cursor=pointer]:
+                        - generic [ref=e1731]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e1737] [cursor=pointer]:
+                      - generic [ref=e1738]: Reply
+              - generic [ref=e1746]:
+                - button "@pythonyousufparyani8407" [ref=e1748] [cursor=pointer]
+                - generic [ref=e1750]:
+                  - generic [ref=e1752]:
+                    - heading "@pythonyousufparyani8407" [level=3] [ref=e1753]:
+                      - link "@pythonyousufparyani8407" [ref=e1754] [cursor=pointer]:
+                        - /url: /@pythonyousufparyani8407
+                    - link "3 days ago (edited)" [ref=e1756] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=Ugw1KYNKF0q1KtVfq2x4AaABAg
+                  - generic [ref=e1759]: Thank you so much! We really needed this new course.
+                  - generic [ref=e1761]:
+                    - generic [ref=e1762]:
+                      - button "Like this comment along with 1 other person" [ref=e1764] [cursor=pointer]:
+                        - generic [ref=e1768]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e1772]: "1"
+                    - generic [ref=e1773]:
+                      - button "Dislike this comment" [ref=e1775] [cursor=pointer]:
+                        - generic [ref=e1779]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e1785] [cursor=pointer]:
+                      - generic [ref=e1786]: Reply
+              - generic [ref=e1794]:
+                - button "@VendamaniMani-m8g2b" [ref=e1796] [cursor=pointer]
+                - generic [ref=e1798]:
+                  - generic [ref=e1800]:
+                    - heading "@VendamaniMani-m8g2b" [level=3] [ref=e1801]:
+                      - link "@VendamaniMani-m8g2b" [ref=e1802] [cursor=pointer]:
+                        - /url: /@VendamaniMani-m8g2b
+                    - link "1 day ago" [ref=e1804] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgxtonfZwlxTdxnUK154AaABAg
+                  - generic [ref=e1807]: Great video! Really enjoyed it.
+                  - generic [ref=e1809]:
+                    - generic [ref=e1810]:
+                      - button "Like this comment along with 0 other people" [ref=e1812] [cursor=pointer]:
+                        - generic [ref=e1816]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e1820]:
+                      - button "Dislike this comment" [ref=e1822] [cursor=pointer]:
+                        - generic [ref=e1826]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e1832] [cursor=pointer]:
+                      - generic [ref=e1833]: Reply
+              - generic [ref=e1841]:
+                - button "@entertainme373" [ref=e1843] [cursor=pointer]
+                - generic [ref=e1845]:
+                  - generic [ref=e1847]:
+                    - heading "@entertainme373" [level=3] [ref=e1848]:
+                      - link "@entertainme373" [ref=e1849] [cursor=pointer]:
+                        - /url: /@entertainme373
+                    - link "3 days ago" [ref=e1851] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=Ugx0tvevotyo6onmwlh4AaABAg
+                  - generic [ref=e1855]: Great course, thanks krishh
+                  - generic [ref=e1858]:
+                    - generic [ref=e1859]:
+                      - button "Like this comment along with 2 other people" [ref=e1861] [cursor=pointer]:
+                        - generic [ref=e1865]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e1869]: "2"
+                    - generic [ref=e1870]:
+                      - button "Dislike this comment" [ref=e1872] [cursor=pointer]:
+                        - generic [ref=e1876]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e1882] [cursor=pointer]:
+                      - generic [ref=e1883]: Reply
+              - generic [ref=e1891]:
+                - button "@shivakumarbhootham4576" [ref=e1893] [cursor=pointer]
+                - generic [ref=e1895]:
+                  - generic [ref=e1897]:
+                    - heading "@shivakumarbhootham4576" [level=3] [ref=e1898]:
+                      - link "@shivakumarbhootham4576" [ref=e1899] [cursor=pointer]:
+                        - /url: /@shivakumarbhootham4576
+                    - link "3 days ago" [ref=e1901] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgyswA9NCORGNqEXla94AaABAg
+                  - generic [ref=e1904]: I just searched for an Agentic AI full course. I chose your video because I really like your teaching style and your voice. I am definitely going to watch this from start to finish!
+                  - generic [ref=e1906]:
+                    - generic [ref=e1907]:
+                      - button "Like this comment along with 0 other people" [ref=e1909] [cursor=pointer]:
+                        - generic [ref=e1913]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e1917]:
+                      - button "Dislike this comment" [ref=e1919] [cursor=pointer]:
+                        - generic [ref=e1923]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e1929] [cursor=pointer]:
+                      - generic [ref=e1930]: Reply
+              - generic [ref=e1938]:
+                - button "@NeloyGhosh-z2s" [ref=e1940] [cursor=pointer]
+                - generic [ref=e1942]:
+                  - generic [ref=e1944]:
+                    - heading "@NeloyGhosh-z2s" [level=3] [ref=e1945]:
+                      - link "@NeloyGhosh-z2s" [ref=e1946] [cursor=pointer]:
+                        - /url: /@NeloyGhosh-z2s
+                    - link "3 days ago" [ref=e1948] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgyKuB8vh0ddcvOsXzZ4AaABAg
+                  - generic [ref=e1951]: Wonderful series need to finish it
+                  - generic [ref=e1953]:
+                    - generic [ref=e1954]:
+                      - button "Like this comment along with 0 other people" [ref=e1956] [cursor=pointer]:
+                        - generic [ref=e1960]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e1964]:
+                      - button "Dislike this comment" [ref=e1966] [cursor=pointer]:
+                        - generic [ref=e1970]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e1976] [cursor=pointer]:
+                      - generic [ref=e1977]: Reply
+              - generic [ref=e1985]:
+                - button "@Sneh_namdev" [ref=e1987] [cursor=pointer]
+                - generic [ref=e1989]:
+                  - generic [ref=e1991]:
+                    - heading "@Sneh_namdev" [level=3] [ref=e1992]:
+                      - link "@Sneh_namdev" [ref=e1993] [cursor=pointer]:
+                        - /url: /@Sneh_namdev
+                    - link "3 days ago" [ref=e1995] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=Ugz_nHzgOgvFE4FAhmJ4AaABAg
+                  - generic [ref=e1999]: Krish sir's another banger masterclass
+                  - generic [ref=e2002]:
+                    - generic [ref=e2003]:
+                      - button "Like this comment along with 1 other person" [ref=e2005] [cursor=pointer]:
+                        - generic [ref=e2009]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2013]: "1"
+                    - generic [ref=e2014]:
+                      - button "Dislike this comment" [ref=e2016] [cursor=pointer]:
+                        - generic [ref=e2020]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2026] [cursor=pointer]:
+                      - generic [ref=e2027]: Reply
+              - generic [ref=e2035]:
+                - button "@negiranbir109" [ref=e2037] [cursor=pointer]
+                - generic [ref=e2039]:
+                  - generic [ref=e2041]:
+                    - heading "@negiranbir109" [level=3] [ref=e2042]:
+                      - link "@negiranbir109" [ref=e2043] [cursor=pointer]:
+                        - /url: /@negiranbir109
+                    - link "1 day ago" [ref=e2045] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgxFXYMrJIY-mrD8SXB4AaABAg
+                  - generic [ref=e2048]: Awesome bro - thanks for this.
+                  - generic [ref=e2050]:
+                    - generic [ref=e2051]:
+                      - button "Like this comment along with 1 other person" [ref=e2053] [cursor=pointer]:
+                        - generic [ref=e2057]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2061]: "1"
+                    - generic [ref=e2062]:
+                      - button "Dislike this comment" [ref=e2064] [cursor=pointer]:
+                        - generic [ref=e2068]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2074] [cursor=pointer]:
+                      - generic [ref=e2075]: Reply
+              - generic [ref=e2083]:
+                - button "@prasankumarbongale2233" [ref=e2085] [cursor=pointer]
+                - generic [ref=e2087]:
+                  - generic [ref=e2089]:
+                    - heading "@prasankumarbongale2233" [level=3] [ref=e2090]:
+                      - link "@prasankumarbongale2233" [ref=e2091] [cursor=pointer]:
+                        - /url: /@prasankumarbongale2233
+                    - link "3 days ago" [ref=e2093] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgyDsGpdH7gpbuRVGrd4AaABAg
+                  - generic [ref=e2096]: This is incredible. Thanks for guiding us on these topic
+                  - generic [ref=e2098]:
+                    - generic [ref=e2099]:
+                      - button "Like this comment along with 0 other people" [ref=e2101] [cursor=pointer]:
+                        - generic [ref=e2105]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2109]:
+                      - button "Dislike this comment" [ref=e2111] [cursor=pointer]:
+                        - generic [ref=e2115]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2121] [cursor=pointer]:
+                      - generic [ref=e2122]: Reply
+              - generic [ref=e2130]:
+                - button "@aryanmehta8110" [ref=e2132] [cursor=pointer]
+                - generic [ref=e2134]:
+                  - generic [ref=e2136]:
+                    - heading "@aryanmehta8110" [level=3] [ref=e2137]:
+                      - link "@aryanmehta8110" [ref=e2138] [cursor=pointer]:
+                        - /url: /@aryanmehta8110
+                    - link "1 day ago" [ref=e2140] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=Ugxklp3MOHUkUst9ifl4AaABAg
+                  - generic [ref=e2143]: Great thanks a lot ! No words for your dedication. Looking forward to courses like these
+                  - generic [ref=e2145]:
+                    - generic [ref=e2146]:
+                      - button "Like this comment along with 1 other person" [ref=e2148] [cursor=pointer]:
+                        - generic [ref=e2152]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2156]: "1"
+                    - generic [ref=e2157]:
+                      - button "Dislike this comment" [ref=e2159] [cursor=pointer]:
+                        - generic [ref=e2163]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2169] [cursor=pointer]:
+                      - generic [ref=e2170]: Reply
+              - generic [ref=e2178]:
+                - button "@UsamaYusufimam" [ref=e2180] [cursor=pointer]
+                - generic [ref=e2182]:
+                  - generic [ref=e2184]:
+                    - heading "@UsamaYusufimam" [level=3] [ref=e2185]:
+                      - link "@UsamaYusufimam" [ref=e2186] [cursor=pointer]:
+                        - /url: /@UsamaYusufimam
+                    - link "1 day ago" [ref=e2188] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgzTait_o8zcDTR_tfN4AaABAg
+                  - generic [ref=e2191]: Thank you for the great content!
+                  - generic [ref=e2193]:
+                    - generic [ref=e2194]:
+                      - button "Like this comment along with 0 other people" [ref=e2196] [cursor=pointer]:
+                        - generic [ref=e2200]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2204]:
+                      - button "Dislike this comment" [ref=e2206] [cursor=pointer]:
+                        - generic [ref=e2210]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2216] [cursor=pointer]:
+                      - generic [ref=e2217]: Reply
+              - generic [ref=e2225]:
+                - button "@rambabuposa5082" [ref=e2227] [cursor=pointer]
+                - generic [ref=e2229]:
+                  - generic [ref=e2231]:
+                    - heading "@rambabuposa5082" [level=3] [ref=e2232]:
+                      - link "@rambabuposa5082" [ref=e2233] [cursor=pointer]:
+                        - /url: /@rambabuposa5082
+                    - link "2 days ago" [ref=e2235] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgyPvXc7W1-jhrLs1Il4AaABAg
+                  - generic [ref=e2238]: Fantastic vidoe Krish, love your content on all up-todate AI concepts
+                  - generic [ref=e2240]:
+                    - generic [ref=e2241]:
+                      - button "Like this comment along with 1 other person" [ref=e2243] [cursor=pointer]:
+                        - generic [ref=e2247]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2251]: "1"
+                    - generic [ref=e2252]:
+                      - button "Dislike this comment" [ref=e2254] [cursor=pointer]:
+                        - generic [ref=e2258]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2264] [cursor=pointer]:
+                      - generic [ref=e2265]: Reply
+              - generic [ref=e2273]:
+                - button "@bandaragunarathna4340" [ref=e2275] [cursor=pointer]
+                - generic [ref=e2277]:
+                  - generic [ref=e2279]:
+                    - heading "@bandaragunarathna4340" [level=3] [ref=e2280]:
+                      - link "@bandaragunarathna4340" [ref=e2281] [cursor=pointer]:
+                        - /url: /@bandaragunarathna4340
+                    - link "3 days ago" [ref=e2283] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgxFtMhKfIlDjocQHyN4AaABAg&pp=0gcJCSIANpG00pGi
+                  - generic [ref=e2286]: Krish, You are a very special human being. Thank you - on behalf of all humanity.
+                  - generic [ref=e2288]:
+                    - generic [ref=e2289]:
+                      - button "Like this comment along with 29 other people" [ref=e2291] [cursor=pointer]:
+                        - generic [ref=e2295]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2299]: "29"
+                    - generic [ref=e2300]:
+                      - button "Dislike this comment" [ref=e2302] [cursor=pointer]:
+                        - generic [ref=e2306]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2311]:
+                      - generic [ref=e2312]:
+                        - button "Heart" [disabled]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - img
+                          - generic:
+                            - generic:
+                              - generic:
+                                - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2315] [cursor=pointer]:
+                      - generic [ref=e2316]: Reply
+              - generic [ref=e2324]:
+                - button "@siddheshchendvankar6184" [ref=e2326] [cursor=pointer]
+                - generic [ref=e2328]:
+                  - generic [ref=e2330]:
+                    - heading "@siddheshchendvankar6184" [level=3] [ref=e2331]:
+                      - link "@siddheshchendvankar6184" [ref=e2332] [cursor=pointer]:
+                        - /url: /@siddheshchendvankar6184
+                    - link "1 day ago" [ref=e2334] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgxjIJWySL_ZHeiBSLl4AaABAg
+                  - generic [ref=e2337]: Great Thanks Krish excellent video
+                  - generic [ref=e2339]:
+                    - generic [ref=e2340]:
+                      - button "Like this comment along with 1 other person" [ref=e2342] [cursor=pointer]:
+                        - generic [ref=e2346]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2350]: "1"
+                    - generic [ref=e2351]:
+                      - button "Dislike this comment" [ref=e2353] [cursor=pointer]:
+                        - generic [ref=e2357]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2363] [cursor=pointer]:
+                      - generic [ref=e2364]: Reply
+              - generic [ref=e2372]:
+                - button "@bajrabahu581" [ref=e2374] [cursor=pointer]
+                - generic [ref=e2376]:
+                  - generic [ref=e2378]:
+                    - heading "@bajrabahu581" [level=3] [ref=e2379]:
+                      - link "@bajrabahu581" [ref=e2380] [cursor=pointer]:
+                        - /url: /@bajrabahu581
+                    - link "2 days ago" [ref=e2382] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=Ugzpgpio2VIAwRDgjvV4AaABAg&pp=0gcJCSIANpG00pGi
+                  - generic [ref=e2386]: Love and respect
+                  - generic [ref=e2389]:
+                    - generic [ref=e2390]:
+                      - button "Like this comment along with 1 other person" [ref=e2392] [cursor=pointer]:
+                        - generic [ref=e2396]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2400]: "1"
+                    - generic [ref=e2401]:
+                      - button "Dislike this comment" [ref=e2403] [cursor=pointer]:
+                        - generic [ref=e2407]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2413] [cursor=pointer]:
+                      - generic [ref=e2414]: Reply
+              - generic [ref=e2422]:
+                - button "@respect_O" [ref=e2424] [cursor=pointer]
+                - generic [ref=e2426]:
+                  - generic [ref=e2428]:
+                    - heading "@respect_O" [level=3] [ref=e2429]:
+                      - link "@respect_O" [ref=e2430] [cursor=pointer]:
+                        - /url: /@respect_O
+                    - link "6 hours ago" [ref=e2432] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=Ugzjpqi-zCCN_6gpfIh4AaABAg
+                  - generic [ref=e2433]:
+                    - generic [ref=e2436]:
+                      - text: Please bring an interview session with someone who has actually cracked an AI Engineer interview. We want to know what kind of questions companies are asking nowadays — like GenAI, LLMs, RAG, LangChain, system design, coding rounds, projects, deployment, etc. It will help students prepare for real interviews
+                      - text: ”. Plz make video in MCP playlist add the video of FastMCP 3.0 there are very big update have came SSE, authorization,mcp apps extention and many more etc
+                    - button "Read more" [ref=e2438] [cursor=pointer]
+                  - generic [ref=e2440]:
+                    - generic [ref=e2441]:
+                      - button "Like this comment along with 1 other person" [ref=e2443] [cursor=pointer]:
+                        - generic [ref=e2447]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2451]: "1"
+                    - generic [ref=e2452]:
+                      - button "Dislike this comment" [ref=e2454] [cursor=pointer]:
+                        - generic [ref=e2458]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2464] [cursor=pointer]:
+                      - generic [ref=e2465]: Reply
+              - generic [ref=e2473]:
+                - button "@vnbllab" [ref=e2475] [cursor=pointer]
+                - generic [ref=e2477]:
+                  - generic [ref=e2479]:
+                    - heading "@vnbllab" [level=3] [ref=e2480]:
+                      - link "@vnbllab" [ref=e2481] [cursor=pointer]:
+                        - /url: /@vnbllab
+                    - link "3 days ago" [ref=e2483] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgyWOGg2cpoMGVIZo8F4AaABAg
+                  - generic [ref=e2486]: Thanks you so much sir , after learning complete data science of 100hr from you this is incredible to learn
+                  - generic [ref=e2488]:
+                    - generic [ref=e2489]:
+                      - button "Like this comment along with 0 other people" [ref=e2491] [cursor=pointer]:
+                        - generic [ref=e2495]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2499]:
+                      - button "Dislike this comment" [ref=e2501] [cursor=pointer]:
+                        - generic [ref=e2505]:
+                          - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2511] [cursor=pointer]:
+                      - generic [ref=e2512]: Reply
+              - generic [ref=e2520]:
+                - button "@AnimeAficionado28" [ref=e2522] [cursor=pointer]
+                - generic [ref=e2524]:
+                  - generic [ref=e2526]:
+                    - heading "@AnimeAficionado28" [level=3] [ref=e2527]:
+                      - link "@AnimeAficionado28" [ref=e2528] [cursor=pointer]:
+                        - /url: /@AnimeAficionado28
+                    - link "3 days ago" [ref=e2530] [cursor=pointer]:
+                      - /url: /watch?v=rV3HJ4LEZ7k&lc=UgzrBMRS6ntM2V6Lu7h4AaABAg
+                  - generic [ref=e2534]: Sir, you’ve been incredibly helpful throughout my college journey. I began my data science journey through your videos, and every single one of them has added valuable knowledge and guidance to my learning. I’m truly grateful for all the effort and support you provide, sir.
+                  - generic [ref=e2537]:
+                    - generic [ref=e2538]:
+                      - button "Like this comment along with 25 other people" [ref=e2540] [cursor=pointer]:
+                        - generic [ref=e2544]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2548]: "25"
+                    - generic [ref=e2549]:
+                      - button "Dislike this comment" [ref=e2551] [cursor=pointer]:
+                        - generic [ref=e2555]:
+                          - img
+                      - tooltip "tooltip"
+                    - generic [ref=e2560]:
+                      - generic [ref=e2561]:
+                        - button "Heart" [disabled]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - img
+                          - generic:
+                            - generic:
+                              - generic:
+                                - img
+                      - tooltip "tooltip"
+                    - button "Reply" [ref=e2564] [cursor=pointer]:
+                      - generic [ref=e2565]: Reply
+      - generic [ref=e572]:
+        - generic [ref=e581] [cursor=pointer]:
+          - generic "Sponsored - Verizon Fios verizon.com" [ref=e583]:
+            - button "Verizon" [ref=e587]
+            - generic [ref=e590]:
+              - generic [ref=e591]: Verizon Fios
+              - generic [ref=e592]:
+                - generic [ref=e594]:
+                  - generic [ref=e595]: Sponsored
+                  - text: ·
+                - generic [ref=e597]: verizon.com
+          - link "Shop now" [ref=e599]:
+            - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CGWoCE5MTaqu4NYOk7L4P3cng0AOt3enhhgHxx_2xixawkB8QASAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAbbP3dAoqAMEyAMKqgSyA0_QVXNMIFIG8CzGyGQxwwAMJkwgauNQI4alZaYTU0waPl6A1IdoAyoXnNItA-GN7DszYfD37evyInzpgPOuoMnQmrv9AxEkSNnTmAT8Hp-ADQbJLy-yxN4EntMOmTmL4N68kyO1CU_jXPf2-Ww24GP2kk_aT04b3D1mVZ52XIaoJKEOL2ITsdT3FnTamgA_bOy5SagJ56eIjHkEiNW3xWpJclctN-bL48hVbebzi4PEL7HDD4VLwz4SHXbIxXy9NMICNUowXmeY42zYtgg6SUc6oVIZBZuazAlfnw7EgfOwEG2JBCMJz4A7BGrJxLcpQq_XtSzTQNiF_kQn7A7Zj1G3u2XDHSb0GwHtgWbjYQwXb433ejav-3VgeXyCmlyrPXNY1gQjDufZipFfBNRFlJwMcE7ZooOlCJqtrQOwGM3xnVzXL02U3qLms2RJDpXJG4RnYIxGOO1oBtvyXFqE7bFoAAqjNyg7dTNzZBQ3mRopjxURUWB_OjOYpr-Si8zLf2zeIBWqY_HZmqKitg6BkymSNgN22PSP6fntBY1CTlztgCBjppm-UcGFM_25cM8Pl0nMiAXtu7mUWKAGoQGAB7aHrrADkAcEqAfywLECqAe4xLECqAfhtrECqAelz7ECqAfnnbECqAfonbECqAfvtbECqAfwtbECqAf507ECqAfJ2rECqAep4LECqAeECKgHptSxAqgHqNIbqAe2B6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC2RYdnFERlZfdlJJqAgB0gguCIBBEAEYXjICggI6D4BjgMCAgICAgIACqoCAEEjZoNI1UBRYsOLn95LTlANgAfIIH2NhLXl0LWhvc3QtcHViLTc1MTY0OTU3ODI1MjM5MjmaCTpodHRwOi8vd3d3LnZlcml6b24uY29tL2hvbWUvaW50ZXJuZXQvZmlvcy1mYXN0ZXN0LWludGVybmV0sQnKD5xNIrChJsgJGMgJjwHICcIByAmXAqELne2bzdUsFXK6C0kIARABGAQgASgBMBBAAUgBYABoAHACiAEAmAEBogESCgAYACAAWAFgAHABqAIB2AICqAEB2AEDgAIBiAIRugMJdmlhdGx6YWFh0AsS4AsBogweahcKFWNvbS52encuaHNzLm15dmVyaXpvbngAiAEA0gwCEAHaDCYKCxDQurCdnPaOuOkBEgIBAxoNGO27uZRYIPPyyo7pBUABSgIQH5oNARKqDQJVU8gNAdINxwVodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjI5OTguMzY2NTQ0MkRWMzYwL0IzNDgyNTAwOC40MzU0MTgyMjU7ZGNfdHJrX2FpZD02MzAzNTIyMTc7ZGNfdHJrX2NpZD0yNTU1Mzg2MjI7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJN2J1NWxGaW9Bb1RQMExZRHNBTEJtYzNwQTBBN0VPLVBFal9qbVBjNjJPVkhaazRJMVQ3RWJGaz07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNBSUtWWHdwZ2JUeUs1V0lodDU4MThjZ2Y1MndpcE15dE14VnBTa1Y0dU5BYWw1U1Juc3FBc0JPYkxNaXUwLTJ4aEkwS204UWNfdzUxWGtPdztkY19wdWJpZD02P2h0dHA6Ly93d3cudmVyaXpvbi5jb20vaG9tZS9pbnRlcm5ldC9maW9zLWZhc3Rlc3QtaW50ZXJuZXQ_dHlwZT1tb3ZpbmcmZGNsaWQ9Q1ByU3o0dWt5SlFERmVpbXJBSWRrUWs2VWcmZ2FkX3NvdXJjZT03JmdhZF9jYW1wYWlnbmlkPTIzMzQyMDUyNjIwJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzY2NTIwNDcxNyNjaGVja2F2YWlsYWJpbGl0eSZDTVA9b2x2X2hfcF9vZ19kdjNfZmlvc18yMDI1XzA1X2Zpb3NfdmFjLTQzNTQxODIyNV8yNTU1Mzg2MjKwE7XDoCG4E____________wGwFAHAFcmAgEDQFQHYFQGQFgGYFgGoFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF2gBltkX6M-puhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMI643o95LTlAMVAxLbAR3dJBg6EAEYASAAEgI9CPD_BwE&num=1&cid=CAASqwHkaLOlteQ3v644ZtZkozznR2PD60P-hUVtojiV93HxvZXIDpVbg3ojmjXR3WPQiQsqZM9xi3bd65ojb-6O9CTmQSwsmC4bXYo7UrktcS0n0jV2nl9SRw3Gvsn6DupRpWdcMAy-AV7mgiaEK1vHG8YbnFpkzQzmS-r00EfWxOLIExz1VXxMHm_bMplCApUqD_a-gHbum-N9KMdVdBRNXFNrI416670BgJPGVKQ&ad_cpn=%5BAD_CPN%5D&sig=AOD64_2VJPtE28W3CLXxxh0jAuk2vTGEkQ&label=video_click_to_advertiser_site&ctype=110&ms=%5BCLICK_MS%5D&adclksrc=%5BCLICK_SOURCE%5D
+            - generic [ref=e600]: Shop now
+          - button "My Ad Center" [ref=e606]:
+            - generic [ref=e610]:
+              - img
+        - generic [ref=e617]:
+          - generic [ref=e626]:
+            - generic [ref=e627] [cursor=pointer]:
+              - generic [ref=e628]:
+                - link "Galaxy S26 is here. No trade-in needed." [ref=e631]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cd7QRE5MTatafNquF7L4PsLbqsA7e_LOihwG2yeLRxRVkEAEgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHl9_ztAagDBMgDCqoEjwNP0Ovf25IJC4PaBx9_bFllH58pXkyZoe3T9dufljc75qX97R0g80AiGGwARaId8S_0n6OFP1KKGGIcWz35XCPa_d2rT5NFZHwOdOj0gwvDmMBUh7BXp9EYER0PMjn3ELvg8yyIezWuQ-EUhCh7K_tzrZ1gVyIFMBb87LpK15vL6L69HeI0vNZZvT5iuA1gZI6madJ3YJSQfSzyelVViCqA5hq1vaShxSBdH_3fNmMOHo9WQ4EH2wJqM5qL5E0IAmvx8P1aCrqnh2H0idyaKov1IkL98MuWwy-Wdo9ROhRoTbVgw-EgiqJ4p_ddRyjKtJBBYhn6XfPLS0dr_mk4cWLXcM8pNk9WJ2Kx5XKrNNNTkvzNK2bTpPcDt89OsLFA6fkeMZLqla3NBHF2gtx8g4P02vxAsbjQRHUppfixqB2J3hiygKvLo1B3of46sHqrlXGslntYwmlQr7UH5053W2NzF18Ntj9hlo9rfXpkUBwMi-Sm9Ru8DfWwXiS2pQ9yVQSj2JZzQxEYVSYjclgC0AeIBZmHjIhXkgUKCBNoAnin9eyYAqAGboAHg4iDkgKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BjgMCAgICAgIACqoCAEEjZoNI1UBRYkMDo95LTlANgAfIIH2NhLXl0LWhvc3QtcHViLTc1MTY0OTU3ODI1MjM5MjmaCTNodHRwczovL3d3dy50LW1vYmlsZS5jb20vb2ZmZXJzL3NhbXN1bmctcGhvbmUtZGVhbHOxCfNUrODa5VowyAkAyAmKAsgJlwKhC53tm83VLBVyugtFCAEQBRgEIAgoATAaQAFIAFgBYABoAHABiAEAmAEBogEMCgBYAXABqAIB2AICqAEB2AEDgAIBiAIRugMJdmlhdGx6YWFh0AsS4AsBogw6YhQKEmNvbS50LW1vYmlsZS5kcml2ZWodChtjb20udG1vYmlsZS52dm0uYXBwbGljYXRpb254AIgBANIMAhAB2gwlCgoQkPqfw7aEyeM7EgIBAxoNGJmHjIhXIKSxu7fHBUABSgIQH5oNARKqDQJVU8gNAdINyARodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjM2NzEuMjc5MzgyREJNVC1NT0JJTEVVUzk0MTA1OTkvQjM0NzQxOTM5LjQ0NTA4NzI3NDtkY190cmtfYWlkPTYzODY4MDcxNztkY190cmtfY2lkPTI1MzgwMTI2MjtkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUltWWVNaUZlb0FxZjE3SmdDc0FLSXNOcm9BMEE3RUxMN3VRR1VDb3FBenlobEZocjcwRExpa2FwXztkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JOdXJhN3Z3cDNTTXE1MEt5TzZuMThwVkpVQlZQcWVmZjRjUE5jZ0R2ZDZ1WmJBNk1LMUFhVDBOTGpuS3QwM1hWeWdhQmJuQmFHX2ltX2ZRO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cudC1tb2JpbGUuY29tL29mZmVycy9zYW1zdW5nLXBob25lLWRlYWxzP2NtcGlkPU1HUE9fRFNfUF8yNlBQUzI2RVhQX0RHJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzM3MDg1OTQxN7AT9v2xIrgT____________AYgUA7AUAcAVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcWCAMYASABKAEwATgBQAFIAVABWAFgAqAXAakXeklpNFmNhPO6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIlvXo95LTlAMVqwLbAR0wmxrmEAEYASAAEgKiOPD_BwE&num=1&cid=CAASqwHkaIZbAHgc2jA1D3S9mN5mgdYE8mHf_sQKeWeRunQ7i9TX-w5MOah4hyOWw4yp0APDxrUYZKco651xJQPW7gAEhUrpspN8AXrh5lAawMx4hfuw6EIEFSKY1LTKkG9DlwoZF99bndeagl7_bxabPFJkiyD0PNQU4OPH5UXz4g976A_cF_p9Vcd9vwcjaPrihw4V0Nj6sN7-5bXpQa_U0F673B0APO_1LttSt4Y&sig=AOD64_2KNz4fJeFm_mO5g7saJgoqPgLI2A&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - link "Why wait? Get the new Samsung Galaxy S26." [ref=e634]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cd7QRE5MTatafNquF7L4PsLbqsA7e_LOihwG2yeLRxRVkEAEgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHl9_ztAagDBMgDCqoEjwNP0Ovf25IJC4PaBx9_bFllH58pXkyZoe3T9dufljc75qX97R0g80AiGGwARaId8S_0n6OFP1KKGGIcWz35XCPa_d2rT5NFZHwOdOj0gwvDmMBUh7BXp9EYER0PMjn3ELvg8yyIezWuQ-EUhCh7K_tzrZ1gVyIFMBb87LpK15vL6L69HeI0vNZZvT5iuA1gZI6madJ3YJSQfSzyelVViCqA5hq1vaShxSBdH_3fNmMOHo9WQ4EH2wJqM5qL5E0IAmvx8P1aCrqnh2H0idyaKov1IkL98MuWwy-Wdo9ROhRoTbVgw-EgiqJ4p_ddRyjKtJBBYhn6XfPLS0dr_mk4cWLXcM8pNk9WJ2Kx5XKrNNNTkvzNK2bTpPcDt89OsLFA6fkeMZLqla3NBHF2gtx8g4P02vxAsbjQRHUppfixqB2J3hiygKvLo1B3of46sHqrlXGslntYwmlQr7UH5053W2NzF18Ntj9hlo9rfXpkUBwMi-Sm9Ru8DfWwXiS2pQ9yVQSj2JZzQxEYVSYjclgC0AeIBZmHjIhXkgUKCBNoAnin9eyYAqAGboAHg4iDkgKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BjgMCAgICAgIACqoCAEEjZoNI1UBRYkMDo95LTlANgAfIIH2NhLXl0LWhvc3QtcHViLTc1MTY0OTU3ODI1MjM5MjmaCTNodHRwczovL3d3dy50LW1vYmlsZS5jb20vb2ZmZXJzL3NhbXN1bmctcGhvbmUtZGVhbHOxCfNUrODa5VowyAkAyAmKAsgJlwKhC53tm83VLBVyugtFCAEQBRgEIAgoATAaQAFIAFgBYABoAHABiAEAmAEBogEMCgBYAXABqAIB2AICqAEB2AEDgAIBiAIRugMJdmlhdGx6YWFh0AsS4AsBogw6YhQKEmNvbS50LW1vYmlsZS5kcml2ZWodChtjb20udG1vYmlsZS52dm0uYXBwbGljYXRpb254AIgBANIMAhAB2gwlCgoQkPqfw7aEyeM7EgIBAxoNGJmHjIhXIKSxu7fHBUABSgIQH5oNARKqDQJVU8gNAdINyARodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjM2NzEuMjc5MzgyREJNVC1NT0JJTEVVUzk0MTA1OTkvQjM0NzQxOTM5LjQ0NTA4NzI3NDtkY190cmtfYWlkPTYzODY4MDcxNztkY190cmtfY2lkPTI1MzgwMTI2MjtkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUltWWVNaUZlb0FxZjE3SmdDc0FLSXNOcm9BMEE3RUxMN3VRR1VDb3FBenlobEZocjcwRExpa2FwXztkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JOdXJhN3Z3cDNTTXE1MEt5TzZuMThwVkpVQlZQcWVmZjRjUE5jZ0R2ZDZ1WmJBNk1LMUFhVDBOTGpuS3QwM1hWeWdhQmJuQmFHX2ltX2ZRO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cudC1tb2JpbGUuY29tL29mZmVycy9zYW1zdW5nLXBob25lLWRlYWxzP2NtcGlkPU1HUE9fRFNfUF8yNlBQUzI2RVhQX0RHJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzM3MDg1OTQxN7AT9v2xIrgT____________AYgUA7AUAcAVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcWCAMYASABKAEwATgBQAFIAVABWAFgAqAXAakXeklpNFmNhPO6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIlvXo95LTlAMVqwLbAR0wmxrmEAEYASAAEgKiOPD_BwE&num=1&cid=CAASqwHkaIZbAHgc2jA1D3S9mN5mgdYE8mHf_sQKeWeRunQ7i9TX-w5MOah4hyOWw4yp0APDxrUYZKco651xJQPW7gAEhUrpspN8AXrh5lAawMx4hfuw6EIEFSKY1LTKkG9DlwoZF99bndeagl7_bxabPFJkiyD0PNQU4OPH5UXz4g976A_cF_p9Vcd9vwcjaPrihw4V0Nj6sN7-5bXpQa_U0F673B0APO_1LttSt4Y&sig=AOD64_2KNz4fJeFm_mO5g7saJgoqPgLI2A&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - generic [ref=e635]:
+                  - generic [ref=e637]:
+                    - generic [ref=e638]: Sponsored
+                    - text: ·
+                  - generic [ref=e640]: T-Mobile
+              - button "My Ad Center" [ref=e643]:
+                - generic [ref=e647]:
+                  - img
+            - link "Shop now" [ref=e652] [cursor=pointer]:
+              - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cd7QRE5MTatafNquF7L4PsLbqsA7e_LOihwG2yeLRxRVkEAEgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAHl9_ztAagDBMgDCqoEjwNP0Ovf25IJC4PaBx9_bFllH58pXkyZoe3T9dufljc75qX97R0g80AiGGwARaId8S_0n6OFP1KKGGIcWz35XCPa_d2rT5NFZHwOdOj0gwvDmMBUh7BXp9EYER0PMjn3ELvg8yyIezWuQ-EUhCh7K_tzrZ1gVyIFMBb87LpK15vL6L69HeI0vNZZvT5iuA1gZI6madJ3YJSQfSzyelVViCqA5hq1vaShxSBdH_3fNmMOHo9WQ4EH2wJqM5qL5E0IAmvx8P1aCrqnh2H0idyaKov1IkL98MuWwy-Wdo9ROhRoTbVgw-EgiqJ4p_ddRyjKtJBBYhn6XfPLS0dr_mk4cWLXcM8pNk9WJ2Kx5XKrNNNTkvzNK2bTpPcDt89OsLFA6fkeMZLqla3NBHF2gtx8g4P02vxAsbjQRHUppfixqB2J3hiygKvLo1B3of46sHqrlXGslntYwmlQr7UH5053W2NzF18Ntj9hlo9rfXpkUBwMi-Sm9Ru8DfWwXiS2pQ9yVQSj2JZzQxEYVSYjclgC0AeIBZmHjIhXkgUKCBNoAnin9eyYAqAGboAHg4iDkgKQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BjgMCAgICAgIACqoCAEEjZoNI1UBRYkMDo95LTlANgAfIIH2NhLXl0LWhvc3QtcHViLTc1MTY0OTU3ODI1MjM5MjmaCTNodHRwczovL3d3dy50LW1vYmlsZS5jb20vb2ZmZXJzL3NhbXN1bmctcGhvbmUtZGVhbHOxCfNUrODa5VowyAkAyAmKAsgJlwKhC53tm83VLBVyugtFCAEQBRgEIAgoATAaQAFIAFgBYABoAHABiAEAmAEBogEMCgBYAXABqAIB2AICqAEB2AEDgAIBiAIRugMJdmlhdGx6YWFh0AsS4AsBogw6YhQKEmNvbS50LW1vYmlsZS5kcml2ZWodChtjb20udG1vYmlsZS52dm0uYXBwbGljYXRpb254AIgBANIMAhAB2gwlCgoQkPqfw7aEyeM7EgIBAxoNGJmHjIhXIKSxu7fHBUABSgIQH5oNARKqDQJVU8gNAdINyARodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjM2NzEuMjc5MzgyREJNVC1NT0JJTEVVUzk0MTA1OTkvQjM0NzQxOTM5LjQ0NTA4NzI3NDtkY190cmtfYWlkPTYzODY4MDcxNztkY190cmtfY2lkPTI1MzgwMTI2MjtkY19kYm1fdG9rZW49QU9qZUxORUFBQUE3Q2pRS0RBZ0FGUUFBQUFBZEFBQUFBQklNQ0FBVkFBQUFBQjBBQUFBQUloUUltWWVNaUZlb0FxZjE3SmdDc0FLSXNOcm9BMEE3RUxMN3VRR1VDb3FBenlobEZocjcwRExpa2FwXztkY19sYXQ9O2RjX3JkaWQ9O3RhZ19mb3JfY2hpbGRfZGlyZWN0ZWRfdHJlYXRtZW50PTt0ZnVhPTtsdGQ9O2RjX3Rkdj0xO2RjX3RyYW5zcGFyZW50PTE7ZGNfcnVpPTE7ZGNfZXBzPUFIYXM4Y0JOdXJhN3Z3cDNTTXE1MEt5TzZuMThwVkpVQlZQcWVmZjRjUE5jZ0R2ZDZ1WmJBNk1LMUFhVDBOTGpuS3QwM1hWeWdhQmJuQmFHX2ltX2ZRO2RjX3B1YmlkPTY_aHR0cHM6Ly93d3cudC1tb2JpbGUuY29tL29mZmVycy9zYW1zdW5nLXBob25lLWRlYWxzP2NtcGlkPU1HUE9fRFNfUF8yNlBQUzI2RVhQX0RHJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzM3MDg1OTQxN7AT9v2xIrgT____________AYgUA7AUAcAVgYCAQNAVAdgVAZgWAagWAeIWAggBgBcBihcWCAMYASABKAEwATgBQAFIAVABWAFgAqAXAakXeklpNFmNhPO6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIlvXo95LTlAMVqwLbAR0wmxrmEAEYASAAEgKiOPD_BwE&num=1&cid=CAASqwHkaIZbAHgc2jA1D3S9mN5mgdYE8mHf_sQKeWeRunQ7i9TX-w5MOah4hyOWw4yp0APDxrUYZKco651xJQPW7gAEhUrpspN8AXrh5lAawMx4hfuw6EIEFSKY1LTKkG9DlwoZF99bndeagl7_bxabPFJkiyD0PNQU4OPH5UXz4g976A_cF_p9Vcd9vwcjaPrihw4V0Nj6sN7-5bXpQa_U0F673B0APO_1LttSt4Y&sig=AOD64_2KNz4fJeFm_mO5g7saJgoqPgLI2A&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - generic [ref=e653]: Shop now
+          - generic [ref=e658] [cursor=pointer]:
+            - link [ref=e659]:
+              - /url: /watch?v=o126p1QN_RI
+              - generic [ref=e666]: 2:08:09
+            - generic [ref=e668]:
+              - generic [ref=e669]:
+                - heading "Complete RAG Crash Course With Langchain In 2 Hours 2 hours, 8 minutes" [level=3] [ref=e670]:
+                  - link "Complete RAG Crash Course With Langchain In 2 Hours 2 hours, 8 minutes" [ref=e671]:
+                    - /url: /watch?v=o126p1QN_RI
+                    - text: Complete RAG Crash Course With Langchain In 2 Hours
+                - generic [ref=e673]:
+                  - group [ref=e674]:
+                    - generic [ref=e675]:
+                      - text: Krish Naik
+                      - img [ref=e678]:
+                        - generic [ref=e680]:
+                          - img
+                  - group [ref=e681]:
+                    - generic [ref=e682]: 322K views
+                    - generic [ref=e683]: •
+                    - generic [ref=e684]: 7 months ago
+              - button "More actions" [ref=e687]:
+                - generic [ref=e691]:
+                  - img
+          - generic [ref=e696] [cursor=pointer]:
+            - link [ref=e697]:
+              - /url: /watch?v=lGEoEGcWFsU&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e704]: 12:35
+            - generic [ref=e706]:
+              - generic [ref=e707]:
+                - heading "Why is Bhavish Aggarwal's Krutrim AI failing? 12 minutes, 35 seconds" [level=3] [ref=e708]:
+                  - link "Why is Bhavish Aggarwal's Krutrim AI failing? 12 minutes, 35 seconds" [ref=e709]:
+                    - /url: /watch?v=lGEoEGcWFsU&pp=ugUEEgJlbg%3D%3D
+                    - text: Why is Bhavish Aggarwal's Krutrim AI failing?
+                - generic [ref=e711]:
+                  - group [ref=e712]:
+                    - generic [ref=e713]:
+                      - text: Backstage with Millionaires
+                      - img [ref=e716]:
+                        - generic [ref=e718]:
+                          - img
+                  - group [ref=e719]:
+                    - generic [ref=e720]: 91K views
+                    - generic [ref=e721]: •
+                    - generic [ref=e722]: 5 days ago
+                  - group [ref=e723]:
+                    - generic [ref=e727]: New
+              - button "More actions" [ref=e730]:
+                - generic [ref=e734]:
+                  - img
+          - generic [ref=e739] [cursor=pointer]:
+            - link [ref=e740]:
+              - /url: /watch?v=RN3baOpNA6w&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e747]: 43:29
+            - generic [ref=e749]:
+              - generic [ref=e750]:
+                - heading "What Are LLM Gateways With Detailed Implementation 43 minutes" [level=3] [ref=e751]:
+                  - link "What Are LLM Gateways With Detailed Implementation 43 minutes" [ref=e752]:
+                    - /url: /watch?v=RN3baOpNA6w&pp=ugUEEgJlbg%3D%3D
+                    - text: What Are LLM Gateways With Detailed Implementation
+                - generic [ref=e754]:
+                  - group [ref=e755]:
+                    - generic [ref=e756]:
+                      - text: Krish Naik
+                      - img [ref=e759]:
+                        - generic [ref=e761]:
+                          - img
+                  - group [ref=e762]:
+                    - generic [ref=e763]: 17K views
+                    - generic [ref=e764]: •
+                    - generic [ref=e765]: 5 days ago
+                  - group [ref=e766]:
+                    - generic [ref=e770]: New
+              - button "More actions" [ref=e773]:
+                - generic [ref=e777]:
+                  - img
+          - generic [ref=e782] [cursor=pointer]:
+            - link [ref=e783]:
+              - /url: /watch?v=2n41YjR5QfU&pp=ugUEEgJlbtIHCQkGCwGHKiGM7w%3D%3D
+              - generic [ref=e790]: 39:39
+            - generic [ref=e792]:
+              - generic [ref=e793]:
+                - heading "Software engineering at the tipping point 39 minutes" [level=3] [ref=e794]:
+                  - link "Software engineering at the tipping point 39 minutes" [ref=e795]:
+                    - /url: /watch?v=2n41YjR5QfU&pp=ugUEEgJlbtIHCQkGCwGHKiGM7w%3D%3D
+                    - text: Software engineering at the tipping point
+                - generic [ref=e797]:
+                  - group [ref=e798]:
+                    - generic [ref=e799]:
+                      - text: Google for Developers
+                      - img [ref=e802]:
+                        - generic [ref=e804]:
+                          - img
+                  - group [ref=e805]:
+                    - generic [ref=e806]: 106K views
+                    - generic [ref=e807]: •
+                    - generic [ref=e808]: 3 days ago
+                  - group [ref=e809]:
+                    - generic [ref=e813]: New
+              - button "More actions" [ref=e816]:
+                - generic [ref=e820]:
+                  - img
+          - generic [ref=e825] [cursor=pointer]:
+            - link [ref=e826]:
+              - /url: /watch?v=96jN2OCOfLs&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e833]: 29:49
+            - generic [ref=e835]:
+              - generic [ref=e836]:
+                - 'heading "Andrej Karpathy: From Vibe Coding to Agentic Engineering 29 minutes" [level=3] [ref=e837]':
+                  - 'link "Andrej Karpathy: From Vibe Coding to Agentic Engineering 29 minutes" [ref=e838]':
+                    - /url: /watch?v=96jN2OCOfLs&pp=ugUEEgJlbg%3D%3D
+                    - text: "Andrej Karpathy: From Vibe Coding to Agentic Engineering"
+                - generic [ref=e840]:
+                  - group [ref=e841]:
+                    - generic [ref=e842]: Sequoia Capital
+                  - group [ref=e843]:
+                    - generic [ref=e844]: 1M views
+                    - generic [ref=e845]: •
+                    - generic [ref=e846]: 3 weeks ago
+              - button "More actions" [ref=e849]:
+                - generic [ref=e853]:
+                  - img
+          - generic [ref=e858] [cursor=pointer]:
+            - link [ref=e859]:
+              - /url: /watch?v=ttQd5bEdfL0&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e866]: 8:50
+            - generic [ref=e868]:
+              - generic [ref=e869]:
+                - heading "Outdoor Boys Told Law Grads What No Professor Would 8 minutes, 50 seconds" [level=3] [ref=e870]:
+                  - link "Outdoor Boys Told Law Grads What No Professor Would 8 minutes, 50 seconds" [ref=e871]:
+                    - /url: /watch?v=ttQd5bEdfL0&pp=ugUEEgJlbg%3D%3D
+                    - text: Outdoor Boys Told Law Grads What No Professor Would
+                - generic [ref=e873]:
+                  - group [ref=e874]:
+                    - generic [ref=e875]:
+                      - text: Daily Wire News
+                      - img [ref=e878]:
+                        - generic [ref=e880]:
+                          - img
+                  - group [ref=e881]:
+                    - generic [ref=e882]: 3.1M views
+                    - generic [ref=e883]: •
+                    - generic [ref=e884]: 3 days ago
+                  - group [ref=e885]:
+                    - generic [ref=e889]: New
+              - button "More actions" [ref=e892]:
+                - generic [ref=e896]:
+                  - img
+          - generic [ref=e901] [cursor=pointer]:
+            - link [ref=e902]:
+              - /url: /watch?v=28TGfTZweqw&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e909]: 19:30
+            - generic [ref=e911]:
+              - generic [ref=e912]:
+                - heading "7 Ways to Use Claude So Well It Feels Illegal 19 minutes" [level=3] [ref=e913]:
+                  - link "7 Ways to Use Claude So Well It Feels Illegal 19 minutes" [ref=e914]:
+                    - /url: /watch?v=28TGfTZweqw&pp=ugUEEgJlbg%3D%3D
+                    - text: 7 Ways to Use Claude So Well It Feels Illegal
+                - generic [ref=e916]:
+                  - group [ref=e917]:
+                    - generic [ref=e918]: theMITmonk
+                  - group [ref=e919]:
+                    - generic [ref=e920]: 185K views
+                    - generic [ref=e921]: •
+                    - generic [ref=e922]: 2 days ago
+                  - group [ref=e923]:
+                    - generic [ref=e927]: New
+              - button "More actions" [ref=e930]:
+                - generic [ref=e934]:
+                  - img
+          - generic [ref=e939] [cursor=pointer]:
+            - link [ref=e940]:
+              - /url: /watch?v=Ty8gcCKuwNI
+              - generic [ref=e947]: 17:24
+            - generic [ref=e949]:
+              - generic [ref=e950]:
+                - heading "What is RAG ? | Completely Explained in 15 Minutes 17 minutes" [level=3] [ref=e951]:
+                  - link "What is RAG ? | Completely Explained in 15 Minutes 17 minutes" [ref=e952]:
+                    - /url: /watch?v=Ty8gcCKuwNI
+                    - text: What is RAG ? | Completely Explained in 15 Minutes
+                - generic [ref=e954]:
+                  - group [ref=e955]:
+                    - generic [ref=e956]:
+                      - text: Apna College
+                      - img [ref=e959]:
+                        - generic [ref=e961]:
+                          - img
+                  - group [ref=e962]:
+                    - generic [ref=e963]: 369K views
+                    - generic [ref=e964]: •
+                    - generic [ref=e965]: 1 month ago
+              - button "More actions" [ref=e968]:
+                - generic [ref=e972]:
+                  - img
+          - generic [ref=e977] [cursor=pointer]:
+            - link [ref=e978]:
+              - /url: /watch?v=Tc_MJZ8XYYc
+              - generic [ref=e985]: 24:45
+            - generic [ref=e987]:
+              - generic [ref=e988]:
+                - heading "BLINKIT Interview Experience | Complete Hiring Process of BLINKIT Software Engineer 24 minutes" [level=3] [ref=e989]:
+                  - link "BLINKIT Interview Experience | Complete Hiring Process of BLINKIT Software Engineer 24 minutes" [ref=e990]:
+                    - /url: /watch?v=Tc_MJZ8XYYc
+                    - text: BLINKIT Interview Experience | Complete Hiring Process of BLINKIT Software Engineer
+                - generic [ref=e992]:
+                  - group [ref=e993]:
+                    - generic [ref=e994]:
+                      - text: Apna College
+                      - img [ref=e997]:
+                        - generic [ref=e999]:
+                          - img
+                  - group [ref=e1000]:
+                    - generic [ref=e1001]: 89K views
+                    - generic [ref=e1002]: •
+                    - generic [ref=e1003]: 2 days ago
+                  - group [ref=e1004]:
+                    - generic [ref=e1008]: New
+              - button "More actions" [ref=e1011]:
+                - generic [ref=e1015]:
+                  - img
+          - generic [ref=e1020] [cursor=pointer]:
+            - link [ref=e1021]:
+              - /url: /watch?v=EdZWPB1fIJc
+              - generic [ref=e1028]: 8:46
+            - generic [ref=e1030]:
+              - generic [ref=e1031]:
+                - heading "Should You Learn Coding Now? Anthropic CEO Explains 8 minutes, 46 seconds" [level=3] [ref=e1032]:
+                  - link "Should You Learn Coding Now? Anthropic CEO Explains 8 minutes, 46 seconds" [ref=e1033]:
+                    - /url: /watch?v=EdZWPB1fIJc
+                    - text: Should You Learn Coding Now? Anthropic CEO Explains
+                - generic [ref=e1035]:
+                  - group [ref=e1036]:
+                    - generic [ref=e1037]: Nikhil Kamath Clips
+                  - group [ref=e1038]:
+                    - generic [ref=e1039]: 579K views
+                    - generic [ref=e1040]: •
+                    - generic [ref=e1041]: 2 months ago
+              - button "More actions" [ref=e1044]:
+                - generic [ref=e1048]:
+                  - img
+          - generic [ref=e1053] [cursor=pointer]:
+            - link [ref=e1054]:
+              - /url: /watch?v=u09QevnY2b4&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e1061]: 16:35
+            - generic [ref=e1063]:
+              - generic [ref=e1064]:
+                - heading "Microsoft just doesn't get it 16 minutes" [level=3] [ref=e1065]:
+                  - link "Microsoft just doesn't get it 16 minutes" [ref=e1066]:
+                    - /url: /watch?v=u09QevnY2b4&pp=ugUEEgJlbg%3D%3D
+                    - text: Microsoft just doesn't get it
+                - generic [ref=e1068]:
+                  - group [ref=e1069]:
+                    - generic [ref=e1070]: ThePrimeagenHighlights
+                  - group [ref=e1071]:
+                    - generic [ref=e1072]: 70K views
+                    - generic [ref=e1073]: •
+                    - generic [ref=e1074]: 11 hours ago
+                  - group [ref=e1075]:
+                    - generic [ref=e1079]: New
+              - button "More actions" [ref=e1082]:
+                - generic [ref=e1086]:
+                  - img
+          - generic [ref=e1091] [cursor=pointer]:
+            - link [ref=e1092]:
+              - /url: /watch?v=7fsb6ZESyzE
+              - generic [ref=e1099]: 2:13:49
+            - generic [ref=e1101]:
+              - generic [ref=e1102]:
+                - 'heading "Earn Crores with AI: Business Ideas, Claude, Free Tools & Prompts | Vaibhav | FO499 Raj Shamani 2 hours, 13 minutes" [level=3] [ref=e1103]':
+                  - 'link "Earn Crores with AI: Business Ideas, Claude, Free Tools & Prompts | Vaibhav | FO499 Raj Shamani 2 hours, 13 minutes" [ref=e1104]':
+                    - /url: /watch?v=7fsb6ZESyzE
+                    - text: "Earn Crores with AI: Business Ideas, Claude, Free Tools & Prompts | Vaibhav | FO499 Raj Shamani"
+                - generic [ref=e1106]:
+                  - group [ref=e1107]:
+                    - generic [ref=e1109]:
+                      - text: Raj Shamani
+                      - img [ref=e1112]:
+                        - generic [ref=e1114]:
+                          - img
+                      - text: and Vaibhav Sisinty
+                  - group [ref=e1115]:
+                    - generic [ref=e1116]: 1.7M views
+                    - generic [ref=e1117]: •
+                    - generic [ref=e1118]: 1 month ago
+              - button "More actions" [ref=e1121]:
+                - generic [ref=e1125]:
+                  - img
+          - generic [ref=e1130] [cursor=pointer]:
+            - link [ref=e1131]:
+              - /url: /watch?v=HJN3husu1oM&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e1138]: 16:03
+            - generic [ref=e1140]:
+              - generic [ref=e1141]:
+                - heading "This New AI Agent Turns You Into a One-Person Company 16 minutes" [level=3] [ref=e1142]:
+                  - link "This New AI Agent Turns You Into a One-Person Company 16 minutes" [ref=e1143]:
+                    - /url: /watch?v=HJN3husu1oM&pp=ugUEEgJlbg%3D%3D
+                    - text: This New AI Agent Turns You Into a One-Person Company
+                - generic [ref=e1145]:
+                  - group [ref=e1146]:
+                    - generic [ref=e1147]: Vaibhav Sisinty
+                  - group [ref=e1148]:
+                    - generic [ref=e1149]: 30K views
+                    - generic [ref=e1150]: •
+                    - generic [ref=e1151]: 8 hours ago
+                  - group [ref=e1152]:
+                    - generic [ref=e1156]: New
+              - button "More actions" [ref=e1159]:
+                - generic [ref=e1163]:
+                  - img
+          - generic [ref=e1168] [cursor=pointer]:
+            - link [ref=e1169]:
+              - /url: /watch?v=NEUezRZ0DzA&pp=ugUHEgVlbi1VUw%3D%3D
+              - generic [ref=e1176]: 31:23
+            - generic [ref=e1178]:
+              - generic [ref=e1179]:
+                - heading "A new Iran deal? | John Mearsheimer 31 minutes" [level=3] [ref=e1180]:
+                  - link "A new Iran deal? | John Mearsheimer 31 minutes" [ref=e1181]:
+                    - /url: /watch?v=NEUezRZ0DzA&pp=ugUHEgVlbi1VUw%3D%3D
+                    - text: A new Iran deal? | John Mearsheimer
+                - generic [ref=e1183]:
+                  - group [ref=e1184]:
+                    - generic [ref=e1185]: Switzerland with Tom Switzer
+                  - group [ref=e1186]:
+                    - generic [ref=e1187]: 29K views
+                    - generic [ref=e1188]: •
+                    - generic [ref=e1189]: Streamed 1 hour ago
+                  - group [ref=e1190]:
+                    - generic [ref=e1194]: New
+              - button "More actions" [ref=e1197]:
+                - generic [ref=e1201]:
+                  - img
+          - generic [ref=e1206] [cursor=pointer]:
+            - link [ref=e1207]:
+              - /url: /watch?v=4zb7oJPYwlw
+              - generic [ref=e1214]: 9:04
+            - generic [ref=e1216]:
+              - generic [ref=e1217]:
+                - heading "Can Trump’s brazen pursuit of WH enrichment be stopped? | Fareed’s Take 9 minutes, 4 seconds" [level=3] [ref=e1218]:
+                  - link "Can Trump’s brazen pursuit of WH enrichment be stopped? | Fareed’s Take 9 minutes, 4 seconds" [ref=e1219]:
+                    - /url: /watch?v=4zb7oJPYwlw
+                    - text: Can Trump’s brazen pursuit of WH enrichment be stopped? | Fareed’s Take
+                - generic [ref=e1221]:
+                  - group [ref=e1222]:
+                    - generic [ref=e1223]:
+                      - text: CNN
+                      - img [ref=e1226]:
+                        - generic [ref=e1228]:
+                          - img
+                  - group [ref=e1229]:
+                    - generic [ref=e1230]: 72K views
+                    - generic [ref=e1231]: •
+                    - generic [ref=e1232]: 4 hours ago
+                  - group [ref=e1233]:
+                    - generic [ref=e1237]: New
+              - button "More actions" [ref=e1240]:
+                - generic [ref=e1244]:
+                  - img
+          - generic [ref=e1249] [cursor=pointer]:
+            - link [ref=e1250]:
+              - /url: /watch?v=p4pHsuEf4Ms&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e1257]: 17:48
+            - generic [ref=e1259]:
+              - generic [ref=e1260]:
+                - heading "Generative AI Vs Agentic AI Vs AI Agents 17 minutes" [level=3] [ref=e1261]:
+                  - link "Generative AI Vs Agentic AI Vs AI Agents 17 minutes" [ref=e1262]:
+                    - /url: /watch?v=p4pHsuEf4Ms&pp=ugUEEgJlbg%3D%3D
+                    - text: Generative AI Vs Agentic AI Vs AI Agents
+                - generic [ref=e1264]:
+                  - group [ref=e1265]:
+                    - generic [ref=e1266]:
+                      - text: Krish Naik
+                      - img [ref=e1269]:
+                        - generic [ref=e1271]:
+                          - img
+                  - group [ref=e1272]:
+                    - generic [ref=e1273]: 568K views
+                    - generic [ref=e1274]: •
+                    - generic [ref=e1275]: 1 year ago
+              - button "More actions" [ref=e1278]:
+                - generic [ref=e1282]:
+                  - img
+          - generic [ref=e1287] [cursor=pointer]:
+            - link [ref=e1288]:
+              - /url: /watch?v=S_oN3vlzpMw
+              - generic [ref=e1295]: 35:26
+            - generic [ref=e1297]:
+              - generic [ref=e1298]:
+                - heading "How AI agents & Claude skills work (Clearly Explained) 35 minutes" [level=3] [ref=e1299]:
+                  - link "How AI agents & Claude skills work (Clearly Explained) 35 minutes" [ref=e1300]:
+                    - /url: /watch?v=S_oN3vlzpMw
+                    - text: How AI agents & Claude skills work (Clearly Explained)
+                - generic [ref=e1302]:
+                  - group [ref=e1303]:
+                    - generic [ref=e1304]: Greg Isenberg
+                  - group [ref=e1305]:
+                    - generic [ref=e1306]: 408K views
+                    - generic [ref=e1307]: •
+                    - generic [ref=e1308]: 1 month ago
+              - button "More actions" [ref=e1311]:
+                - generic [ref=e1315]:
+                  - img
+          - generic [ref=e1320] [cursor=pointer]:
+            - link [ref=e1321]:
+              - /url: /watch?v=ghPb2T0ygSE&pp=ugUEEgJlbg%3D%3D
+              - generic [ref=e1328]: 22:33
+            - generic [ref=e1330]:
+              - generic [ref=e1331]:
+                - heading "Learn Agentic AI in 2026 With These 7 Steps 22 minutes" [level=3] [ref=e1332]:
+                  - link "Learn Agentic AI in 2026 With These 7 Steps 22 minutes" [ref=e1333]:
+                    - /url: /watch?v=ghPb2T0ygSE&pp=ugUEEgJlbg%3D%3D
+                    - text: Learn Agentic AI in 2026 With These 7 Steps
+                - generic [ref=e1335]:
+                  - group [ref=e1336]:
+                    - generic [ref=e1337]:
+                      - text: Krish Naik
+                      - img [ref=e1340]:
+                        - generic [ref=e1342]:
+                          - img
+                  - group [ref=e1343]:
+                    - generic [ref=e1344]: 88K views
+                    - generic [ref=e1345]: •
+                    - generic [ref=e1346]: 1 month ago
+              - button "More actions" [ref=e1349]:
+                - generic [ref=e1353]:
+                  - img
+          - generic [ref=e1358] [cursor=pointer]:
+            - link [ref=e1359]:
+              - /url: /watch?v=UabBYexBD4k&pp=0gcJCQYLAYcqIYzv
+              - generic [ref=e1366]: 11:10
+            - generic [ref=e1368]:
+              - generic [ref=e1369]:
+                - heading "Is RAG Still Needed? Choosing the Best Approach for LLMs 11 minutes, 10 seconds" [level=3] [ref=e1370]:
+                  - link "Is RAG Still Needed? Choosing the Best Approach for LLMs 11 minutes, 10 seconds" [ref=e1371]:
+                    - /url: /watch?v=UabBYexBD4k&pp=0gcJCQYLAYcqIYzv
+                    - text: Is RAG Still Needed? Choosing the Best Approach for LLMs
+                - generic [ref=e1373]:
+                  - group [ref=e1374]:
+                    - generic [ref=e1375]:
+                      - text: IBM Technology
+                      - img [ref=e1378]:
+                        - generic [ref=e1380]:
+                          - img
+                  - group [ref=e1381]:
+                    - generic [ref=e1382]: 761K views
+                    - generic [ref=e1383]: •
+                    - generic [ref=e1384]: 2 months ago
+              - button "More actions" [ref=e1387]:
+                - generic [ref=e1391]:
+                  - img
+          - generic [ref=e1396] [cursor=pointer]:
+            - link [ref=e1397]:
+              - /url: /watch?v=5YqP18Gyop0
+              - generic [ref=e1404]: 30:26
+            - generic [ref=e1406]:
+              - generic [ref=e1407]:
+                - heading "01 What is Redis and why it exists 30 minutes" [level=3] [ref=e1408]:
+                  - link "01 What is Redis and why it exists 30 minutes" [ref=e1409]:
+                    - /url: /watch?v=5YqP18Gyop0
+                    - text: 01 What is Redis and why it exists
+                - generic [ref=e1411]:
+                  - group [ref=e1412]:
+                    - generic [ref=e1413]: Chai aur Code
+                  - group [ref=e1414]:
+                    - generic [ref=e1415]: 83K views
+                    - generic [ref=e1416]: •
+                    - generic [ref=e1417]: 9 days ago
+              - button "More actions" [ref=e1420]:
+                - generic [ref=e1424]:
+                  - img

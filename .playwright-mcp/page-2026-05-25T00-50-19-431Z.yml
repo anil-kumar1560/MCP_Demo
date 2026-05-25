@@ -1,0 +1,787 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [active] [ref=e9] [cursor=pointer]:
+          - generic [ref=e1713]:
+            - img
+        - link "YouTube Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e1715]:
+            - img
+        - button "Skip navigation" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: Skip navigation
+      - generic [ref=e24]:
+        - search [ref=e25]:
+          - generic [ref=e26]:
+            - generic [ref=e27]:
+              - combobox "Search" [expanded] [ref=e29]: raw talks vaibhav podcast
+              - button "Clear search query" [ref=e1863] [cursor=pointer]:
+                - generic [ref=e1866]:
+                  - img
+            - button "Search" [ref=e30] [cursor=pointer]:
+              - generic [ref=e1717]:
+                - img
+        - generic [ref=e33]:
+          - button "Search with your voice" [ref=e35] [cursor=pointer]:
+            - generic [ref=e1870]:
+              - img
+          - tooltip "tooltip"
+      - generic [ref=e42]:
+        - button "Settings" [ref=e47] [cursor=pointer]:
+          - generic [ref=e1721]:
+            - img
+        - link "Sign in" [ref=e51] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Draw%252Btalks%252Bvaibhav%252Bpodcast&hl=en&ec=65620
+          - generic [ref=e1871]:
+            - img
+          - generic [ref=e54]: Sign in
+  - navigation [ref=e58]:
+    - generic [ref=e1724]:
+      - link "Home" [ref=e1726] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e1872]:
+          - img
+        - generic [ref=e1730]: Home
+      - link "Shorts" [ref=e1732] [cursor=pointer]:
+        - /url: /shorts/
+        - generic [ref=e1735]:
+          - img
+        - generic [ref=e1736]: Shorts
+      - link "Subscriptions" [ref=e1738] [cursor=pointer]:
+        - /url: /feed/subscriptions
+        - generic [ref=e1741]:
+          - img
+        - generic [ref=e1742]: Subscriptions
+      - link "You" [ref=e1744] [cursor=pointer]:
+        - /url: /feed/you
+        - generic [ref=e1747]:
+          - img
+        - generic [ref=e1748]: You
+  - generic [ref=e59]:
+    - text: · · · · •
+    - main [ref=e1873]:
+      - generic [ref=e1874]:
+        - generic [ref=e1876]:
+          - tablist [ref=e1881]:
+            - tab "All" [selected] [ref=e1885] [cursor=pointer]:
+              - generic [ref=e1887]: All
+            - tab "Shorts" [ref=e1894] [cursor=pointer]:
+              - generic [ref=e1896]: Shorts
+            - tab "Unwatched" [ref=e1903] [cursor=pointer]:
+              - generic [ref=e1905]: Unwatched
+            - tab "Watched" [ref=e1912] [cursor=pointer]:
+              - generic [ref=e1914]: Watched
+            - tab "Videos" [ref=e1921] [cursor=pointer]:
+              - generic [ref=e1923]: Videos
+            - tab "Recently uploaded" [ref=e1930] [cursor=pointer]:
+              - generic [ref=e1932]: Recently uploaded
+            - tab "Live" [ref=e1939] [cursor=pointer]:
+              - generic [ref=e1941]: Live
+          - generic [ref=e1946]:
+            - button "Search filters" [ref=e1948] [cursor=pointer]:
+              - generic [ref=e1949]: Filters
+            - tooltip "tooltip"
+        - generic [ref=e1960]:
+          - generic [ref=e1962]:
+            - link [ref=e1964] [cursor=pointer]:
+              - /url: /watch?v=X1a7pY5GNjs&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+              - img [ref=e1966]
+              - img [ref=e1969]:
+                - generic [ref=e1970]: 1:54:06
+              - generic:
+                - generic: Now playing
+                - generic:
+                  - img
+            - generic [ref=e1971] [cursor=pointer]:
+              - generic [ref=e1972]:
+                - heading "‼️⚠️ MISSS AVVADDUUU… AI AGENTS, AUTOMATION AND THE FUTURE | Ft @vaibhavsisinty Raw Talks With VK | 1 hour, 54 minutes" [level=3] [ref=e1974]:
+                  - link "‼️⚠️ MISSS AVVADDUUU… AI AGENTS, AUTOMATION AND THE FUTURE | Ft @vaibhavsisinty Raw Talks With VK | 1 hour, 54 minutes" [ref=e1975]:
+                    - /url: /watch?v=X1a7pY5GNjs&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: ‼️⚠️ MISSS AVVADDUUU… AI AGENTS, AUTOMATION AND THE FUTURE | Ft @vaibhavsisinty Raw Talks With VK |
+                - generic [ref=e1978]:
+                  - generic [ref=e1979]: 729K views
+                  - generic [ref=e1980]: •1 month ago
+              - generic [ref=e1981]:
+                - link "Go to channel Raw Talks With VK" [ref=e1982]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e1984]:
+                  - link "Raw Talks With VK" [ref=e1988]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e1993]:
+                    - generic [ref=e1996]:
+                      - img
+              - generic [ref=e1997]:
+                - text: "AI Community Link: https://stayingahead.ai/vk (For all the resources and latest updates) To continue the research, do check this ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e2002]:
+                - generic [ref=e2003]: 4K
+              - generic [ref=e2006]:
+                - generic [ref=e2007]:
+                  - generic [ref=e2011]: 13 chapters
+                  - button "Opening & Why Watch This Podcast | AI Reality Check | Building AI Agents | Cost, Efficiency & Local AI | Privacy, Trust & Behavior | Economics of AI | The ADAPT Framework | Opportunities & New Economy | Future of Work & Society | Power, Competition & Influence | Hardware & Interface Shift | Advanced Behavior | Human + Future (Part 2 Tease)" [ref=e2012]
+                - button "More" [ref=e2017]:
+                  - generic [ref=e2021]:
+                    - img
+          - generic [ref=e2026]:
+            - link [ref=e2028] [cursor=pointer]:
+              - /url: /watch?v=UUPiLFA-Og4&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdNIHCQkECwGHKiGM7w%3D%3D
+              - img [ref=e2030]
+              - img [ref=e2033]:
+                - generic [ref=e2034]: 2:08:39
+              - generic:
+                - generic: Now playing
+                - generic:
+                  - img
+            - generic [ref=e2035] [cursor=pointer]:
+              - generic [ref=e2036]:
+                - heading "‼️⚠️ ASSALU MISS AVVAKANDI | @vaibhavsisinty 1st AI Podcast on Raw Talks | Telugu Podcast Ep - 91 2 hours, 8 minutes" [level=3] [ref=e2038]:
+                  - link "‼️⚠️ ASSALU MISS AVVAKANDI | @vaibhavsisinty 1st AI Podcast on Raw Talks | Telugu Podcast Ep - 91 2 hours, 8 minutes" [ref=e2039]:
+                    - /url: /watch?v=UUPiLFA-Og4&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdNIHCQkECwGHKiGM7w%3D%3D
+                    - text: ‼️⚠️ ASSALU MISS AVVAKANDI | @vaibhavsisinty 1st AI Podcast on Raw Talks | Telugu Podcast Ep - 91
+                - generic [ref=e2042]:
+                  - generic [ref=e2043]: 1.4M views
+                  - generic [ref=e2044]: •1 year ago
+              - generic [ref=e2045]:
+                - link "Go to channel Raw Talks With VK" [ref=e2046]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2048]:
+                  - link "Raw Talks With VK" [ref=e2052]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2057]:
+                    - generic [ref=e2060]:
+                      - img
+              - generic [ref=e2061]:
+                - generic [ref=e2062]: "Book your interview slot for the AI Generalist Fellowship here: https://link.outskill.com/AIGF1 Checkout this Roadmap to become ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e2067]:
+                - generic [ref=e2068]: 4K
+              - generic [ref=e2071]:
+                - generic [ref=e2072]:
+                  - generic [ref=e2076]: 25 chapters
+                  - button "Introduction | Scam of AI in the Future | Future Generation kids using AI | AI Tools | Software Engineers | Suggestion to the next generation for education | Fiverr | Level 0 | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 | India is the back office of the world | AI tools in employment | Building an AI Tool | 2 types of jobs and future programming language | AI Language | How to make money with AI | 3 AI Tools | Career transition | Education System | College Placement | Abroad education | AI jobs in the US" [ref=e2077]
+                - button "More" [ref=e2082]:
+                  - generic [ref=e2086]:
+                    - img
+          - generic [ref=e2091]:
+            - link [ref=e2093] [cursor=pointer]:
+              - /url: /@rawtalkswithvk
+            - generic [ref=e2096]:
+              - link "Raw Talks With VK Verified @rawtalkswithvk•2.26M subscribers On a MISSION to build Intellectual Telugu Community!!! Through my Telugu Podcast, I strive to provide valuable insights on ..." [ref=e2097] [cursor=pointer]:
+                - /url: /@rawtalkswithvk
+                - generic [ref=e2098]:
+                  - generic [ref=e2099]:
+                    - generic [ref=e2102]: Raw Talks With VK
+                    - img "Verified" [ref=e2107]:
+                      - generic [ref=e2110]:
+                        - img
+                  - generic [ref=e2111]: "@rawtalkswithvk•2.26M subscribers"
+                  - generic [ref=e2112]: On a MISSION to build Intellectual Telugu Community!!! Through my Telugu Podcast, I strive to provide valuable insights on ...
+              - link "Subscribe" [ref=e2117] [cursor=pointer]:
+                - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3D%252Fresults%253Fsearch_query%253Draw%252Btalks%252Bvaibhav%252Bpodcast%26continue_action%3DQUFFLUhqa19FdWZ0MnZEaWF4aXlNYU5YQ0VfRjZKMk5yUXxBQ3Jtc0ttZHBYcWlJOXpSd21VUDlxZTVQa2hGTkxyT2dmYjRkTkVEUWZyTGRUWTN1NGQtVldrRXhtS2JHZXp3V2xuSko0UzZVZTZUbl9Ib2FyR2MtWlV5XzRpZThPYk52RmhxM293bWlSN1hxaVVDMThJUEx4S2F5UHkzWk95bXFKdGU2aG50NmlKMzdEZnROZ1BTNkROdUQ3V0R2d3ZYZzhnZnlBQnBMNm1SQmczYmJldmh5dlJxWlAxZ2k4SEctbFhzc0h5all2TjI&hl=en
+                - generic [ref=e2118]: Subscribe
+          - generic [ref=e2126]:
+            - img [ref=e2132]:
+              - generic [ref=e2134]:
+                - img
+            - generic [ref=e2136] [cursor=pointer]:
+              - generic [ref=e2137]:
+                - link "New 2026 AI Research" [ref=e2140]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=ClM8JyJwTaub1CaOL7L4PjfTn-Amj_97phgGZ8PXh8xWwkB8QASAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZDs0swDqAMEyAMKqgSlAk_QINWrnm4Ydd-c9djxFXib6MzX9vME3fUDNRKVcWQdCs-shVEl2ZnFtSFYig3tRuYlIiRe07Tl_Wht0UA5lXhDAwIYlCnwoho-vs0AXeyiuLeAzuOzKp1KKudp3XfG1H36kA4J2Q0dc98dSLekrCNU_alwK35eN6Wa2n3Ql_XzwUfl9WxndNwVbkHqBnQ0YCe_EP4FroYcJT7JQeDWkendvIB7aZ8EhUly9KTZ4uDnkVkQW0GkWv2WhdMfEFCR2b9z6pdSSGtMhssCJhBkk_V_8O8ouc7j9hvopXFnM87gZHAtI4ECNqsam801eu1yXOZcj9n-a4XGMOu4Ntn_FzjdM29c1OGkypm6Whe7QiIIXzJL5rfCZoPNvAxzM_fs5F1XtbKgiAW1hL2hWJIFBwgTeIikiDSgBm6AB9iTrTOQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY-L60mJzTlANgAZoJOGh0dHBzOi8vanVtcGNsb3VkLmNvbS9yZXNvdXJjZXMvcTEtMjAyNi1pdC10cmVuZHMtcmVwb3J0sQnysc-EqX67lMgJAMgJigKYCwG6C0EIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDCXZpYXRsemFhYdALEqIMS2IhCh9jb20uanVtcGNsb3VkLkp1bXBDbG91ZC1Qcm90ZWN0aiEKH2NvbS5qdW1wY2xvdWQuSnVtcENsb3VkX1Byb3RlY3R4AIgBANIMAhAB2gwmCgsQ4P_SkcDk6I2MARICAQMaDRi1hL2hWCCXuf_G0QVAAUoCEB-aDQESqg0CVVPIDQHSDYAEaHR0cHM6Ly9qdW1wY2xvdWQuY29tL3Jlc291cmNlcy9xMS0yMDI2LWl0LXRyZW5kcy1yZXBvcnQ_aWdhYWc9MTkzNjkwODUyNTAzJmlnYWF0PSZpZ2FjbT0yMzY5MjUyNjEzMyZpZ2Fjcj04MDMyOTcwNzUwMzcmaWdha3c9JmlnYW10PSZpZ2FudD0mZ2NsaWQ9e2djbGlkfSZjcmVhdGl2ZT04MDMyOTcwNzUwMzcma2V5d29yZD0mbWF0Y2h0eXBlPSZuZXR3b3JrPSZkZXZpY2U9YyZ1dG1fc291cmNlPUdvb2dsZUFkcy1QYWlkJnV0bV9tZWRpdW09UGFpZC1EZW1hbmRHZW4mdXRtX3Rlcm09JnV0bV9jb250ZW50PUdvb2dsZV9ER19GWTI2UTFfSVQtVHJlbmRzX1JEJnV0bV9jYW1wYWlnbj1Hb29nbGVfRGVtYW5kR2VuX1VTQ0FfTG9va2FsaWtlJmNxX3NyYz1nb29nbGVfYWRzJmNxX2NtcD0yMzY5MjUyNjEzMyZjcV9jb249MTkzNjkwODUyNTAzJmNxX3Rlcm09JmNxX21lZD0mY3FfcGxhYz0mY3FfbmV0PSZjcV9wb3M9JmNxX3BsdD1ncCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM2OTI1MjYxMzO4E____________wGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF5aG8s10VS8vuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMI5vm0mJzTlAMVowXbAR0N-hmfEAEYASAAEgL_b_D_BwE&num=1&cid=CAASqwHkaJL4igO6Zet4M1jFQjKyBoe1c81POht9H5wHj1CSYCl5db0UAoQj88-lVRW1vQiLNf9haiiWlfh2xt9xDn-U78tSJpBY-V6L8yb7TVxMNm4dXPltCsgO34o4IVrL9nh3-kZsa4HZglyezVvNwq7iDC_SMb-olOgxgwErhSaKJAd5NZqpMgANDOWIcqe-OJ3kTTTYCpj-XoxLXmw5l3Vn3qW_NoSZhY3ijig&sig=AOD64_3WKV4CPwmbz2DrLeSu2-Zq9gO3jg&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - link "There's a gap between using AI tools and AI readiness. See how 800+ teams are bridging it" [ref=e2143]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=ClM8JyJwTaub1CaOL7L4PjfTn-Amj_97phgGZ8PXh8xWwkB8QASAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZDs0swDqAMEyAMKqgSlAk_QINWrnm4Ydd-c9djxFXib6MzX9vME3fUDNRKVcWQdCs-shVEl2ZnFtSFYig3tRuYlIiRe07Tl_Wht0UA5lXhDAwIYlCnwoho-vs0AXeyiuLeAzuOzKp1KKudp3XfG1H36kA4J2Q0dc98dSLekrCNU_alwK35eN6Wa2n3Ql_XzwUfl9WxndNwVbkHqBnQ0YCe_EP4FroYcJT7JQeDWkendvIB7aZ8EhUly9KTZ4uDnkVkQW0GkWv2WhdMfEFCR2b9z6pdSSGtMhssCJhBkk_V_8O8ouc7j9hvopXFnM87gZHAtI4ECNqsam801eu1yXOZcj9n-a4XGMOu4Ntn_FzjdM29c1OGkypm6Whe7QiIIXzJL5rfCZoPNvAxzM_fs5F1XtbKgiAW1hL2hWJIFBwgTeIikiDSgBm6AB9iTrTOQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY-L60mJzTlANgAZoJOGh0dHBzOi8vanVtcGNsb3VkLmNvbS9yZXNvdXJjZXMvcTEtMjAyNi1pdC10cmVuZHMtcmVwb3J0sQnysc-EqX67lMgJAMgJigKYCwG6C0EIAxAFGAQgCCgBMBxAAUgAWE5gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDCXZpYXRsemFhYdALEqIMS2IhCh9jb20uanVtcGNsb3VkLkp1bXBDbG91ZC1Qcm90ZWN0aiEKH2NvbS5qdW1wY2xvdWQuSnVtcENsb3VkX1Byb3RlY3R4AIgBANIMAhAB2gwmCgsQ4P_SkcDk6I2MARICAQMaDRi1hL2hWCCXuf_G0QVAAUoCEB-aDQESqg0CVVPIDQHSDYAEaHR0cHM6Ly9qdW1wY2xvdWQuY29tL3Jlc291cmNlcy9xMS0yMDI2LWl0LXRyZW5kcy1yZXBvcnQ_aWdhYWc9MTkzNjkwODUyNTAzJmlnYWF0PSZpZ2FjbT0yMzY5MjUyNjEzMyZpZ2Fjcj04MDMyOTcwNzUwMzcmaWdha3c9JmlnYW10PSZpZ2FudD0mZ2NsaWQ9e2djbGlkfSZjcmVhdGl2ZT04MDMyOTcwNzUwMzcma2V5d29yZD0mbWF0Y2h0eXBlPSZuZXR3b3JrPSZkZXZpY2U9YyZ1dG1fc291cmNlPUdvb2dsZUFkcy1QYWlkJnV0bV9tZWRpdW09UGFpZC1EZW1hbmRHZW4mdXRtX3Rlcm09JnV0bV9jb250ZW50PUdvb2dsZV9ER19GWTI2UTFfSVQtVHJlbmRzX1JEJnV0bV9jYW1wYWlnbj1Hb29nbGVfRGVtYW5kR2VuX1VTQ0FfTG9va2FsaWtlJmNxX3NyYz1nb29nbGVfYWRzJmNxX2NtcD0yMzY5MjUyNjEzMyZjcV9jb249MTkzNjkwODUyNTAzJmNxX3Rlcm09JmNxX21lZD0mY3FfcGxhYz0mY3FfbmV0PSZjcV9wb3M9JmNxX3BsdD1ncCZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjM2OTI1MjYxMzO4E____________wGwFAPAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF5aG8s10VS8vuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMI5vm0mJzTlAMVowXbAR0N-hmfEAEYASAAEgL_b_D_BwE&num=1&cid=CAASqwHkaJL4igO6Zet4M1jFQjKyBoe1c81POht9H5wHj1CSYCl5db0UAoQj88-lVRW1vQiLNf9haiiWlfh2xt9xDn-U78tSJpBY-V6L8yb7TVxMNm4dXPltCsgO34o4IVrL9nh3-kZsa4HZglyezVvNwq7iDC_SMb-olOgxgwErhSaKJAd5NZqpMgANDOWIcqe-OJ3kTTTYCpj-XoxLXmw5l3Vn3qW_NoSZhY3ijig&sig=AOD64_3WKV4CPwmbz2DrLeSu2-Zq9gO3jg&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - generic [ref=e2144]:
+                  - generic [ref=e2146]:
+                    - generic [ref=e2147]: Sponsored
+                    - text: ·
+                  - generic [ref=e2149]: JumpCloud
+              - button "My Ad Center" [ref=e2152]:
+                - generic [ref=e2156]:
+                  - img
+          - generic [ref=e2161]:
+            - link [ref=e2163] [cursor=pointer]:
+              - /url: /watch?v=NlT0UBhzxVU&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e2165] [cursor=pointer]:
+              - generic [ref=e2166]:
+                - 'heading "🎉😎 125th SPECIALL | ROUND TABLE #1 | RAW TALKS WITH VK 2 hours, 34 minutes" [level=3] [ref=e2168]':
+                  - 'link "🎉😎 125th SPECIALL | ROUND TABLE #1 | RAW TALKS WITH VK 2 hours, 34 minutes" [ref=e2169]':
+                    - /url: /watch?v=NlT0UBhzxVU&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: "🎉😎 125th SPECIALL | ROUND TABLE #1 | RAW TALKS WITH VK"
+                - generic [ref=e2172]:
+                  - generic [ref=e2173]: 324K views
+                  - generic [ref=e2174]: •3 weeks ago
+              - generic [ref=e2175]:
+                - link "Go to channel Raw Talks With VK" [ref=e2176]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2178]:
+                  - link "Raw Talks With VK" [ref=e2182]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2187]:
+                    - generic [ref=e2190]:
+                      - img
+              - generic [ref=e2191]:
+                - text: "AI Community Link: https://stayingahead.ai/vk (For all the resources and latest updates) To continue the research, do check this ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e2196]:
+                - generic [ref=e2197]: 4K
+              - generic [ref=e2200]:
+                - generic [ref=e2201]:
+                  - generic [ref=e2205]: 17 chapters
+                  - 'button "Start | Master Prompt & Context Engineering | Which AI Tools to Use for Which Tasks? | Perplexity Model Council Explained: How to Use Multiple AI Models at Once | How to Keep Your Data Private from AI Tools | Burner Email Strategy | Craziest Things Vaibhav Has Done With AI (You Won''t Believe These) | Automate AI News & Updates Directly to WhatsApp | Step-by-Step | Build a Twitter Scraper with AI | Top 5 YouTube Channels Every AI Learner Should Follow | Automate Your Job Hunt Using AI | Niranjan Pagadala | Prasad Chalavadi | Virinchi Sharma | Ajitesh Korupolu | Shashank Anumula | Tharun Bhascker | Chandrabose" [ref=e2206]'
+                - button "More" [ref=e2211]:
+                  - generic [ref=e2215]:
+                    - img
+          - generic [ref=e2220]:
+            - link [ref=e2222] [cursor=pointer]:
+              - /url: /watch?v=7uuW7Pqqn-0&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e2224] [cursor=pointer]:
+              - generic [ref=e2225]:
+                - 'heading "🔥1st ATTEMPT on Raw Talks - FREE MASTER CLASS ON AI | #rawtalksclips #telugupodcasts 57 minutes" [level=3] [ref=e2227]':
+                  - 'link "🔥1st ATTEMPT on Raw Talks - FREE MASTER CLASS ON AI | #rawtalksclips #telugupodcasts 57 minutes" [ref=e2228]':
+                    - /url: /watch?v=7uuW7Pqqn-0&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: "🔥1st ATTEMPT on Raw Talks - FREE MASTER CLASS ON AI | #rawtalksclips #telugupodcasts"
+                - generic [ref=e2231]:
+                  - generic [ref=e2232]: 456K views
+                  - generic [ref=e2233]: •1 year ago
+              - generic [ref=e2234]:
+                - link "Go to channel Best of Raw Talks (Clips)" [ref=e2235]:
+                  - /url: /@BestofRawTalks
+                - link "Best of Raw Talks (Clips)" [ref=e2240]:
+                  - /url: /@BestofRawTalks
+              - generic [ref=e2241]:
+                - generic [ref=e2242]: If you want to watch the full Telugu Podcast Ep 91 - https://youtu.be/UUPiLFA-Og4 Also, Checkout this Roadmap to become an ...
+                - tooltip "tooltip"
+              - img "4K" [ref=e2247]:
+                - generic [ref=e2248]: 4K
+              - generic [ref=e2251]:
+                - generic [ref=e2252]:
+                  - generic [ref=e2256]: 8 chapters
+                  - button "Introduction | Chat GPT | Landing page | Gemini G mail | Jerry asssit | tOP 3 aI TOOLS | CLAUDE | Gamma" [ref=e2257]
+                - button "More" [ref=e2262]:
+                  - generic [ref=e2266]:
+                    - img
+          - generic [ref=e2271]:
+            - link [ref=e2273] [cursor=pointer]:
+              - /url: /watch?v=BCrL-hJW8S8&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdNIHCQkECwGHKiGM7w%3D%3D
+            - generic [ref=e2275] [cursor=pointer]:
+              - generic [ref=e2276]:
+                - heading "Telugu Podcast with @vaibhavsisinty - Growth School | RAW TALKS With VK | Telugu Podcast - 4 1 hour, 5 minutes" [level=3] [ref=e2278]:
+                  - link "Telugu Podcast with @vaibhavsisinty - Growth School | RAW TALKS With VK | Telugu Podcast - 4 1 hour, 5 minutes" [ref=e2279]:
+                    - /url: /watch?v=BCrL-hJW8S8&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdNIHCQkECwGHKiGM7w%3D%3D
+                    - text: Telugu Podcast with @vaibhavsisinty - Growth School | RAW TALKS With VK | Telugu Podcast - 4
+                - generic [ref=e2282]:
+                  - generic [ref=e2283]: 95K views
+                  - generic [ref=e2284]: •3 years ago
+              - generic [ref=e2285]:
+                - link "Go to channel Raw Talks With VK" [ref=e2286]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2287]:
+                  - link "Raw Talks With VK" [ref=e2291]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2296]:
+                    - generic [ref=e2299]:
+                      - img
+              - generic [ref=e2300]:
+                - text: "Disclaimer: This video is for educational purposes only. The opinions expressed by the guests are their personal views and do not ..."
+                - tooltip "tooltip"
+              - generic [ref=e2303]:
+                - generic [ref=e2304]:
+                  - generic [ref=e2308]: 8 chapters
+                  - button "Intro | About Vaibhav | Vaibhav's Startup Journey | What is Growth Hacking | Growth School Business Model | Growth School Funding | Mistakes & Learnings | Takeaways" [ref=e2309]
+                - button "More" [ref=e2314]:
+                  - generic [ref=e2318]:
+                    - img
+          - generic [ref=e2323] [cursor=pointer]:
+            - link [ref=e2324]:
+              - /url: /watch?v=ShxI673q1ZY&list=PLKdv9M1lZ40csEVtFvIzWn8Yp3-nfXiWe
+              - generic [ref=e2336]: 126 episodes
+            - generic [ref=e2339]:
+              - heading "Telugu Podcast - Raw Talks With VK" [level=3] [ref=e2340]:
+                - link "Telugu Podcast - Raw Talks With VK" [ref=e2341]:
+                  - /url: /watch?v=ShxI673q1ZY&list=PLKdv9M1lZ40csEVtFvIzWn8Yp3-nfXiWe
+              - generic [ref=e2343]:
+                - group [ref=e2344]:
+                  - link "Raw Talks With VK" [ref=e2347]:
+                    - /url: /@rawtalkswithvk
+                    - text: Raw Talks With VK
+                    - img [ref=e2350]:
+                      - generic [ref=e2352]:
+                        - img
+                  - generic [ref=e2353]: •
+                  - link "Podcast" [ref=e2356]:
+                    - /url: /@rawtalkswithvk
+                  - generic [ref=e2357]: •
+                  - generic [ref=e2358]: Updated 2 days ago
+                - group [ref=e2359]
+                - group [ref=e2360]:
+                  - link "‼️⚠️ POLICE INSIDER STORIES | Ft. IPS CHARU SINHA | DGP - CID, ACB, Women Safety Wing | Raw Talks · 1:28:18" [ref=e2362]:
+                    - /url: /watch?v=ShxI673q1ZY&list=PLKdv9M1lZ40csEVtFvIzWn8Yp3-nfXiWe
+                - group [ref=e2363]:
+                  - link "‼️🔥LET’S NOT IGNORE THESEEEE! | Ft. @thetemplegirl | Telugu Podcast | Raw Talks With VK · 1:46:55" [ref=e2365]:
+                    - /url: /watch?v=hK47JsHu7kg&list=PLKdv9M1lZ40csEVtFvIzWn8Yp3-nfXiWe
+                - group [ref=e2366]
+                - group [ref=e2367]:
+                  - link "View full podcast" [ref=e2370]:
+                    - /url: /playlist?list=PLKdv9M1lZ40csEVtFvIzWn8Yp3-nfXiWe
+          - generic [ref=e2372]:
+            - link [ref=e2374] [cursor=pointer]:
+              - /url: /watch?v=CjsldB37dHU&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdNIHCQkECwGHKiGM7w%3D%3D
+            - generic [ref=e2376] [cursor=pointer]:
+              - generic [ref=e2377]:
+                - heading "🔥🔥MUST WATCH…!| Money, Gold, Investment & more | Raw Talks Telugu Podcast EP 85 1 hour, 55 minutes" [level=3] [ref=e2379]:
+                  - link "🔥🔥MUST WATCH…!| Money, Gold, Investment & more | Raw Talks Telugu Podcast EP 85 1 hour, 55 minutes" [ref=e2380]:
+                    - /url: /watch?v=CjsldB37dHU&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdNIHCQkECwGHKiGM7w%3D%3D
+                    - text: 🔥🔥MUST WATCH…!| Money, Gold, Investment & more | Raw Talks Telugu Podcast EP 85
+                - generic [ref=e2383]:
+                  - generic [ref=e2384]: 2.9M views
+                  - generic [ref=e2385]: •1 year ago
+              - generic [ref=e2386]:
+                - link "Go to channel Raw Talks With VK" [ref=e2387]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2388]:
+                  - link "Raw Talks With VK" [ref=e2392]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2397]:
+                    - generic [ref=e2400]:
+                      - img
+              - generic [ref=e2401]:
+                - text: Buy a Term Plan & Get Online Discounts Up to 15% https://tinyurl.com/45tdwshp Buy a Health Plan & Get Online Discounts Up ...
+                - tooltip "tooltip"
+              - img "4K" [ref=e2406]:
+                - generic [ref=e2407]: 4K
+              - generic [ref=e2410]:
+                - generic [ref=e2411]:
+                  - generic [ref=e2415]: 24 chapters
+                  - button "Introduction | Is Social media influencing young people? | Asmita patel Scam | Is trading good or bad? | Harshad Mehta Scam | Gujarati control some states | Penny Stocks | Rakesh Jhunjhunwala | Warren Buffett | Why gold rate increases? | How to invest? | Digital gold & Gold ETFs | Role of Rupee on increased Gold rates | Where should we invest? | Health Insurance | Term Insurance | The psychology of investors | How to recover from losses? | If a beginner has 3 lakhs in hand, where should they invest it? | Gold & equity | Buying or renting a house? | USA market and Investing | Any 3 websites for financial planning | Learnings & Takeaways" [ref=e2416]
+                - button "More" [ref=e2421]:
+                  - generic [ref=e2425]:
+                    - img
+          - generic [ref=e2430]:
+            - link [ref=e2432] [cursor=pointer]:
+              - /url: /watch?v=hK47JsHu7kg&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e2434] [cursor=pointer]:
+              - generic [ref=e2435]:
+                - heading "‼️🔥LET’S NOT IGNORE THESEEEE! | Ft. @thetemplegirl | Telugu Podcast | Raw Talks With VK 1 hour, 46 minutes" [level=3] [ref=e2437]:
+                  - link "‼️🔥LET’S NOT IGNORE THESEEEE! | Ft. @thetemplegirl | Telugu Podcast | Raw Talks With VK 1 hour, 46 minutes" [ref=e2438]:
+                    - /url: /watch?v=hK47JsHu7kg&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: ‼️🔥LET’S NOT IGNORE THESEEEE! | Ft. @thetemplegirl | Telugu Podcast | Raw Talks With VK
+                - generic [ref=e2441]:
+                  - generic [ref=e2442]: 2.2M views
+                  - generic [ref=e2443]: •9 days ago
+              - generic [ref=e2444]:
+                - link "Go to channel Raw Talks With VK" [ref=e2445]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2446]:
+                  - link "Raw Talks With VK" [ref=e2450]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2455]:
+                    - generic [ref=e2458]:
+                      - img
+              - generic [ref=e2459]:
+                - text: India has over 2 million temples. Each one carries a story - of energy, of architecture, of centuries-old tradition. In this episode, we ...
+                - tooltip "tooltip"
+              - img "4K" [ref=e2464]:
+                - generic [ref=e2465]: 4K
+              - generic [ref=e2468]:
+                - generic [ref=e2469]:
+                  - generic [ref=e2473]: 30 chapters
+                  - button [ref=e2474]
+                - button "More" [ref=e2479]:
+                  - generic [ref=e2483]:
+                    - img
+          - generic [ref=e2488]:
+            - link [ref=e2490] [cursor=pointer]:
+              - /url: /watch?v=QWDN_gbOs-Q&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e2492] [cursor=pointer]:
+              - generic [ref=e2493]:
+                - heading "‼️ THE WAIT IS OVER | SADHGURU ON RAW TALKS | Telugu Podcast | Raw Talks With VK | 1 hour, 18 minutes" [level=3] [ref=e2495]:
+                  - link "‼️ THE WAIT IS OVER | SADHGURU ON RAW TALKS | Telugu Podcast | Raw Talks With VK | 1 hour, 18 minutes" [ref=e2496]:
+                    - /url: /watch?v=QWDN_gbOs-Q&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: ‼️ THE WAIT IS OVER | SADHGURU ON RAW TALKS | Telugu Podcast | Raw Talks With VK |
+                - generic [ref=e2499]:
+                  - generic [ref=e2500]: 1.9M views
+                  - generic [ref=e2501]: •4 months ago
+              - generic [ref=e2502]:
+                - link "Go to channel Raw Talks With VK" [ref=e2503]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2504]:
+                  - link "Raw Talks With VK" [ref=e2508]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2513]:
+                    - generic [ref=e2516]:
+                      - img
+              - generic [ref=e2517]:
+                - generic [ref=e2518]: Check Out Odoo - https://www.odoo.com/r/YU0x In this Telugu podcast episode of Raw Talks With VK, we dive deep into the life, ...
+                - tooltip "tooltip"
+              - generic [ref=e2520]:
+                - img "4K" [ref=e2523]:
+                  - generic [ref=e2524]: 4K
+                - img "Closed captions" [ref=e2527]:
+                  - generic [ref=e2528]: CC
+              - generic [ref=e2531]:
+                - generic [ref=e2532]:
+                  - generic [ref=e2536]: 16 chapters
+                  - button "Start | Sadhguru’s Brain Surgery??? | Opinion on Javed Aktar | Is there anything left for Sadhguru to learn? | The Incident in Chamundi Hills | The True Potential of the Human Brain | Understanding vs Believing | Elephant Corridor Issue | 60cr Spent Every Month againt Sadhguru? | Truth Behind the Missing Person cases | The Padma Vibhushan Award | Adiyogi statue | Mahashivratri Experience! | Is Sadhguru a Marketing Genius? | The Meaning of Existence | Opinion on the Mental Health Crisis" [ref=e2537]
+                - button "More" [ref=e2542]:
+                  - generic [ref=e2546]:
+                    - img
+          - generic [ref=e2551]:
+            - link [ref=e2553] [cursor=pointer]:
+              - /url: /watch?v=ShxI673q1ZY&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e2555] [cursor=pointer]:
+              - generic [ref=e2556]:
+                - heading "‼️⚠️ POLICE INSIDER STORIES | Ft. IPS CHARU SINHA | DGP - CID, ACB, Women Safety Wing | Raw Talks 1 hour, 28 minutes" [level=3] [ref=e2558]:
+                  - link "‼️⚠️ POLICE INSIDER STORIES | Ft. IPS CHARU SINHA | DGP - CID, ACB, Women Safety Wing | Raw Talks 1 hour, 28 minutes" [ref=e2559]:
+                    - /url: /watch?v=ShxI673q1ZY&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: ‼️⚠️ POLICE INSIDER STORIES | Ft. IPS CHARU SINHA | DGP - CID, ACB, Women Safety Wing | Raw Talks
+                - generic [ref=e2562]:
+                  - generic [ref=e2563]: 333K views
+                  - generic [ref=e2564]: •2 days ago
+              - generic [ref=e2565]:
+                - link "Go to channel Raw Talks With VK" [ref=e2566]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2567]:
+                  - link "Raw Talks With VK" [ref=e2571]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2576]:
+                    - generic [ref=e2579]:
+                      - img
+              - generic [ref=e2580]:
+                - text: She walked into a room of 800 angry men alone. She lost her officers to Naxalites. She led sting operations, peacekeeping ...
+                - tooltip "tooltip"
+              - generic [ref=e2582]:
+                - img "New" [ref=e2585]:
+                  - generic [ref=e2586]: New
+                - img "4K" [ref=e2589]:
+                  - generic [ref=e2590]: 4K
+              - generic [ref=e2593]:
+                - generic [ref=e2594]:
+                  - generic [ref=e2598]: 35 chapters
+                  - button [ref=e2599]
+                - button "More" [ref=e2604]:
+                  - generic [ref=e2608]:
+                    - img
+          - generic [ref=e2612]:
+            - generic [ref=e2615]:
+              - img [ref=e2617]:
+                - generic [ref=e2619]:
+                  - img
+              - heading "Shorts" [level=2] [ref=e2622]
+            - generic [ref=e2624]:
+              - generic [ref=e2627]:
+                - link [ref=e2628] [cursor=pointer]:
+                  - /url: /shorts/XBE1XmfKzTE
+                  - img [ref=e2633]:
+                    - generic [ref=e2634]: New
+                - generic [ref=e2635] [cursor=pointer]:
+                  - 'link "CHUSEYANDIII‼️‼️| Telugu Podcast | Raw Talks With VK | #shorts #telugushorts" [ref=e2636]':
+                    - /url: /shorts/XBE1XmfKzTE
+                  - generic [ref=e2637]: 191K views
+                - button "More actions" [ref=e2639] [cursor=pointer]:
+                  - generic [ref=e2643]:
+                    - img
+              - generic [ref=e2649]:
+                - link [ref=e2650] [cursor=pointer]:
+                  - /url: /shorts/tZqtg4PUh5M
+                  - img [ref=e2655]:
+                    - generic [ref=e2656]: New
+                - generic [ref=e2657] [cursor=pointer]:
+                  - 'link "THEY ARE ALWAYS WATCHING 🙌| Telugu Podcast | Raw Talks With VK | #shorts #telugushorts" [ref=e2658]':
+                    - /url: /shorts/tZqtg4PUh5M
+                  - generic [ref=e2659]: 76K views
+                - button "More actions" [ref=e2661] [cursor=pointer]:
+                  - generic [ref=e2665]:
+                    - img
+              - generic [ref=e2671]:
+                - link [ref=e2672] [cursor=pointer]:
+                  - /url: /shorts/nk5Ix1sH0j4
+                - generic [ref=e2676] [cursor=pointer]:
+                  - 'link "‼️⚠️ ASSALU MISS AVVAKANDI _ @vaibhavsisinty 1st AI Podcast on Raw Talks _ Telugu #Podcast Ep - 91" [ref=e2677]':
+                    - /url: /shorts/nk5Ix1sH0j4
+                  - generic [ref=e2678]: 5.7K views
+                - button "More actions" [ref=e2680] [cursor=pointer]:
+                  - generic [ref=e2684]:
+                    - img
+              - generic [ref=e2690]:
+                - link [ref=e2691] [cursor=pointer]:
+                  - /url: /shorts/HKMN3NkO0Vo
+                  - img [ref=e2696]:
+                    - generic [ref=e2697]: New
+                - generic [ref=e2698] [cursor=pointer]:
+                  - 'link "DO YOU KNOW ABOUT THIS❓❓❓| Telugu Podcast | #shorts #telugushorts #police #barosa" [ref=e2699]':
+                    - /url: /shorts/HKMN3NkO0Vo
+                  - generic [ref=e2700]: 6K views
+                - button "More actions" [ref=e2702] [cursor=pointer]:
+                  - generic [ref=e2706]:
+                    - img
+              - generic [ref=e2712]:
+                - link [ref=e2713] [cursor=pointer]:
+                  - /url: /shorts/_nUK3VE4Ng4
+                  - img [ref=e2718]:
+                    - generic [ref=e2719]: New
+                - generic [ref=e2720] [cursor=pointer]:
+                  - 'link "Help others to heall! 🥺💔| #rawtalksclips #shorts #telugushorts #telugupodcasts" [ref=e2721]':
+                    - /url: /shorts/_nUK3VE4Ng4
+                  - generic [ref=e2722]: 4.7K views
+                - button "More actions" [ref=e2724] [cursor=pointer]:
+                  - generic [ref=e2728]:
+                    - img
+          - generic [ref=e2733]:
+            - link [ref=e2735] [cursor=pointer]:
+              - /url: /watch?v=jyDav--HeZI&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e2737] [cursor=pointer]:
+              - generic [ref=e2738]:
+                - heading "‼️CHAY on SHOYU | Divorce | Nepotism | Film Career | Raw Talks With VK Telugu Podcast -78 1 hour, 22 minutes" [level=3] [ref=e2740]:
+                  - link "‼️CHAY on SHOYU | Divorce | Nepotism | Film Career | Raw Talks With VK Telugu Podcast -78 1 hour, 22 minutes" [ref=e2741]:
+                    - /url: /watch?v=jyDav--HeZI&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: ‼️CHAY on SHOYU | Divorce | Nepotism | Film Career | Raw Talks With VK Telugu Podcast -78
+                - generic [ref=e2744]:
+                  - generic [ref=e2745]: 3.6M views
+                  - generic [ref=e2746]: •1 year ago
+              - generic [ref=e2747]:
+                - link "Go to channel Raw Talks With VK" [ref=e2748]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2749]:
+                  - link "Raw Talks With VK" [ref=e2753]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2758]:
+                    - generic [ref=e2761]:
+                      - img
+              - generic [ref=e2762]:
+                - text: For more details about AOI - https://www.hashproacademy.com/instaaoiform?utm_source=podcast&sub_source=nagachaithanya ...
+                - tooltip "tooltip"
+              - img "4K" [ref=e2767]:
+                - generic [ref=e2768]: 4K
+              - generic [ref=e2771]:
+                - generic [ref=e2772]:
+                  - generic [ref=e2776]: 32 chapters
+                  - button "Introduction | Filmy Parties | Can we call you a Star Kid? | About Nepotism! | Flops movies impact actors' careers? | Promotions for Movies | Podcast Vs Interviews | How much do you spend on PR? | How to make things viral? | Post Flop Movie | Josh Movie | Pampering celebrities? | YOU are a very polished speaker | SHOYU | What is Profitable business for you? | Celebrity Food Business Fail? | Thandel | Generalised Movie Pattern | Sai Pallavi Garu | Laal Singh Chadha | ANR Garu | Car Races | Racing is Meditation | Sugar is good? | Dootha | Does Acting School help? | Drills in Acting School | Personal Life | How do you define Success & happiness? | Friends & Cousins | Mental Health | Learnings & Takeaways" [ref=e2777]
+                - button "More" [ref=e2782]:
+                  - generic [ref=e2786]:
+                    - img
+          - generic [ref=e2791]:
+            - link [ref=e2793] [cursor=pointer]:
+              - /url: /watch?v=UJ52JaOnBp4&t=2398s&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdNIHCQkECwGHKiGM7w%3D%3D
+            - generic [ref=e2795] [cursor=pointer]:
+              - generic [ref=e2796]:
+                - heading "😜PEDDOLLA KABURLUU | Jr. GVK ON FAMILY LEGACY & BUSINESS SECRETS | FT. GV. KESHAV REDDY 2 hours, 16 minutes" [level=3] [ref=e2798]:
+                  - link "😜PEDDOLLA KABURLUU | Jr. GVK ON FAMILY LEGACY & BUSINESS SECRETS | FT. GV. KESHAV REDDY 2 hours, 16 minutes" [ref=e2799]:
+                    - /url: /watch?v=UJ52JaOnBp4&t=2398s&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdNIHCQkECwGHKiGM7w%3D%3D
+                    - text: 😜PEDDOLLA KABURLUU | Jr. GVK ON FAMILY LEGACY & BUSINESS SECRETS | FT. GV. KESHAV REDDY
+                - generic [ref=e2802]:
+                  - generic [ref=e2803]: 1.3M views
+                  - generic [ref=e2804]: •1 month ago
+              - generic [ref=e2805]:
+                - link "Go to channel Raw Talks With VK" [ref=e2806]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2807]:
+                  - link "Raw Talks With VK" [ref=e2811]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2816]:
+                    - generic [ref=e2819]:
+                      - img
+              - generic [ref=e2820]:
+                - text: "To continue the research, do check this sheet: ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e2825]:
+                - generic [ref=e2826]: 4K
+              - generic [ref=e2829]:
+                - generic [ref=e2830]:
+                  - generic [ref=e2834]: Matching chapter
+                  - button "39:58 Raw Talks trajectory" [ref=e2835]
+                - button "More" [ref=e2840]:
+                  - generic [ref=e2844]:
+                    - img
+          - generic [ref=e2849]:
+            - link [ref=e2851] [cursor=pointer]:
+              - /url: /watch?v=uKQIRFr0oYg&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e2853] [cursor=pointer]:
+              - generic [ref=e2854]:
+                - heading "🔥🔥99TH SPECIAL ON RAW TALKS | ZOHO STORY | Ft. RAJU VEGESNA | Telugu Podcast | Raw Talks With VK | 1 hour, 43 minutes" [level=3] [ref=e2856]:
+                  - link "🔥🔥99TH SPECIAL ON RAW TALKS | ZOHO STORY | Ft. RAJU VEGESNA | Telugu Podcast | Raw Talks With VK | 1 hour, 43 minutes" [ref=e2857]:
+                    - /url: /watch?v=uKQIRFr0oYg&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: 🔥🔥99TH SPECIAL ON RAW TALKS | ZOHO STORY | Ft. RAJU VEGESNA | Telugu Podcast | Raw Talks With VK |
+                - generic [ref=e2860]:
+                  - generic [ref=e2861]: 1M views
+                  - generic [ref=e2862]: •10 months ago
+              - generic [ref=e2863]:
+                - link "Go to channel Raw Talks With VK" [ref=e2864]:
+                  - /url: /@rawtalkswithvk
+                - generic [ref=e2865]:
+                  - link "Raw Talks With VK" [ref=e2869]:
+                    - /url: /@rawtalkswithvk
+                  - img "Verified" [ref=e2874]:
+                    - generic [ref=e2877]:
+                      - img
+              - generic [ref=e2878]:
+                - text: "Zoho workplace: https://youtube.com/@ZohoWorkplace?si=SDUvoQkCb0Yyt4lb Mr. Raju Vegesna – Chief Evangelist at Zoho ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e2883]:
+                - generic [ref=e2884]: 4K
+              - generic [ref=e2887]:
+                - generic [ref=e2888]:
+                  - generic [ref=e2892]: 34 chapters
+                  - button [ref=e2893]
+                - button "More" [ref=e2898]:
+                  - generic [ref=e2902]:
+                    - img
+          - generic [ref=e2906]:
+            - generic [ref=e2909]:
+              - img [ref=e2911]:
+                - generic [ref=e2913]:
+                  - img
+              - heading "Shorts" [level=2] [ref=e2916]
+            - generic [ref=e2917]:
+              - generic [ref=e2918]:
+                - generic [ref=e2921]:
+                  - link [ref=e2922] [cursor=pointer]:
+                    - /url: /shorts/eYIuFTBJkvA
+                  - generic [ref=e2926] [cursor=pointer]:
+                    - 'link "Abhignya @kiraakstyle | Content Creation| Dating Life| Raw Talks with VK | Telugu Podcast #podacast" [ref=e2927]':
+                      - /url: /shorts/eYIuFTBJkvA
+                    - generic [ref=e2928]: 737K views
+                  - button "More actions" [ref=e2930] [cursor=pointer]:
+                    - generic [ref=e2934]:
+                      - img
+                - generic [ref=e2940]:
+                  - link [ref=e2941] [cursor=pointer]:
+                    - /url: /shorts/IJYapscHnpg
+                  - generic [ref=e2945] [cursor=pointer]:
+                    - link "Teaser - Raw Talks 28 | Avinash ~ Freedom with AI" [ref=e2946]:
+                      - /url: /shorts/IJYapscHnpg
+                    - generic [ref=e2947]: 163K views
+                  - button "More actions" [ref=e2949] [cursor=pointer]:
+                    - generic [ref=e2953]:
+                      - img
+                - generic [ref=e2959]:
+                  - link [ref=e2960] [cursor=pointer]:
+                    - /url: /shorts/OqM9ZgN23sw
+                  - generic [ref=e2964] [cursor=pointer]:
+                    - link "Why Nikhil Kamath is Doing Podcasts" [ref=e2965]:
+                      - /url: /shorts/OqM9ZgN23sw
+                    - generic [ref=e2966]: 29K views
+                  - button "More actions" [ref=e2968] [cursor=pointer]:
+                    - generic [ref=e2972]:
+                      - img
+                - generic [ref=e2978]:
+                  - link [ref=e2979] [cursor=pointer]:
+                    - /url: /shorts/xbovLSAp2Bc
+                  - generic [ref=e2983] [cursor=pointer]:
+                    - 'link "His journey️‍🔥️‍🔥️‍🔥 @rawtalkswithvk #podcast" [ref=e2984]':
+                      - /url: /shorts/xbovLSAp2Bc
+                    - generic [ref=e2985]: 1.8M views
+                  - button "More actions" [ref=e2987] [cursor=pointer]:
+                    - generic [ref=e2991]:
+                      - img
+                - generic [ref=e2997]:
+                  - link [ref=e2998] [cursor=pointer]:
+                    - /url: /shorts/gWUmJjZoKYY
+                  - generic [ref=e3002] [cursor=pointer]:
+                    - 'link "Vamshi Kurapati Marriage viral video 💕 #lovers #jodi #couple #relationship #weddinging #VkTalk" [ref=e3003]':
+                      - /url: /shorts/gWUmJjZoKYY
+                    - generic [ref=e3004]: 2.4M views
+                  - button "More actions" [ref=e3006] [cursor=pointer]:
+                    - generic [ref=e3010]:
+                      - img
+              - generic [ref=e3014]:
+                - generic [ref=e3017]:
+                  - link [ref=e3018] [cursor=pointer]:
+                    - /url: /shorts/2tSV9qhBZLg
+                  - generic [ref=e3022] [cursor=pointer]:
+                    - 'link "Even AI can''t replace some things✨ #ai #rawtalkswithvk" [ref=e3023]':
+                      - /url: /shorts/2tSV9qhBZLg
+                    - generic [ref=e3024]: 47K views
+                  - button "More actions" [ref=e3026] [cursor=pointer]:
+                    - generic [ref=e3030]:
+                      - img
+                - generic [ref=e3036]:
+                  - link [ref=e3037] [cursor=pointer]:
+                    - /url: /shorts/AxHTYBOTeoU
+                  - generic [ref=e3041] [cursor=pointer]:
+                    - 'link "‼️⚠️ ASSALU MISS AVVAKANDI _ @vaibhavsisinty 1st AI Podcast on Raw Talks _ Telugu #Podcast Ep - 91" [ref=e3042]':
+                      - /url: /shorts/AxHTYBOTeoU
+                    - generic [ref=e3043]: 1.1K views
+                  - button "More actions" [ref=e3045] [cursor=pointer]:
+                    - generic [ref=e3049]:
+                      - img
+                - generic [ref=e3055]:
+                  - link [ref=e3056] [cursor=pointer]:
+                    - /url: /shorts/Lw_cvRtWV2s
+                  - generic [ref=e3060] [cursor=pointer]:
+                    - link "Podcast Wala by Vaibhav | The FUN and UNFILTERED Truth!" [ref=e3061]:
+                      - /url: /shorts/Lw_cvRtWV2s
+                    - generic [ref=e3062]: 762 views
+                  - button "More actions" [ref=e3064] [cursor=pointer]:
+                    - generic [ref=e3068]:
+                      - img
+                - generic [ref=e3074]:
+                  - link [ref=e3075] [cursor=pointer]:
+                    - /url: /shorts/dMDO2PJq5I8
+                  - generic [ref=e3079] [cursor=pointer]:
+                    - 'link "Bhale untadhi kadha😂😂😂 | Telugu Podcast | #shorts" [ref=e3080]':
+                      - /url: /shorts/dMDO2PJq5I8
+                    - generic [ref=e3081]: 5.1M views
+                  - button "More actions" [ref=e3083] [cursor=pointer]:
+                    - generic [ref=e3087]:
+                      - img
+                - generic [ref=e3093]:
+                  - link [ref=e3094] [cursor=pointer]:
+                    - /url: /shorts/UkbShQPkQH0
+                  - generic [ref=e3098] [cursor=pointer]:
+                    - 'link "😂Nenu Maaranu Kadhaa | #rawtalksclips #shorts #telugushorts #telugupodcasts" [ref=e3099]':
+                      - /url: /shorts/UkbShQPkQH0
+                    - generic [ref=e3100]: 895K views
+                  - button "More actions" [ref=e3102] [cursor=pointer]:
+                    - generic [ref=e3106]:
+                      - img
+            - button "Show more" [ref=e3113] [cursor=pointer]:
+              - generic [ref=e3114]: Show more
+              - generic [ref=e3118]:
+                - img
+          - generic [ref=e3123]:
+            - link [ref=e3125] [cursor=pointer]:
+              - /url: /watch?v=A5SAwDc7hDs&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e3127] [cursor=pointer]:
+              - generic [ref=e3128]:
+                - 'heading "🔥EP - 128 |‼️ POLICE INSIDER STORIES | #rawtalksclips #shorts #telugushorts #telugupodcasts #teaser 2 minutes, 22 seconds" [level=3] [ref=e3130]':
+                  - 'link "🔥EP - 128 |‼️ POLICE INSIDER STORIES | #rawtalksclips #shorts #telugushorts #telugupodcasts #teaser 2 minutes, 22 seconds" [ref=e3131]':
+                    - /url: /watch?v=A5SAwDc7hDs&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: "🔥EP - 128 |‼️ POLICE INSIDER STORIES | #rawtalksclips #shorts #telugushorts #telugupodcasts #teaser"
+                - generic [ref=e3134]:
+                  - generic [ref=e3135]: 14K views
+                  - generic [ref=e3136]: •2 days ago
+              - generic [ref=e3137]:
+                - link "Go to channel Best of Raw Talks (Clips)" [ref=e3138]:
+                  - /url: /@BestofRawTalks
+                - link "Best of Raw Talks (Clips)" [ref=e3143]:
+                  - /url: /@BestofRawTalks
+              - generic [ref=e3144]:
+                - text: "Watch the full episode heree! - https://youtu.be/ShxI673q1ZY . Disclaimer: This video is for educational purposes only. The ..."
+                - tooltip "tooltip"
+              - generic [ref=e3146]:
+                - img "New" [ref=e3149]:
+                  - generic [ref=e3150]: New
+                - img "4K" [ref=e3153]:
+                  - generic [ref=e3154]: 4K
+          - generic [ref=e3156]:
+            - link [ref=e3158] [cursor=pointer]:
+              - /url: /watch?v=Sx6JDY8lE_M&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+            - generic [ref=e3160] [cursor=pointer]:
+              - generic [ref=e3161]:
+                - 'heading "🔥EP - 124 | VAIBHAV SISINTY IS BACKKK |‼️DON''T MISS THIS ONEEE| #rawtalksclips#telugupodcasts 2 minutes, 10 seconds" [level=3] [ref=e3163]':
+                  - 'link "🔥EP - 124 | VAIBHAV SISINTY IS BACKKK |‼️DON''T MISS THIS ONEEE| #rawtalksclips#telugupodcasts 2 minutes, 10 seconds" [ref=e3164]':
+                    - /url: /watch?v=Sx6JDY8lE_M&pp=ygUZcmF3IHRhbGtzIHZhaWJoYXYgcG9kY2FzdA%3D%3D
+                    - text: "🔥EP - 124 | VAIBHAV SISINTY IS BACKKK |‼️DON'T MISS THIS ONEEE| #rawtalksclips#telugupodcasts"
+                - generic [ref=e3167]:
+                  - generic [ref=e3168]: 6.5K views
+                  - generic [ref=e3169]: •1 month ago
+              - generic [ref=e3170]:
+                - link "Go to channel Best of Raw Talks (Clips)" [ref=e3171]:
+                  - /url: /@BestofRawTalks
+                - link "Best of Raw Talks (Clips)" [ref=e3176]:
+                  - /url: /@BestofRawTalks
+              - generic [ref=e3177]:
+                - text: "Watch the full podcast heree - https://youtu.be/X1a7pY5GNjs . Disclaimer: This video is for educational purposes only. The ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=e3182]:
+                - generic [ref=e3183]: 4K

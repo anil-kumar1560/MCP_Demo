@@ -1,0 +1,8 @@
+[    1906ms] [LOG] Error @ https://www.southwest.com/assets/app/scripts/swa-common.js:0
+[    1929ms] [LOG] Error @ https://www.southwest.com/assets/app/scripts/swa-common.js:0
+[    4366ms] [LOG] Error @ https://www.southwest.com/assets/app/scripts/swa-common.js:0
+[    5685ms] [LOG] Error @ https://www.southwest.com/assets/app/scripts/swa-common.js:0
+[    8005ms] [WARNING] [Airship] possible misconfiguration detected: could not establish connection with service worker @ https://aswpsdkus.com/notify/v2/ua-sdk.min.js:0
+[    9262ms] [ERROR] Access to CSS stylesheet at 'https://swac360.my.salesforce.com/embeddedservice/5.0/esw.min.css' from origin 'https://www.southwest.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ about:blank:0
+[    9262ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://swac360.my.salesforce.com/embeddedservice/5.0/esw.min.css:0
+[ 2041346ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://d.la13-core2.sfdc-lywfpd.salesforceliveagent.com/chat/rest/Visitor/Availability.jsonp?sid=undefined&r=200&Availability.prefix=Visitor&Availability.ids=[5735G000000Qyhf]&callback=embedded_svc.liveAgentAPI.connection.handlePing&deployment_id=5725G000000Qzlr&org_id=00Df40000003k1z&version=48:0

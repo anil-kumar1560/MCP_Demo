@@ -1,0 +1,111 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - generic [ref=e11]:
+          - link:
+            - /url: /
+            - generic:
+              - generic:
+                - img
+      - search [ref=e13]:
+        - generic [ref=e14]:
+          - combobox [expanded] [ref=e17]
+          - button "Search" [ref=e18] [cursor=pointer]
+  - navigation [ref=e25]
+  - main [ref=e27]:
+    - generic [ref=e34]:
+      - generic [ref=e50]:
+        - heading "Krish Naik, Verified" [level=1] [ref=e52]:
+          - generic [ref=e53]:
+            - text: Krish Naik
+            - img [ref=e56]
+        - generic [ref=e57]:
+          - group [ref=e58]:
+            - generic [ref=e59]: "@krishnaik06"
+          - generic [ref=e60]: •
+          - group [ref=e61]:
+            - generic "1.42 million subscribers" [ref=e62]: 1.42M subscribers
+            - generic [ref=e63]: •
+            - generic [ref=e64]: 2.1K videos
+        - generic [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]: I am the Founder of KrishAI Technologies Private Limited and my experience is pioneering in machine learning, deep learning, and computer vision,an educator, and a mentor, with over 10 years' experience in the industry. This is my YouTube channel where I explain various topics on machine learning, deep learning, and AI with many real-world problem scenarios. I have delivered over 30 tech talks on data science, machine learning, and AI at various meet-ups, technical institutions, and community-arranged forums. My main aim is to make everyone familiar of ML and AI.Please subscribe and support the channel. As i love new technology, all these videos are free and I promise to make more interesting content as we go ahead.
+          - button "Description. I am the Founder of KrishAI Technologies Private Limited and...tap for more." [ref=e68]:
+            - generic [ref=e69]: ...more
+        - generic [ref=e71]:
+          - link "krishnaik.in/liveclasses" [ref=e74] [cursor=pointer]:
+            - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUFFLUhqbEV6d1B0UGRCeTNWaFhLMjg3Q3RxOGJCVm5TUXxBQ3Jtc0tuRmdnMlFsRENxUHdxLXpwRVByYmNTcV8yYU4tTzE4aDBlMVVSMnc0UDNLSjRtVXlUTmpyVWxPWGtOQzZZRUVVbklZcHoxQnk0MWdfQ3BwejhNNjJCWDNJcGhCSHRXUGR3eHRGdXJZM01wM1VpaHlhaw&q=https%3A%2F%2Fkrishnaik.in%2Fliveclasses
+          - button "and 7 more links" [ref=e77] [cursor=pointer]
+        - generic [ref=e78]:
+          - button "Subscribe" [ref=e81] [cursor=pointer]:
+            - generic [ref=e82]: Subscribe
+          - button "Join this channel" [ref=e88] [cursor=pointer]:
+            - generic [ref=e91]: Join
+          - link "Community" [ref=e97] [cursor=pointer]:
+            - /url: /@krishnaik06/community
+            - generic [ref=e100]: Community
+      - tablist [ref=e107]:
+        - button [ref=e108] [cursor=pointer]:
+          - generic [ref=e109]:
+            - img
+        - tablist [ref=e113]:
+          - tab "Home" [ref=e114] [cursor=pointer]:
+            - generic [ref=e115]: Home
+          - tab "Videos" [selected] [ref=e116] [cursor=pointer]:
+            - generic [ref=e117]: Videos
+          - tab "Shorts" [ref=e118] [cursor=pointer]:
+            - generic [ref=e119]: Shorts
+          - tab "Live" [ref=e120] [cursor=pointer]:
+            - generic [ref=e121]: Live
+          - tab "Podcasts" [ref=e122] [cursor=pointer]:
+            - generic [ref=e123]: Podcasts
+          - tab "Courses" [ref=e124] [cursor=pointer]:
+            - generic [ref=e125]: Courses
+          - tab "Playlists" [ref=e126] [cursor=pointer]:
+            - generic [ref=e127]: Playlists
+          - tab "Posts" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: Posts
+          - button "Search" [ref=e133] [cursor=pointer]
+        - button [ref=e137] [cursor=pointer]:
+          - generic [ref=e138]:
+            - img
+    - generic [ref=e141]:
+      - tablist [ref=e144]:
+        - combobox [ref=e148] [cursor=pointer]:
+          - generic [ref=e150]: Latest
+        - tab "Members only" [ref=e158] [cursor=pointer]:
+          - generic [ref=e160]: Members only
+        - tab "Public" [ref=e167] [cursor=pointer]:
+          - generic [ref=e169]: Public
+      - generic [ref=e173]:
+        - generic [ref=e177] [cursor=pointer]:
+          - link [ref=e178]:
+            - /url: /watch?v=rV3HJ4LEZ7k
+            - generic [ref=e185]: 11:13:26
+          - generic [ref=e187]:
+            - generic [ref=e188]:
+              - heading "Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals 11 hours, 13 minutes" [level=3] [ref=e189]:
+                - link "Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals 11 hours, 13 minutes" [ref=e190]:
+                  - /url: /watch?v=rV3HJ4LEZ7k
+                  - text: Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals
+              - group [ref=e193]:
+                - generic [ref=e194]: 88K views
+                - generic [ref=e195]: •
+                - generic [ref=e196]: 3 days ago
+            - button "More actions" [ref=e199]
+        - generic [ref=e208] [cursor=pointer]:
+          - link [ref=e209]:
+            - /url: /watch?v=RN3baOpNA6w&pp=0gcJCQMLAYcqIYzv
+            - generic [ref=e216]: 43:29
+          - generic [ref=e218]:
+            - generic [ref=e219]:
+              - heading "What Are LLM Gateways With Detailed Implementation 43 minutes" [level=3] [ref=e220]:
+                - link "What Are LLM Gateways With Detailed Implementation 43 minutes" [ref=e221]:
+                  - /url: /watch?v=RN3baOpNA6w&pp=0gcJCQMLAYcqIYzv
+                  - text: What Are LLM Gateways With Detailed Implementation
+              - group [ref=e224]:
+                - generic [ref=e225]: 17K views
+                - generic [ref=e226]: •
+                - generic [ref=e227]: 5 days ago
+            - button "More actions" [ref=e230]

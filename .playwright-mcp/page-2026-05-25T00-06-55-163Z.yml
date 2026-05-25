@@ -1,0 +1,589 @@
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - generic: Southwest Airlines | Airline Tickets and Low Fares
+    - generic [ref=e6]:
+      - link "Skip to content":
+        - /url: "#content"
+      - banner [ref=e8]:
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - button "Southwest" [ref=e13] [cursor=pointer]:
+              - img "Southwest" [ref=e15]
+            - button "Passenger Log in" [ref=e21] [cursor=pointer]:
+              - generic [ref=e22]:
+                - img "Passenger" [ref=e25]
+                - generic [ref=e28]: Log in
+          - menubar [ref=e34]:
+            - menuitem "Flight | Hotel | Car | Vacations | Cruises" [ref=e35]:
+              - button "Flight | Hotel | Car | Vacations | Cruises" [ref=e36] [cursor=pointer]:
+                - generic [ref=e37]: Flight | Hotel | Car | Vacations | Cruises
+            - menuitem "Special Offers" [ref=e38]:
+              - button "Special Offers" [ref=e39] [cursor=pointer]:
+                - generic [ref=e40]: Special Offers
+            - menuitem "Rapid rewards®" [ref=e41]:
+              - button "Rapid rewards®" [ref=e42] [cursor=pointer]:
+                - generic [ref=e43]:
+                  - text: Rapid rewards
+                  - superscript [ref=e44]: ®
+            - menuitem "alert" [ref=e45]:
+              - button "alert" [ref=e46] [cursor=pointer]:
+                - img "alert" [ref=e49]
+            - menuitem "search" [ref=e52]:
+              - button "search" [ref=e53] [cursor=pointer]:
+                - img "search" [ref=e56]
+      - generic [ref=e62]:
+        - main [ref=e64]:
+          - generic [ref=e71]:
+            - generic [ref=e77]:
+              - paragraph [ref=e79]: Earn 50,000 points + first checked bag is free.
+              - link "Learn more" [ref=e80] [cursor=pointer]:
+                - /url: https://creditcards.chase.com/a1/southwest/AEP50KPlus0326?REF=FULLSITE&CELL=62KC&clk=CB1578717&cbid=CB1578717
+            - generic: The current page is
+          - generic [ref=e87]:
+            - generic [ref=e91]:
+              - tablist [ref=e92]:
+                - tab "Flights" [selected] [ref=e93] [cursor=pointer]:
+                  - generic [ref=e95]: Flights
+                - tab "Vacations" [ref=e97] [cursor=pointer]:
+                  - generic [ref=e99]: Vacations
+                - tab "Hotels" [ref=e101] [cursor=pointer]:
+                  - generic [ref=e103]: Hotels
+                - tab "Cars" [ref=e105] [cursor=pointer]:
+                  - generic [ref=e107]: Cars
+                - tab "Cruises" [ref=e109] [cursor=pointer]:
+                  - generic [ref=e111]: Cruises
+              - tabpanel "Flights" [ref=e116]:
+                - generic [ref=e119]:
+                  - generic [ref=e120]:
+                    - generic [ref=e122]:
+                      - text: Now accepting reservations through January 05, 2027.
+                      - img "Info" [ref=e132] [cursor=pointer]
+                    - generic [ref=e134]: "*Required fields"
+                    - generic [ref=e135]:
+                      - generic [ref=e138]: Trip type
+                      - combobox "Trip type options" [ref=e143]:
+                        - generic [ref=e144]: Round-trip
+                    - generic [ref=e148]:
+                      - generic [ref=e151]: Recent searches
+                      - combobox "Recent searches" [ref=e156]:
+                        - generic [ref=e157]: Select search
+                    - generic [ref=e161]:
+                      - generic [ref=e162]:
+                        - generic [ref=e165]: Depart*
+                        - combobox "Depart*" [ref=e171]: IAD
+                        - generic [ref=e173]: Washington (Dulles), DC - IAD
+                      - button "Click to reverse the departure and arrival airports" [ref=e174] [cursor=pointer]:
+                        - img "Click to reverse the departure and arrival airports" [ref=e177]
+                      - generic [ref=e181]:
+                        - generic [ref=e184]: Arrive*
+                        - combobox "Arrive*" [ref=e190]
+                      - img "Info" [ref=e201] [cursor=pointer]
+                    - generic [ref=e203]:
+                      - generic [ref=e204]:
+                        - generic [ref=e207]: Depart date*
+                        - generic [ref=e212]:
+                          - textbox "Depart date in M M, D D format" [ref=e213]:
+                            - /placeholder: __/__
+                            - text: 05/25
+                          - button "Calendar":
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - img "Calendar"
+                        - generic [ref=e215]: Mon, May 25, 2026
+                      - generic [ref=e216]:
+                        - generic [ref=e219]: Return date*
+                        - generic [ref=e224]:
+                          - textbox "Return date in M M, D D format" [ref=e225]:
+                            - /placeholder: __/__
+                            - text: 05/28
+                          - button "Calendar":
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - img "Calendar"
+                        - generic [ref=e227]: Thu, May 28, 2026
+                    - generic [ref=e228]:
+                      - generic [ref=e231]: Passengers*
+                      - dialog "Passenger Selector" [ref=e232]:
+                        - generic [ref=e238]:
+                          - combobox "Passenger Selector" [ref=e239]: "1"
+                          - button "Passenger":
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - img "Passenger"
+                    - generic [ref=e241]:
+                      - generic [ref=e244]: Promo code
+                      - textbox "Promo code" [ref=e246]
+                    - generic [ref=e248]:
+                      - checkbox "Show fares in points" [ref=e250] [cursor=pointer]:
+                        - img "Check" [ref=e255]
+                        - generic [ref=e257]: Show fares in points
+                      - checkbox "Search with low fare calendar" [ref=e259] [cursor=pointer]:
+                        - img "Check" [ref=e264]
+                        - generic [ref=e266]: Search with low fare calendar
+                    - button "Search flights" [ref=e268] [cursor=pointer]:
+                      - generic [ref=e271]: Search flights
+                  - link "Updated checked baggage policies Baggage and optional fees" [ref=e273] [cursor=pointer]:
+                    - /url: /html/customer-service/travel-fees.html?clk=HOME-BOOKING-WIDGET-BAGGAGE-FEES
+            - generic [ref=e280]:
+              - generic [ref=e281]:
+                - generic [ref=e282]: The airline with Heart.
+                - paragraph [ref=e285]: Low fares to the U.S.
+              - link "Book now" [ref=e286] [cursor=pointer]:
+                - /url: /air/booking/
+                - generic [ref=e289]: Book now
+          - menubar [ref=e295]:
+            - menuitem "Check In Check in" [ref=e296]:
+              - link "Check In Check in" [ref=e297] [cursor=pointer]:
+                - /url: /air/check-in/?clk=HP-CHKIN
+                - img "Check In" [ref=e300]
+                - text: Check in
+              - generic [ref=e303]: "|"
+            - menuitem "Flight Status Flight status" [ref=e304]:
+              - link "Flight Status Flight status" [ref=e305] [cursor=pointer]:
+                - /url: /air/flight-status/?clk=HP-FLTSTATUS
+                - img "Flight Status" [ref=e308]
+                - text: Flight status
+              - generic [ref=e311]: "|"
+            - menuitem "Change Flight Manage trip" [ref=e312]:
+              - link "Change Flight Manage trip" [ref=e313] [cursor=pointer]:
+                - /url: /air/manage-reservation/?clk=HP-MANAGE-FLT
+                - img "Change Flight" [ref=e316]
+                - text: Manage trip
+          - generic [ref=e336]:
+            - img "Rapid Rewards Credit Card" [ref=e338]
+            - generic [ref=e339]:
+              - generic [ref=e342]: Earn 50,000 points.
+              - paragraph [ref=e347]:
+                - strong [ref=e348]: Plus, first checked bag is free
+                - text: .
+              - paragraph [ref=e351]: Terms apply.
+              - link "Learn more" [ref=e353] [cursor=pointer]:
+                - /url: https://creditcards.chase.com/a1/southwest/AEP50KPlus0326?REF=FULLSITE&CELL=62KF&clk=CB1578971&cbid=CB1578971
+                - generic [ref=e356]: Learn more
+          - generic [ref=e364]:
+            - generic [ref=e367]:
+              - text: Save on your entire vacay with Getaways by Southwest
+              - superscript [ref=e368]: ™
+              - text: .
+            - link "Book now" [ref=e369] [cursor=pointer]:
+              - /url: https://www.southwest.com/vacations/?clk=CB1751232&cbid=CB1751232
+              - generic [ref=e372]: Book now
+          - generic [ref=e386]:
+            - heading "Join Rapid Rewards®. Get rewarded rapidly." [level=2] [ref=e387]:
+              - generic [ref=e389]:
+                - text: Join Rapid Rewards
+                - superscript [ref=e390]: ®
+                - text: . Get rewarded rapidly.
+            - list [ref=e393]:
+              - listitem [ref=e394]: Redeem points** for domestic and international flights
+              - listitem [ref=e395]: Also redeem points on hotels, cars, and more
+              - listitem [ref=e396]: No blackout dates and points don’t expire
+              - listitem [ref=e397]:
+                - text: Free inflight WiFi* for Rapid Rewards
+                - superscript [ref=e398]: ®
+                - text: Members thanks to T-Mobile
+                - superscript [ref=e399]: ®
+            - link "Join for free" [ref=e400] [cursor=pointer]:
+              - /url: https://www.southwest.com/account/enroll/enroll-member/?clk=CB1285532&cbid=CB1285532&f=zDKTENRLWN2510001zz
+              - generic [ref=e403]: Join for free
+            - paragraph [ref=e407]:
+              - text: "*Where available. Available only on WiFi-enabled, designated aircraft. **All Rapid Rewards"
+              - superscript [ref=e408]: ®
+              - text: rules and regulations apply and can be found at
+              - strong [ref=e409]:
+                - link "Southwest.com/rrterms" [ref=e410] [cursor=pointer]:
+                  - /url: https://www.southwest.com/about-southwest/terms-and-conditions/rapid-rewards/
+              - text: .
+          - generic [ref=e416]:
+            - heading "Special Offers" [level=2] [ref=e418]
+            - generic [ref=e422]:
+              - generic [ref=e424]:
+                - button "Press this button to display the next page of items." [ref=e425] [cursor=pointer]:
+                  - img "Arrow Thin" [ref=e431]
+                - list [ref=e435]:
+                  - listitem [ref=e436]:
+                    - generic [ref=e445]:
+                      - img "Cruise ship on the ocean" [ref=e447]
+                      - generic [ref=e448]:
+                        - generic [ref=e449]:
+                          - generic [ref=e451]:
+                            - img "Cruise" [ref=e454]
+                            - generic [ref=e464]: CRUISES
+                          - generic [ref=e466]:
+                            - text: Southwest
+                            - superscript [ref=e467]: ®
+                            - text: Cruises
+                        - paragraph [ref=e473]: Cruise into savings on your next adventure at sea.
+                        - link "Search cruises External" [ref=e475] [cursor=pointer]:
+                          - /url: https://www.southwestcruises.com/promotion/2026-cruise-deals.do?utm_medium=partner_site&utm_source=swa_hp_promo&utm_campaign=2026_evergreen&utm_content=2026_evergreen_swa_hp_promo&clk=CB1428753&cbid=CB1428753
+                          - generic [ref=e476]:
+                            - generic [ref=e478]: Search cruises
+                            - img "External" [ref=e481]
+                  - listitem [ref=e485]:
+                    - generic [ref=e494]:
+                      - img "Two women driving a car" [ref=e496]
+                      - generic [ref=e497]:
+                        - generic [ref=e498]:
+                          - generic [ref=e500]:
+                            - img "car" [ref=e503]
+                            - generic [ref=e505]: CARS
+                          - generic [ref=e506]: Rent a car.
+                        - paragraph [ref=e512]: Earn up to 4X points on your next car rental at over 100 locations nationwide.
+                        - link "Rent a car" [ref=e514] [cursor=pointer]:
+                          - /url: /car/booking/?clk=CB1427647&cbid=CB1427647
+                          - generic [ref=e517]: Rent a car
+                  - listitem [ref=e518]:
+                    - generic [ref=e527]:
+                      - img "Hotel room" [ref=e529]
+                      - generic [ref=e530]:
+                        - generic [ref=e531]:
+                          - generic [ref=e533]:
+                            - img "hotel" [ref=e536]
+                            - generic [ref=e537]: HOTELS
+                          - generic [ref=e538]: Book a hotel.
+                        - generic [ref=e539]:
+                          - paragraph [ref=e544]:
+                            - text: Earn 1,000 Southwest Rapid Rewards
+                            - superscript [ref=e545]: ®
+                            - text: bonus points when you book your first hotel stay through Southwest
+                            - superscript [ref=e546]: ®
+                            - text: Hotels.*
+                          - paragraph [ref=e549]: "*Terms apply."
+                        - link "Search hotels External" [ref=e551] [cursor=pointer]:
+                          - /url: https://southwesthotels.com/welcome?utm_source=southwest&utm_medium=special-offers-desktop&utm_campaign=welcome-earn&utm_term=02-2026&utm_content=offer&cbid= CB1700314&clk= CB1700314
+                          - generic [ref=e552]:
+                            - generic [ref=e554]: Search hotels
+                            - img "External" [ref=e557]
+              - generic: Total number of pages 3. The current page is 1.
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - paragraph
+        - navigation "bottom navigation"
+      - contentinfo [ref=e562]:
+        - generic [ref=e563]:
+          - generic [ref=e564]:
+            - generic [ref=e565]:
+              - generic [ref=e566]:
+                - generic [ref=e567]: Need help?
+                - link "Help Center" [ref=e569] [cursor=pointer]:
+                  - /url: https://support.southwest.com/helpcenter/s/?clk=GFOOTER-HC
+              - generic [ref=e570]:
+                - generic [ref=e571]: Subscribe
+                - link "Wanna receive email from us?" [ref=e573] [cursor=pointer]:
+                  - /url: https://www.southwest.com/email-signup/?clk=GFOOTER-EMAIL-SIGNUP
+                - generic [ref=e574]:
+                  - link "Sign up" [ref=e575] [cursor=pointer]:
+                    - /url: https://www.southwest.com/email-signup/?clk=GFOOTER-EMAIL-SIGNUP
+                  - text: to get the latest deals.
+              - generic [ref=e576]:
+                - generic [ref=e577]:
+                  - text: Connect with us
+                  - img "External" [ref=e581]
+                - generic [ref=e585]:
+                  - link "Facebook opens new window" [ref=e586] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Southwest?clk=GFOOTER-FACEBOOK
+                    - img "Facebook opens new window" [ref=e588]
+                  - link "Instagram opens new window" [ref=e589] [cursor=pointer]:
+                    - /url: https://instagram.com/southwestair?clk=GFOOTER-INSTAGRAM
+                    - img "Instagram opens new window" [ref=e591]
+                  - link "Youtube opens new window" [ref=e592] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/NutsAboutSouthwest?clk=GFOOTER-YOUTUBE
+                    - img "Youtube opens new window" [ref=e594]
+                  - link "LinkedIn Icon" [ref=e595] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/southwest-airlines/?clk=GFOOTER-LINKEDIN
+                    - img "LinkedIn Icon" [ref=e597]
+                  - link "Pinterest opens new window" [ref=e598] [cursor=pointer]:
+                    - /url: https://www.pinterest.com/southwestair/?clk=GFOOTER-PINTEREST
+                    - img "Pinterest opens new window" [ref=e600]
+              - generic [ref=e601]:
+                - img "Phone" [ref=e604]
+                - link "Mobile Apps" [ref=e606] [cursor=pointer]:
+                  - /url: https://www.southwest.com/mobile-app/?clk=GFOOTER-APPS
+            - generic [ref=e607]:
+              - generic [ref=e608]:
+                - heading "About Southwest" [level=5] [ref=e609]:
+                  - link "About Southwest" [ref=e610] [cursor=pointer]:
+                    - /url: /about-southwest/?clk=GFOOTER-ABOUT-ABOUT
+                    - generic [ref=e611]: About Southwest
+                - list [ref=e612]:
+                  - listitem [ref=e613]:
+                    - link "What's New" [ref=e614] [cursor=pointer]:
+                      - /url: /customer-enhancements?clk=GFOOTER-ABOUT-WHATS-NEW
+                      - generic [ref=e615]: What's New
+                  - listitem [ref=e616]:
+                    - link "Press Room External" [ref=e617] [cursor=pointer]:
+                      - /url: https://www.swamedia.com/?clk=GFOOTER-ABOUT-PRESS
+                      - generic [ref=e618]: Press Room
+                      - img "External" [ref=e621]
+                  - listitem [ref=e625]:
+                    - link "Investor Relations External" [ref=e626] [cursor=pointer]:
+                      - /url: https://www.southwestairlinesinvestorrelations.com/?clk=GFOOTER-ABOUT-INVESTOR
+                      - generic [ref=e627]: Investor Relations
+                      - img "External" [ref=e630]
+                  - listitem [ref=e634]:
+                    - link "Corporate Citizenship" [ref=e635] [cursor=pointer]:
+                      - /url: /citizenship/?clk=GFOOTER-ABOUT-DIFFERENCE-SOUTHWEST-CARES
+                      - generic [ref=e636]: Corporate Citizenship
+                  - listitem [ref=e637]:
+                    - link "Supplier Information" [ref=e638] [cursor=pointer]:
+                      - /url: /supplier-information/?clk=GFOOTER-ABOUT-SUPPLIER
+                      - generic [ref=e639]: Supplier Information
+                  - listitem [ref=e640]:
+                    - link "Careers External" [ref=e641] [cursor=pointer]:
+                      - /url: https://careers.southwestair.com/?clk=GFOOTER-ABOUT-CAREERS
+                      - generic [ref=e642]: Careers
+                      - img "External" [ref=e645]
+                  - listitem [ref=e649]:
+                    - link "Code of Conduct" [ref=e650] [cursor=pointer]:
+                      - /url: /swa-resources/pdfs/about-southwest/230919_Code_of_Conduct_fv_2.pdf
+                      - generic [ref=e651]: Code of Conduct
+              - generic [ref=e652]:
+                - heading "Flying Southwest" [level=5] [ref=e653]:
+                  - link "Flying Southwest" [ref=e654] [cursor=pointer]:
+                    - /url: /flying-with-southwest/?clk=GFOOTER-FLY
+                    - generic [ref=e655]: Flying Southwest
+                - list [ref=e656]:
+                  - listitem [ref=e657]:
+                    - link "Visit Southwest.com" [ref=e658] [cursor=pointer]:
+                      - /url: https://www.southwest.com/?clk=GFOOTER-DOTCOM
+                      - generic [ref=e659]: Visit Southwest.com
+                  - listitem [ref=e660]:
+                    - link "Fly with Southwest" [ref=e661] [cursor=pointer]:
+                      - /url: /flying-with-southwest/?clk=GFOOTER-FLYING-SOUTHWEST
+                      - generic [ref=e662]: Fly with Southwest
+                  - listitem [ref=e663]:
+                    - link "Rapid Rewards®" [ref=e664] [cursor=pointer]:
+                      - /url: /loyalty/enroll?f=zDKTENRLWN2510000zz
+                      - generic [ref=e665]:
+                        - text: Rapid Rewards
+                        - superscript [ref=e666]: ®
+                  - listitem [ref=e667]:
+                    - link "International Travel" [ref=e668] [cursor=pointer]:
+                      - /url: /international/?clk=GFOOTER-FLY-INTL
+                      - generic [ref=e669]: International Travel
+                  - listitem [ref=e670]:
+                    - link "Airport Information" [ref=e671] [cursor=pointer]:
+                      - /url: /airport-information/?clk=GFOOTER-FLY-AIRPORTINFO
+                      - generic [ref=e672]: Airport Information
+                  - listitem [ref=e673]:
+                    - link "New Destinations" [ref=e674] [cursor=pointer]:
+                      - /url: /destinations/route-expansion?clk=GFOOTER-FLY-ROUTE-EXPANSION
+                      - generic [ref=e675]: New Destinations
+                  - listitem [ref=e676]:
+                    - link "Explore Destinations" [ref=e677] [cursor=pointer]:
+                      - /url: /travel-inspiration/?clk=GSUBNAV-Travel-Inspiration
+                      - generic [ref=e678]: Explore Destinations
+                  - listitem [ref=e679]:
+                    - link "Popular Routes" [ref=e680] [cursor=pointer]:
+                      - /url: /route-map/?clk=GFOOTER-FLY-ROUTES
+                      - generic [ref=e681]: Popular Routes
+                  - listitem [ref=e682]:
+                    - link "Tarmac Delay Plan" [ref=e683] [cursor=pointer]:
+                      - /url: /swa-resources/pdfs/corporate-commitments/tarmac-delay-commitment.pdf
+                      - generic [ref=e684]: Tarmac Delay Plan
+                  - listitem [ref=e685]:
+                    - link "Contract of Carriage" [ref=e686] [cursor=pointer]:
+                      - /url: /swa-resources/pdfs/corporate-commitments/contract-of-carriage.pdf?clk=GFOOTER-CoC
+                      - generic [ref=e687]: Contract of Carriage
+                  - listitem [ref=e688]:
+                    - link "Customer Service Plan" [ref=e689] [cursor=pointer]:
+                      - /url: /swa-resources/pdfs/corporate-commitments/customer-service-plan.pdf?clk=GFOOTER-CUSTOMER-SERVICE-PLAN
+                      - generic [ref=e690]: Customer Service Plan
+                  - listitem [ref=e691]:
+                    - link "Flight Schedules" [ref=e692] [cursor=pointer]:
+                      - /url: /air/flight-schedules/?clk=GFOOTER-FLY-FLTSCHEDULES
+                      - generic [ref=e693]: Flight Schedules
+                  - listitem [ref=e694]:
+                    - link "Carbon Offset Program" [ref=e695] [cursor=pointer]:
+                      - /url: /carbon-offset-program/?clk=GFOOTER-CARBON-OFFSET-PROGRAM
+                      - generic [ref=e696]: Carbon Offset Program
+              - generic [ref=e697]:
+                - heading "Southwest Products" [level=5] [ref=e698]:
+                  - link "Southwest Products" [ref=e699] [cursor=pointer]:
+                    - /url: /airfare-types-benefits/?clk=GFOOTER-PRODUCTS
+                    - generic [ref=e700]: Southwest Products
+                - list [ref=e701]:
+                  - listitem [ref=e702]:
+                    - link "Fare Types and Benefits" [ref=e703] [cursor=pointer]:
+                      - /url: /airfare-types-benefits/?clk=GFOOTER-PRODUCTS-FAREBENEFITS
+                      - generic [ref=e704]: Fare Types and Benefits
+                  - listitem [ref=e705]:
+                    - link "Change or Upgrade Seats" [ref=e706] [cursor=pointer]:
+                      - /url: /air/seat/?clk=GFOOTER-AIR-SEATS
+                      - generic [ref=e707]: Change or Upgrade Seats
+                  - listitem [ref=e708]:
+                    - link "Upgrade My Fare" [ref=e709] [cursor=pointer]:
+                      - /url: /air/upgrade/index.html?clk=GFOOTER-PRODUCTS-UPGRADEFLIGHT
+                      - generic [ref=e710]: Upgrade My Fare
+                  - listitem [ref=e711]:
+                    - link "Priority Boarding" [ref=e712] [cursor=pointer]:
+                      - /url: /air/priority-boarding/?clk=GFOOTER-PRODUCTS-PRIORITY-BOARDING
+                      - generic [ref=e713]: Priority Boarding
+                  - listitem [ref=e714]:
+                    - link "Southwest® gift card" [ref=e715] [cursor=pointer]:
+                      - /url: /gift-card/?clk=GFOOTER-PRODUCTS-SOUTHWESTGIFTCARD
+                      - generic [ref=e716]:
+                        - text: Southwest
+                        - superscript [ref=e717]: ®
+                        - text: gift card
+                  - listitem [ref=e718]:
+                    - link "Hotels External" [ref=e719] [cursor=pointer]:
+                      - /url: https://www.southwesthotels.com/?utm_source=southwest&utm_medium=partner-page&utm_campaign=southwest-homepage&utm_term=footer-southwest-products&utm_content=hotels&clk=GFOOTER-HOTELS
+                      - generic [ref=e720]: Hotels
+                      - img "External" [ref=e723]
+                  - listitem [ref=e727]:
+                    - link "Getaways by Southwest™" [ref=e728] [cursor=pointer]:
+                      - /url: /vacations/?clk=SWA-FOOTER-SWAV
+                      - generic [ref=e729]:
+                        - text: Getaways by Southwest
+                        - superscript [ref=e730]: ™
+                  - listitem [ref=e731]:
+                    - link "WiFi & Inflight Entertainment" [ref=e732] [cursor=pointer]:
+                      - /url: /inflight-entertainment-portal?clk=GFOOTER-PRODUCTS-WIFI
+                      - generic [ref=e733]: WiFi & Inflight Entertainment
+                  - listitem [ref=e734]:
+                    - link "Drinks & Snacks" [ref=e735] [cursor=pointer]:
+                      - /url: /food-and-beverage/?clk=GFOOTER-PRODUCTS-WIFI-FB
+                      - generic [ref=e736]: Drinks & Snacks
+                  - listitem [ref=e737]:
+                    - link "Southwest Business" [ref=e738] [cursor=pointer]:
+                      - /url: /corporate-travel/?clk=GFOOTER-PRODUCTS-BUSINESS-TRAVEL-GROUPS&utm_medium=swafooter&utm_content=southwestbusiness
+                      - generic [ref=e739]: Southwest Business
+                  - listitem [ref=e740]:
+                    - link "Southwest Cargo" [ref=e741] [cursor=pointer]:
+                      - /url: https://www.swacargo.com/?clk=GFOOTER-PRODUCTS-CARGO&utm_medium=swafooter&utm_content=southwest
+                      - generic [ref=e742]: Southwest Cargo
+                  - listitem [ref=e743]:
+                    - link "Group Travel" [ref=e744] [cursor=pointer]:
+                      - /url: /corporate-travel/meetings-and-groups/?clk=GFOOTER-PRODUCTS-GROUPS
+                      - generic [ref=e745]: Group Travel
+                  - listitem [ref=e746]:
+                    - link "Charter Services" [ref=e747] [cursor=pointer]:
+                      - /url: https://www.southwest.com/charters/?clk=GFOOTER-PRODUCTS-CHARTER
+                      - generic [ref=e748]: Charter Services
+                  - listitem [ref=e749]:
+                    - link "Southwest® The Store External" [ref=e750] [cursor=pointer]:
+                      - /url: https://www.swathestore.com
+                      - generic [ref=e751]:
+                        - text: Southwest
+                        - superscript [ref=e752]: ®
+                        - text: The Store
+                      - img "External" [ref=e755]
+                  - listitem [ref=e759]:
+                    - link "Rapid Rewards® Credit Card" [ref=e760] [cursor=pointer]:
+                      - /url: /rapid-rewards/partners/credit-cards/consumer-cards/?clk=GFOOTER-PRODUCTS-CHASE
+                      - generic [ref=e761]:
+                        - text: Rapid Rewards
+                        - superscript [ref=e762]: ®
+                        - text: Credit Card
+                  - listitem [ref=e763]:
+                    - link "Book a Rental Car" [ref=e764] [cursor=pointer]:
+                      - /url: https://www.southwest.com/car/booking/index.html?clk=GSUBNAV-CAR-BOOK
+                      - generic [ref=e765]: Book a Rental Car
+                  - listitem [ref=e766]:
+                    - link "Southwest Cruises External" [ref=e767] [cursor=pointer]:
+                      - /url: https://www.southwestcruises.com/?utm_medium=partner_site&utm_source=swa_footer&utm_content=cruises
+                      - generic [ref=e768]: Southwest Cruises
+                      - img "External" [ref=e771]
+              - generic [ref=e775]:
+                - heading "Help Center" [level=5] [ref=e776]:
+                  - link "Help Center" [ref=e777] [cursor=pointer]:
+                    - /url: https://support.southwest.com/helpcenter/s/?clk=GFOOTER-CUSTOMER-HC
+                    - generic [ref=e778]: Help Center
+                - list [ref=e779]:
+                  - listitem [ref=e780]:
+                    - link "Sitemap" [ref=e781] [cursor=pointer]:
+                      - /url: /sitemap/?clk=GFOOTER-CUSTOMER-SITEMAP
+                      - generic [ref=e782]: Sitemap
+                  - listitem [ref=e783]:
+                    - link "Customer Commitments" [ref=e784] [cursor=pointer]:
+                      - /url: /about-southwest/?clk=GFOOTER-ABOUT-CUSTOMER-COMMITMENTS#_tab_5
+                      - generic [ref=e785]: Customer Commitments
+                  - listitem [ref=e786]:
+                    - link "Baggage Policies" [ref=e787] [cursor=pointer]:
+                      - /url: https://support.southwest.com/helpcenter/s/pathway/a1F5G00000cLOqrUAG/baggage?clk=GFOOTER-CUSTOMER-BAGS
+                      - generic [ref=e788]: Baggage Policies
+                  - listitem [ref=e789]:
+                    - link "Disability Related Accommodations" [ref=e790] [cursor=pointer]:
+                      - /url: https://support.southwest.com/helpcenter/s/pathway/a1F5G00000cLOqhUAG/disabilityrelated-accommodations?clk=GFOOTER-CUSTOMER-ASSISTANCE
+                      - generic [ref=e791]: Disability Related Accommodations
+                  - listitem [ref=e792]:
+                    - link "Military & Government Travel" [ref=e793] [cursor=pointer]:
+                      - /url: /military-travel/?clk=GFOOTER-MILITARYTRAVEL
+                      - generic [ref=e794]: Military & Government Travel
+                  - listitem [ref=e795]:
+                    - link "Extra Seat Policy" [ref=e796] [cursor=pointer]:
+                      - /url: https://support.southwest.com/helpcenter/s/article/extra-seat-policy?clk=GFOOTER-CUSTOMER-COS
+                      - generic [ref=e797]: Extra Seat Policy
+                  - listitem [ref=e798]:
+                    - link "Traveling with Infants" [ref=e799] [cursor=pointer]:
+                      - /url: https://support.southwest.com/helpcenter/s/article/flying-with-infants?clk=GFOOTER-CUSTOMER-INFANT
+                      - generic [ref=e800]: Traveling with Infants
+                  - listitem [ref=e801]:
+                    - link "Pet Policy" [ref=e802] [cursor=pointer]:
+                      - /url: https://support.southwest.com/helpcenter/s/article/pet-policy?clk=GFOOTER-CUSTOMER-PET
+                      - generic [ref=e803]: Pet Policy
+                  - listitem [ref=e804]:
+                    - link "Travel Funds, Refunds, & Reimbursements" [ref=e805] [cursor=pointer]:
+                      - /url: https://support.southwest.com/helpcenter/s/pathway/a1F5G00000cLOqmUAG/travel-funds-refunds-reimbursements?clk=GFOOTER-CUSTOMER-PURCH-REFUND
+                      - generic [ref=e806]: Travel Funds, Refunds, & Reimbursements
+                  - listitem [ref=e807]:
+                    - link "Complete account setup" [ref=e808] [cursor=pointer]:
+                      - /url: /loyalty/assist/?clk=GFOOTER-ACCT-SETUP
+                      - generic [ref=e809]: Complete account setup
+                  - listitem [ref=e810]:
+                    - link "Lost and Found External" [ref=e811] [cursor=pointer]:
+                      - /url: https://app.nettracer.aero/lf-pax/southwest/lostandfound/landing?clk=GFOOTER-CUSTOMER-LOST-FOUND
+                      - generic [ref=e812]: Lost and Found
+                      - img "External" [ref=e815]
+                  - listitem [ref=e819]:
+                    - link "Getaways by Southwest™ FAQ" [ref=e820] [cursor=pointer]:
+                      - /url: https://support.southwest.com/helpcenter/s/pathway/a1F5G00000iXx5iUAC/getaways-by-southwest
+                      - generic [ref=e821]:
+                        - text: Getaways by Southwest
+                        - superscript [ref=e822]: ™
+                        - text: FAQ
+          - generic [ref=e823]:
+            - img "External" [ref=e826]
+            - text: Indicates external site which may or may not meet accessibility guidelines
+          - generic [ref=e831]:
+            - text: © 2026 Southwest Airlines Co. All Rights Reserved. Use of the Southwest websites and our Company Information constitutes acceptance of our
+            - link "Terms and Conditions" [ref=e832] [cursor=pointer]:
+              - /url: https://www.southwest.com/about-southwest/terms-and-conditions/?clk=GFOOTER-BOTTOM-TC
+            - text: .
+            - link "View our privacy policy" [ref=e833] [cursor=pointer]:
+              - /url: https://www.southwest.com/about-southwest/terms-and-conditions/privacy-policy/?clk=GFOOTER-BOTTOM-PRIVACY
+              - text: Privacy Policy
+            - link "View our trademarks" [ref=e834] [cursor=pointer]:
+              - /url: https://www.southwest.com/about-southwest/terms-and-conditions/trademarks/?clk=GFOOTER-TRADEMARKS
+              - text: Trademarks
+            - link "Do Not Sell/Share My Personal Information" [ref=e835] [cursor=pointer]:
+              - /url: https://www.southwest.com/dataprivacyrequest/?clk=4028122&cbid=4028122
+          - generic [ref=e836]:
+            - link "Southwest Business" [ref=e837] [cursor=pointer]:
+              - /url: /corporate-travel/?clk=GFOOTER-BOTTOM-SWABIZ&utm_source=Web&utm_medium=gfooter&utm_content=bottom_logo
+              - img "Southwest Business" [ref=e839]
+            - link "Southwest Cargo" [ref=e840] [cursor=pointer]:
+              - /url: https://swacargo.com?clk=GFOOTER-BOTTOM-CARGO
+              - img "Southwest Cargo" [ref=e842]
+          - generic: a11y-message-header--new-window
+  - region "Cookie banner" [active] [ref=e843]:
+    - dialog "Privacy" [ref=e844]:
+      - generic [ref=e845]:
+        - generic [ref=e847]:
+          - text: We and third parties use cookies and other technologies to analyze site traffic and use, personalize content and ads, and improve our sites and services. We've also updated our Privacy Policy as of 3/30/26. For more information, refer to our updated
+          - link "More information about your privacy, opens in a new tab" [ref=e848] [cursor=pointer]:
+            - /url: https://www.southwest.com/about-southwest/terms-and-conditions/privacy-policy/
+            - text: Privacy Policy
+        - button "Dismiss" [ref=e852] [cursor=pointer]

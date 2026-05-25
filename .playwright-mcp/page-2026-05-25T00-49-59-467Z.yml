@@ -1,0 +1,698 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - button "Guide" [ref=e9] [cursor=pointer]
+        - link "YouTube Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - button "Skip navigation" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: Skip navigation
+      - generic [ref=e24]:
+        - search [ref=e25]:
+          - generic [ref=e26]:
+            - combobox "Search" [expanded] [ref=e29]
+            - button "Search" [ref=e30] [cursor=pointer]
+        - generic [ref=e33]:
+          - button "Search with your voice" [ref=e35] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e42]:
+        - button "Settings" [ref=e47] [cursor=pointer]
+        - link "Sign in" [ref=e51] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F&hl=en&ec=65620
+          - generic [ref=e54]: Sign in
+  - navigation [ref=e58]
+  - main [ref=e60]:
+    - generic [ref=e63]:
+      - generic [ref=e67]:
+        - tablist [ref=e69]:
+          - tab "All" [selected] [ref=e73] [cursor=pointer]:
+            - generic [ref=e75]: All
+          - tab "AI" [ref=e82] [cursor=pointer]:
+            - generic [ref=e84]: AI
+          - tab "Podcasts" [ref=e91] [cursor=pointer]:
+            - generic [ref=e93]: Podcasts
+          - tab "Green card" [ref=e100] [cursor=pointer]:
+            - generic [ref=e102]: Green card
+          - tab "Gaming" [ref=e109] [cursor=pointer]:
+            - generic [ref=e111]: Gaming
+          - tab "Live" [ref=e118] [cursor=pointer]:
+            - generic [ref=e120]: Live
+          - tab "Music" [ref=e127] [cursor=pointer]:
+            - generic [ref=e129]: Music
+          - tab "WWE SmackDown" [ref=e136] [cursor=pointer]:
+            - generic [ref=e138]: WWE SmackDown
+          - tab "Stocks" [ref=e145] [cursor=pointer]:
+            - generic [ref=e147]: Stocks
+          - tab "Tamil Cinema" [ref=e154] [cursor=pointer]:
+            - generic [ref=e156]: Tamil Cinema
+          - tab "Satire" [ref=e163] [cursor=pointer]:
+            - generic [ref=e165]: Satire
+          - tab "Trailers" [ref=e172] [cursor=pointer]:
+            - generic [ref=e174]: Trailers
+          - tab "Calculus" [ref=e181] [cursor=pointer]:
+            - generic [ref=e183]: Calculus
+          - tab "Championships" [ref=e190] [cursor=pointer]:
+            - generic [ref=e192]: Championships
+          - tab "Comedy" [ref=e199] [cursor=pointer]:
+            - generic [ref=e201]: Comedy
+          - tab "Role-Playing Games" [ref=e208] [cursor=pointer]:
+            - generic [ref=e210]: Role-Playing Games
+          - tab "Tourism" [ref=e217] [cursor=pointer]:
+            - generic [ref=e219]: Tourism
+          - tab "Animated films" [ref=e226] [cursor=pointer]:
+            - generic [ref=e228]: Animated films
+          - tab "Sports tournaments" [ref=e235] [cursor=pointer]:
+            - generic [ref=e237]: Sports tournaments
+          - tab "Cars" [ref=e244] [cursor=pointer]:
+            - generic [ref=e246]: Cars
+          - tab "Recently uploaded" [ref=e253] [cursor=pointer]:
+            - generic [ref=e255]: Recently uploaded
+        - generic [ref=e261]:
+          - button "Next" [ref=e263] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=e269]:
+        - generic [ref=e279] [cursor=pointer]:
+          - link [ref=e280]:
+            - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C9U-fs5wTauyMNsL6qMwPyPe1wQzmuYKEhwGxg8Ck6BVkEAEgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAG2z93QKKgDBMgDCqoE-AFP0LWdwrkU3pWq7AJizfTIPxny16OdryyRvN5iynU7YyYVLdQ1WYaqqp5n2CFQdihgETpPHvgjajpD4Je5QlgdG1Us-N7xAJkbl9HrmatBsXsph7te95JzQvECagjPZPDXbrQ8ypB3s-TsDS0_XnVVA6FTTHS-nLQ7iuPqSp_1DejqddbakyylGcuTFQBzJhAlP85hRx8QqdACdrIVOgcSKPjb8WRszghYdNg0nRRsUBpKjTnNukWPR151UoH-XlZhS1Lw81DhHjZgS0yIDdttmm4mrHyZwiDX8DwAQam-ThqPXg0tlfqS1cw0uvCB3aQydGO24QBAmIgF6Ju5lFiSBQoIE2gBeITP0LYDoAahAYAHtoeusAOQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC2NqRGN1bjF6LUhFqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY4J_fjpzTlANgAZoJOmh0dHA6Ly93d3cudmVyaXpvbi5jb20vaG9tZS9pbnRlcm5ldC9maW9zLWZhc3Rlc3QtaW50ZXJuZXSxCTKZMlwFucbEyAkXyAmPAcgJwgHICZcCugs9CAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAhG6AwV2aWF0bNALEuALAaIMHmoXChVjb20udnp3Lmhzcy5teXZlcml6b254AIgBANIMAhAB2gwlCgoQsNTgvsnThIcBEgIBAxoNGOibuZRYIOv9i8DWBUABSgIQH5oNARKqDQJVU8gNAdINxwVodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjI5OTguMzY2NTQ0MkRWMzYwL0IzNDgyNTAwOC40MzU0MTgyMTY7ZGNfdHJrX2FpZD02MzA0OTEwNzM7ZGNfdHJrX2NpZD0yNTU1MDE1NDE7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJNkp1NWxGaW9Bb1RQMExZRHNBTEJtYzNwQTBBN0VPLVBFbm5MaTVJUXo2N2hwUDhZak9uaHVOOD07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNBelFQQndiWlpPSnFOYnFOTmhhSDQ2djRldTlOVndFUnJ1V2VuYld3d1lyNTBTUG5VNXV6MFM4NXdyVUd6YWNyMEsxLWNvUndqM3pSdjlhZztkY19wdWJpZD02P2h0dHA6Ly93d3cudmVyaXpvbi5jb20vaG9tZS9pbnRlcm5ldC9maW9zLWZhc3Rlc3QtaW50ZXJuZXQ_dHlwZT1tb3ZpbmcmZGNsaWQ9Q01QN3hxU2F5SlFERlpMTmhBQWRMNlV6aUEmZ2FkX3NvdXJjZT03JmdhZF9jYW1wYWlnbmlkPTIzMzM2OTQ2OTI0JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzY2NTIwMDYxNiNjaGVja2F2YWlsYWJpbGl0eSZDTVA9b2x2X2hfcF9vZ19kdjNfZmlvc18yMDI1XzA1X2Zpb3NfdmFjLTQzNTQxODIxNl8yNTU1MDE1NDGwE7XDoCG4E____________wGIFAGwFALAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF2gBltkX6M-puhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYASAAEgLY_fD_BwE&num=1&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&ad_cpn=%5BCPN%5D&sig=AOD64_3w5KyGjLAT8n_B1aTjACE8Zue00A&ctype=110&video_id=cjDcun1z-HE&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+            - button [ref=e285]
+          - generic [ref=e291]:
+            - generic [ref=e292]:
+              - button "Verizon" [ref=e296]
+              - generic [ref=e299]:
+                - link "Get Verizon Fios because when it comes to your internet, it's 100% or nothing." [ref=e303]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C9U-fs5wTauyMNsL6qMwPyPe1wQzmuYKEhwGxg8Ck6BVkEAEgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAG2z93QKKgDBMgDCqoE-AFP0LWdwrkU3pWq7AJizfTIPxny16OdryyRvN5iynU7YyYVLdQ1WYaqqp5n2CFQdihgETpPHvgjajpD4Je5QlgdG1Us-N7xAJkbl9HrmatBsXsph7te95JzQvECagjPZPDXbrQ8ypB3s-TsDS0_XnVVA6FTTHS-nLQ7iuPqSp_1DejqddbakyylGcuTFQBzJhAlP85hRx8QqdACdrIVOgcSKPjb8WRszghYdNg0nRRsUBpKjTnNukWPR151UoH-XlZhS1Lw81DhHjZgS0yIDdttmm4mrHyZwiDX8DwAQam-ThqPXg0tlfqS1cw0uvCB3aQydGO24QBAmIgF6Ju5lFiSBQoIE2gBeITP0LYDoAahAYAHtoeusAOQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC2NqRGN1bjF6LUhFqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY4J_fjpzTlANgAZoJOmh0dHA6Ly93d3cudmVyaXpvbi5jb20vaG9tZS9pbnRlcm5ldC9maW9zLWZhc3Rlc3QtaW50ZXJuZXSxCTKZMlwFucbEyAkXyAmPAcgJwgHICZcCugs9CAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAhG6AwV2aWF0bNALEuALAaIMHmoXChVjb20udnp3Lmhzcy5teXZlcml6b254AIgBANIMAhAB2gwlCgoQsNTgvsnThIcBEgIBAxoNGOibuZRYIOv9i8DWBUABSgIQH5oNARKqDQJVU8gNAdINxwVodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjI5OTguMzY2NTQ0MkRWMzYwL0IzNDgyNTAwOC40MzU0MTgyMTY7ZGNfdHJrX2FpZD02MzA0OTEwNzM7ZGNfdHJrX2NpZD0yNTU1MDE1NDE7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJNkp1NWxGaW9Bb1RQMExZRHNBTEJtYzNwQTBBN0VPLVBFbm5MaTVJUXo2N2hwUDhZak9uaHVOOD07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNBelFQQndiWlpPSnFOYnFOTmhhSDQ2djRldTlOVndFUnJ1V2VuYld3d1lyNTBTUG5VNXV6MFM4NXdyVUd6YWNyMEsxLWNvUndqM3pSdjlhZztkY19wdWJpZD02P2h0dHA6Ly93d3cudmVyaXpvbi5jb20vaG9tZS9pbnRlcm5ldC9maW9zLWZhc3Rlc3QtaW50ZXJuZXQ_dHlwZT1tb3ZpbmcmZGNsaWQ9Q01QN3hxU2F5SlFERlpMTmhBQWRMNlV6aUEmZ2FkX3NvdXJjZT03JmdhZF9jYW1wYWlnbmlkPTIzMzM2OTQ2OTI0JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzY2NTIwMDYxNiNjaGVja2F2YWlsYWJpbGl0eSZDTVA9b2x2X2hfcF9vZ19kdjNfZmlvc18yMDI1XzA1X2Zpb3NfdmFjLTQzNTQxODIxNl8yNTU1MDE1NDGwE7XDoCG4E____________wGIFAGwFALAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF2gBltkX6M-puhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYASAAEgLY_fD_BwE&num=1&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&ad_cpn=%5BCPN%5D&sig=AOD64_3w5KyGjLAT8n_B1aTjACE8Zue00A&ctype=110&video_id=cjDcun1z-HE&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - generic [ref=e304]:
+                  - generic [ref=e306]:
+                    - generic [ref=e307]: Sponsored
+                    - text: ·
+                  - generic [ref=e308]: Fios Home Internet
+              - button "My Ad Center" [ref=e311]
+            - generic [ref=e319]:
+              - link "Watch" [ref=e322]:
+                - /url: /watch?v=cjDcun1z-HE
+                - generic [ref=e323]: Watch
+              - link "Shop now" [ref=e329]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C9U-fs5wTauyMNsL6qMwPyPe1wQzmuYKEhwGxg8Ck6BVkEAEgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAG2z93QKKgDBMgDCqoE-AFP0LWdwrkU3pWq7AJizfTIPxny16OdryyRvN5iynU7YyYVLdQ1WYaqqp5n2CFQdihgETpPHvgjajpD4Je5QlgdG1Us-N7xAJkbl9HrmatBsXsph7te95JzQvECagjPZPDXbrQ8ypB3s-TsDS0_XnVVA6FTTHS-nLQ7iuPqSp_1DejqddbakyylGcuTFQBzJhAlP85hRx8QqdACdrIVOgcSKPjb8WRszghYdNg0nRRsUBpKjTnNukWPR151UoH-XlZhS1Lw81DhHjZgS0yIDdttmm4mrHyZwiDX8DwAQam-ThqPXg0tlfqS1cw0uvCB3aQydGO24QBAmIgF6Ju5lFiSBQoIE2gBeITP0LYDoAahAYAHtoeusAOQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxAqgH6rGxAqgHvrexAqgHmbWxAqgHhcGxAqgH66WxAqgHyqmxApIIC2NqRGN1bjF6LUhFqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY4J_fjpzTlANgAZoJOmh0dHA6Ly93d3cudmVyaXpvbi5jb20vaG9tZS9pbnRlcm5ldC9maW9zLWZhc3Rlc3QtaW50ZXJuZXSxCTKZMlwFucbEyAkXyAmPAcgJwgHICZcCugs9CAIQBRgEIAcoATAZQAFIAFhkYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQOAAgGIAhG6AwV2aWF0bNALEuALAaIMHmoXChVjb20udnp3Lmhzcy5teXZlcml6b254AIgBANIMAhAB2gwlCgoQsNTgvsnThIcBEgIBAxoNGOibuZRYIOv9i8DWBUABSgIQH5oNARKqDQJVU8gNAdINxwVodHRwczovL2FkLmRvdWJsZWNsaWNrLm5ldC9kZG0vdHJhY2tjbGsvTjI5OTguMzY2NTQ0MkRWMzYwL0IzNDgyNTAwOC40MzU0MTgyMTY7ZGNfdHJrX2FpZD02MzA0OTEwNzM7ZGNfdHJrX2NpZD0yNTU1MDE1NDE7ZGNfZGJtX3Rva2VuPUFPamVMTkVBQUFBNkNqUUtEQWdBRlFBQUFBQWRBQUFBQUJJTUNBQVZBQUFBQUIwQUFBQUFJaFFJNkp1NWxGaW9Bb1RQMExZRHNBTEJtYzNwQTBBN0VPLVBFbm5MaTVJUXo2N2hwUDhZak9uaHVOOD07ZGNfbGF0PTtkY19yZGlkPTt0YWdfZm9yX2NoaWxkX2RpcmVjdGVkX3RyZWF0bWVudD07dGZ1YT07bHRkPTtkY190ZHY9MTtkY190cmFuc3BhcmVudD0xO2RjX3J1aT0xO2RjX2Vwcz1BSGFzOGNBelFQQndiWlpPSnFOYnFOTmhhSDQ2djRldTlOVndFUnJ1V2VuYld3d1lyNTBTUG5VNXV6MFM4NXdyVUd6YWNyMEsxLWNvUndqM3pSdjlhZztkY19wdWJpZD02P2h0dHA6Ly93d3cudmVyaXpvbi5jb20vaG9tZS9pbnRlcm5ldC9maW9zLWZhc3Rlc3QtaW50ZXJuZXQ_dHlwZT1tb3ZpbmcmZGNsaWQ9Q01QN3hxU2F5SlFERlpMTmhBQWRMNlV6aUEmZ2FkX3NvdXJjZT03JmdhZF9jYW1wYWlnbmlkPTIzMzM2OTQ2OTI0JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzY2NTIwMDYxNiNjaGVja2F2YWlsYWJpbGl0eSZDTVA9b2x2X2hfcF9vZ19kdjNfZmlvc18yMDI1XzA1X2Zpb3NfdmFjLTQzNTQxODIxNl8yNTU1MDE1NDGwE7XDoCG4E____________wGIFAGwFALAFYGAgEDQFQHYFQGYFgGoFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpF2gBltkX6M-puhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYASAAEgLY_fD_BwE&num=1&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&ad_cpn=%5BCPN%5D&sig=AOD64_3w5KyGjLAT8n_B1aTjACE8Zue00A&ctype=110&video_id=cjDcun1z-HE&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - generic [ref=e330]: Shop now
+        - generic [ref=e337] [cursor=pointer]:
+          - link [ref=e338]:
+            - /url: /watch?v=RN3baOpNA6w&pp=ugUEEgJlbg%3D%3D
+            - generic [ref=e345]: 43:29
+          - generic [ref=e347]:
+            - button "Go to channel Krish Naik" [ref=e351]
+            - generic [ref=e355]:
+              - heading "What Are LLM Gateways With Detailed Implementation 43 minutes" [level=3] [ref=e356]:
+                - link "What Are LLM Gateways With Detailed Implementation 43 minutes" [ref=e357]:
+                  - /url: /watch?v=RN3baOpNA6w&pp=ugUEEgJlbg%3D%3D
+                  - text: What Are LLM Gateways With Detailed Implementation
+              - generic [ref=e359]:
+                - group [ref=e360]:
+                  - link "Krish Naik" [ref=e363]:
+                    - /url: /@krishnaik06
+                    - text: Krish Naik
+                    - img [ref=e366]
+                - group [ref=e367]:
+                  - generic [ref=e368]: 17K views
+                  - generic [ref=e369]: •
+                  - generic [ref=e370]: 5 days ago
+            - button "More actions" [ref=e373]
+        - generic [ref=e382] [cursor=pointer]:
+          - link [ref=e383]:
+            - /url: /watch?v=Wy1pgdQUsao
+            - generic [ref=e390]: 14:34
+          - generic [ref=e392]:
+            - button "Go to channel Aishwarya Srinivasan" [ref=e396]
+            - generic [ref=e400]:
+              - heading "How I Got My EB-1A Green Card (The Complete Guide) 14 minutes, 34 seconds" [level=3] [ref=e401]:
+                - link "How I Got My EB-1A Green Card (The Complete Guide) 14 minutes, 34 seconds" [ref=e402]:
+                  - /url: /watch?v=Wy1pgdQUsao
+                  - text: How I Got My EB-1A Green Card (The Complete Guide)
+              - generic [ref=e404]:
+                - group [ref=e405]:
+                  - link "Aishwarya Srinivasan" [ref=e408]:
+                    - /url: /@aishwaryasrinivasan
+                - group [ref=e409]:
+                  - generic [ref=e410]: 7.5K views
+                  - generic [ref=e411]: •
+                  - generic [ref=e412]: 1 day ago
+            - button "More actions" [ref=e415]
+        - generic [ref=e424]:
+          - heading "Shorts" [level=2] [ref=e427]:
+            - generic [ref=e431]: Shorts
+          - generic [ref=e434]:
+            - generic [ref=e438]:
+              - link [ref=e439] [cursor=pointer]:
+                - /url: /shorts/CDy233XIRvA
+              - generic [ref=e443] [cursor=pointer]:
+                - link "don’t feel motivated anymore" [ref=e444]:
+                  - /url: /shorts/CDy233XIRvA
+                - generic [ref=e445]: 4.4M views
+              - button "More actions" [ref=e447] [cursor=pointer]
+            - generic [ref=e456]:
+              - link [ref=e457] [cursor=pointer]:
+                - /url: /shorts/AZ5KzQ0Ihe8
+              - generic [ref=e461] [cursor=pointer]:
+                - 'link "\"Let the music guide your feet 🎵 #DanceVibes| Ragini Prajwal #shorts" [ref=e462]':
+                  - /url: /shorts/AZ5KzQ0Ihe8
+                - generic [ref=e463]: 6.5M views
+              - button "More actions" [ref=e465] [cursor=pointer]
+            - generic [ref=e474]:
+              - link [ref=e475] [cursor=pointer]:
+                - /url: /shorts/pGb1QkTdLwM
+              - generic [ref=e479] [cursor=pointer]:
+                - 'link "Antony Starr removes Homelander makeup for the last time! 📉😭 | #Shorts" [ref=e480]':
+                  - /url: /shorts/pGb1QkTdLwM
+                - generic [ref=e481]: 1.6M views
+              - button "More actions" [ref=e483] [cursor=pointer]
+            - generic [ref=e492]:
+              - link [ref=e493] [cursor=pointer]:
+                - /url: /shorts/Mjk3R95xXgc
+              - generic [ref=e497] [cursor=pointer]:
+                - 'link "amazing garden hose trick! #diy #easyhomehacks #garden #homehacks" [ref=e498]':
+                  - /url: /shorts/Mjk3R95xXgc
+                - generic [ref=e499]: 1.3M views
+              - button "More actions" [ref=e501] [cursor=pointer]
+            - generic [ref=e510]:
+              - link [ref=e511] [cursor=pointer]:
+                - /url: /shorts/Gb67ruc4D_U
+              - generic [ref=e515] [cursor=pointer]:
+                - 'link "27 years with him😤 #love #love #relationships #couple #shortsviral #shortsviral #shorts #marriage" [ref=e516]':
+                  - /url: /shorts/Gb67ruc4D_U
+                - generic [ref=e517]: 743K views
+              - button "More actions" [ref=e519] [cursor=pointer]
+        - generic [ref=e528] [cursor=pointer]:
+          - link [ref=e529]:
+            - /url: /watch?v=EJCG8RsyuUM
+            - generic [ref=e537]: LIVE
+          - generic [ref=e539]:
+            - button "Tap to watch live, Times Now channel" [ref=e543]:
+              - generic [ref=e547]: LIVE
+            - generic [ref=e549]:
+              - heading "US News LIVE | Donald Trump Makes Very Big Announcement | Trump On Iran LIVE | US-Iran LIVE" [level=3] [ref=e550]:
+                - link "US News LIVE | Donald Trump Makes Very Big Announcement | Trump On Iran LIVE | US-Iran LIVE" [ref=e551]:
+                  - /url: /watch?v=EJCG8RsyuUM
+              - generic [ref=e553]:
+                - group [ref=e554]:
+                  - link "Times Now" [ref=e557]:
+                    - /url: /@TimesNow
+                    - text: Times Now
+                    - img [ref=e560]
+                - group [ref=e561]:
+                  - generic [ref=e562]: 4.7K watching
+            - button "More actions" [ref=e565]
+        - generic [ref=e574] [cursor=pointer]:
+          - link [ref=e575]:
+            - /url: /watch?v=HJN3husu1oM&pp=ugUEEgJlbg%3D%3D
+            - generic [ref=e582]: 16:03
+          - generic [ref=e584]:
+            - button "Go to channel Vaibhav Sisinty" [ref=e588]
+            - generic [ref=e592]:
+              - heading "This New AI Agent Turns You Into a One-Person Company 16 minutes" [level=3] [ref=e593]:
+                - link "This New AI Agent Turns You Into a One-Person Company 16 minutes" [ref=e594]:
+                  - /url: /watch?v=HJN3husu1oM&pp=ugUEEgJlbg%3D%3D
+                  - text: This New AI Agent Turns You Into a One-Person Company
+              - generic [ref=e596]:
+                - group [ref=e597]:
+                  - link "Vaibhav Sisinty" [ref=e600]:
+                    - /url: /@vaibhavsisinty
+                - group [ref=e601]:
+                  - generic [ref=e602]: 31K views
+                  - generic [ref=e603]: •
+                  - generic [ref=e604]: 9 hours ago
+            - button "More actions" [ref=e607]
+        - generic [ref=e619] [cursor=pointer]:
+          - img [ref=e626]
+          - generic [ref=e628]:
+            - generic [ref=e629]:
+              - link "New 2026 AI Research" [ref=e633]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXAgms5wTauyMNsL6qMwPyPe1wQyj_97phgGZ8PXh8xWwkB8QAiAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZDs0swDqAMEyAMKqgTUAU_QtZ3CuRTelarsAmLN9Mg_GfLXo52vLJG83mLKdTtjJhUt1DVZhqqqnmfYIVB2KGAROk8e-CNqOkPgl7lCWB0bVSz43vEAmRuX0euZq0GxeymHu173knNC8QJqCM9k8NdutDzKkHez5OwNLT9edVUDoVNMdL6ctDuK4-pKn_UN6Op11tqTLKUZy5MVAHMmECU_zmFlTBCp2QJ2mgJIDBA6-1gX5VADEKbElBAFHY7MlKdVR3SU4aRbJe8DPcv-ApY2wP7Q_Jl3W6l_TDS7HnQWhXReiAW1hL2hWJIFCQgTaAF4iKSINKAGboAH2JOtM5AHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjgn9-OnNOUA2ABmgk4aHR0cHM6Ly9qdW1wY2xvdWQuY29tL3Jlc291cmNlcy9xMS0yMDI2LWl0LXRyZW5kcy1yZXBvcnSxCfKxz4SpfruUyAkAyAmKApgLAboLPQgCEAUYBCAIKAEwGUABSABYJWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdmlhdGzQCxKiDEtiIQofY29tLmp1bXBjbG91ZC5KdW1wQ2xvdWQtUHJvdGVjdGohCh9jb20uanVtcGNsb3VkLkp1bXBDbG91ZF9Qcm90ZWN0eACIAQDSDAIQAdoMJgoLEPCSnM_6nML4swESAgEDGg0YtYS9oVggl7n_xtEFQAFKAhAfmg0BEqoNAlVTyA0B0g2ABGh0dHBzOi8vanVtcGNsb3VkLmNvbS9yZXNvdXJjZXMvcTEtMjAyNi1pdC10cmVuZHMtcmVwb3J0P2lnYWFnPTE5MzY5MDg1MjUwMyZpZ2FhdD0maWdhY209MjM2OTI1MjYxMzMmaWdhY3I9ODAzMjk3MDc1MDM3JmlnYWt3PSZpZ2FtdD0maWdhbnQ9JmdjbGlkPXtnY2xpZH0mY3JlYXRpdmU9ODAzMjk3MDc1MDM3JmtleXdvcmQ9Jm1hdGNodHlwZT0mbmV0d29yaz0mZGV2aWNlPWMmdXRtX3NvdXJjZT1Hb29nbGVBZHMtUGFpZCZ1dG1fbWVkaXVtPVBhaWQtRGVtYW5kR2VuJnV0bV90ZXJtPSZ1dG1fY29udGVudD1Hb29nbGVfREdfRlkyNlExX0lULVRyZW5kc19SRCZ1dG1fY2FtcGFpZ249R29vZ2xlX0RlbWFuZEdlbl9VU0NBX0xvb2thbGlrZSZjcV9zcmM9Z29vZ2xlX2FkcyZjcV9jbXA9MjM2OTI1MjYxMzMmY3FfY29uPTE5MzY5MDg1MjUwMyZjcV90ZXJtPSZjcV9tZWQ9JmNxX3BsYWM9JmNxX25ldD0mY3FfcG9zPSZjcV9wbHQ9Z3AmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNjkyNTI2MTMzuBP___________8BsBQCwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxYIAxgBIAEoATABOAFAAUgBUAFYAWACoBcBqReWhvLNdFUvL7oXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYAiAAEgJPr_D_BwE&num=2&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&sig=AOD64_2_lgiQLFoUngW_2SmfJ_IsJfzbnA&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - link "There's a gap between using AI tools and AI readiness. See how 800+ teams are bridging it" [ref=e636]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXAgms5wTauyMNsL6qMwPyPe1wQyj_97phgGZ8PXh8xWwkB8QAiAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAZDs0swDqAMEyAMKqgTUAU_QtZ3CuRTelarsAmLN9Mg_GfLXo52vLJG83mLKdTtjJhUt1DVZhqqqnmfYIVB2KGAROk8e-CNqOkPgl7lCWB0bVSz43vEAmRuX0euZq0GxeymHu173knNC8QJqCM9k8NdutDzKkHez5OwNLT9edVUDoVNMdL6ctDuK4-pKn_UN6Op11tqTLKUZy5MVAHMmECU_zmFlTBCp2QJ2mgJIDBA6-1gX5VADEKbElBAFHY7MlKdVR3SU4aRbJe8DPcv-ApY2wP7Q_Jl3W6l_TDS7HnQWhXReiAW1hL2hWJIFCQgTaAF4iKSINKAGboAH2JOtM5AHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjgn9-OnNOUA2ABmgk4aHR0cHM6Ly9qdW1wY2xvdWQuY29tL3Jlc291cmNlcy9xMS0yMDI2LWl0LXRyZW5kcy1yZXBvcnSxCfKxz4SpfruUyAkAyAmKApgLAboLPQgCEAUYBCAIKAEwGUABSABYJWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdmlhdGzQCxKiDEtiIQofY29tLmp1bXBjbG91ZC5KdW1wQ2xvdWQtUHJvdGVjdGohCh9jb20uanVtcGNsb3VkLkp1bXBDbG91ZF9Qcm90ZWN0eACIAQDSDAIQAdoMJgoLEPCSnM_6nML4swESAgEDGg0YtYS9oVggl7n_xtEFQAFKAhAfmg0BEqoNAlVTyA0B0g2ABGh0dHBzOi8vanVtcGNsb3VkLmNvbS9yZXNvdXJjZXMvcTEtMjAyNi1pdC10cmVuZHMtcmVwb3J0P2lnYWFnPTE5MzY5MDg1MjUwMyZpZ2FhdD0maWdhY209MjM2OTI1MjYxMzMmaWdhY3I9ODAzMjk3MDc1MDM3JmlnYWt3PSZpZ2FtdD0maWdhbnQ9JmdjbGlkPXtnY2xpZH0mY3JlYXRpdmU9ODAzMjk3MDc1MDM3JmtleXdvcmQ9Jm1hdGNodHlwZT0mbmV0d29yaz0mZGV2aWNlPWMmdXRtX3NvdXJjZT1Hb29nbGVBZHMtUGFpZCZ1dG1fbWVkaXVtPVBhaWQtRGVtYW5kR2VuJnV0bV90ZXJtPSZ1dG1fY29udGVudD1Hb29nbGVfREdfRlkyNlExX0lULVRyZW5kc19SRCZ1dG1fY2FtcGFpZ249R29vZ2xlX0RlbWFuZEdlbl9VU0NBX0xvb2thbGlrZSZjcV9zcmM9Z29vZ2xlX2FkcyZjcV9jbXA9MjM2OTI1MjYxMzMmY3FfY29uPTE5MzY5MDg1MjUwMyZjcV90ZXJtPSZjcV9tZWQ9JmNxX3BsYWM9JmNxX25ldD0mY3FfcG9zPSZjcV9wbHQ9Z3AmZ2FkX3NvdXJjZT0yJmdhZF9jYW1wYWlnbmlkPTIzNjkyNTI2MTMzuBP___________8BsBQCwBWBgIBA0BUB2BUBmBYB4hYCCAGAFwGKFxYIAxgBIAEoATABOAFAAUgBUAFYAWACoBcBqReWhvLNdFUvL7oXBigAMAA4AdAYAfAYAcIZAggB&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYAiAAEgJPr_D_BwE&num=2&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&sig=AOD64_2_lgiQLFoUngW_2SmfJ_IsJfzbnA&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - generic [ref=e637]:
+                - generic [ref=e639]:
+                  - generic [ref=e640]: Sponsored
+                  - text: ·
+                - generic [ref=e641]: JumpCloud
+            - button "My Ad Center" [ref=e644]
+        - generic [ref=e653]:
+          - heading "Shorts" [level=2] [ref=e656]:
+            - generic [ref=e660]: Shorts
+          - generic [ref=e663]:
+            - generic [ref=e667]:
+              - link [ref=e668] [cursor=pointer]:
+                - /url: /shorts/BRaSVZ7GAtA
+              - generic [ref=e672] [cursor=pointer]:
+                - link "🧡" [ref=e673]:
+                  - /url: /shorts/BRaSVZ7GAtA
+                - generic [ref=e674]: 3.3M views
+              - button "More actions" [ref=e676] [cursor=pointer]
+            - generic [ref=e685]:
+              - link [ref=e686] [cursor=pointer]:
+                - /url: /shorts/1xyGrEHc29M
+              - generic [ref=e690] [cursor=pointer]:
+                - link "He’s the YOUNGEST billionaire! 😱" [ref=e691]:
+                  - /url: /shorts/1xyGrEHc29M
+                - generic [ref=e692]: 1.7M views
+              - button "More actions" [ref=e694] [cursor=pointer]
+            - generic [ref=e703]:
+              - link [ref=e704] [cursor=pointer]:
+                - /url: /shorts/hgej-9UuSk0
+              - generic [ref=e708] [cursor=pointer]:
+                - 'link "Respect #foryou #horse #respecta #fyp" [ref=e709]':
+                  - /url: /shorts/hgej-9UuSk0
+                - generic [ref=e710]: 950K views
+              - button "More actions" [ref=e712] [cursor=pointer]
+            - generic [ref=e721]:
+              - link [ref=e722] [cursor=pointer]:
+                - /url: /shorts/ydx-gI62m58
+              - generic [ref=e726] [cursor=pointer]:
+                - 'link "k-pop idols who got plastic surgery before debut #shorts" [ref=e727]':
+                  - /url: /shorts/ydx-gI62m58
+                - generic [ref=e728]: 1.2M views
+              - button "More actions" [ref=e730] [cursor=pointer]
+            - generic [ref=e739]:
+              - link [ref=e740] [cursor=pointer]:
+                - /url: /shorts/KUSn7mRfBvA
+              - generic [ref=e744] [cursor=pointer]:
+                - 'link "She Is Now My Girlfriend 🤩🤑 #corvette #automobile #eidansanker #supercar #barbie #funny" [ref=e745]':
+                  - /url: /shorts/KUSn7mRfBvA
+                - generic [ref=e746]: 27M views
+              - button "More actions" [ref=e748] [cursor=pointer]
+        - generic [ref=e757] [cursor=pointer]:
+          - link [ref=e758]:
+            - /url: /watch?v=x1-GlzV0FH4
+            - generic [ref=e765]: 4:59
+          - generic [ref=e767]:
+            - button "Go to channel Your Canadian Ancestry" [ref=e771]
+            - generic [ref=e775]:
+              - heading "Lineage Explanation Sheet Walkthrough | Canadian Citizenship by Descent 4 minutes, 59 seconds" [level=3] [ref=e776]:
+                - link "Lineage Explanation Sheet Walkthrough | Canadian Citizenship by Descent 4 minutes, 59 seconds" [ref=e777]:
+                  - /url: /watch?v=x1-GlzV0FH4
+                  - text: Lineage Explanation Sheet Walkthrough | Canadian Citizenship by Descent
+              - generic [ref=e779]:
+                - group [ref=e780]:
+                  - link "Your Canadian Ancestry" [ref=e783]:
+                    - /url: /@YourCanadianAncestry
+                - group [ref=e784]:
+                  - generic [ref=e785]: 151 views
+                  - generic [ref=e786]: •
+                  - generic [ref=e787]: 4 hours ago
+            - button "More actions" [ref=e790]
+        - generic [ref=e799] [cursor=pointer]:
+          - link [ref=e800]:
+            - /url: /watch?v=RhcWPffAIXY&pp=ugUHEgVlbi1VUw%3D%3D
+            - generic [ref=e807]: 28:55
+          - generic [ref=e809]:
+            - button "Go to channel Alok Dubey, CFP®" [ref=e813]
+            - generic [ref=e817]:
+              - 'heading "H1B / US NRI: What Happens to Your 401(k) on Return to India? 28 minutes" [level=3] [ref=e818]':
+                - 'link "H1B / US NRI: What Happens to Your 401(k) on Return to India? 28 minutes" [ref=e819]':
+                  - /url: /watch?v=RhcWPffAIXY&pp=ugUHEgVlbi1VUw%3D%3D
+                  - text: "H1B / US NRI: What Happens to Your 401(k) on Return to India?"
+              - generic [ref=e821]:
+                - group [ref=e822]:
+                  - link "Alok Dubey, CFP®" [ref=e825]:
+                    - /url: /@NRIMoneywithAlok
+                - group [ref=e826]:
+                  - generic [ref=e827]: 32K views
+                  - generic [ref=e828]: •
+                  - generic [ref=e829]: 1 day ago
+            - button "More actions" [ref=e832]
+        - generic [ref=e841] [cursor=pointer]:
+          - link [ref=e842]:
+            - /url: /watch?v=rV3HJ4LEZ7k&pp=0gcJCQYLAYcqIYzv
+            - generic [ref=e849]: 11:13:26
+          - generic [ref=e851]:
+            - button "Go to channel Krish Naik" [ref=e855]
+            - generic [ref=e859]:
+              - heading "Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals 11 hours, 13 minutes" [level=3] [ref=e860]:
+                - link "Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals 11 hours, 13 minutes" [ref=e861]:
+                  - /url: /watch?v=rV3HJ4LEZ7k&pp=0gcJCQYLAYcqIYzv
+                  - text: Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals
+              - generic [ref=e863]:
+                - group [ref=e864]:
+                  - link "Krish Naik" [ref=e867]:
+                    - /url: /@krishnaik06
+                    - text: Krish Naik
+                    - img [ref=e870]
+                - group [ref=e871]:
+                  - generic [ref=e872]: 88K views
+                  - generic [ref=e873]: •
+                  - generic [ref=e874]: 3 days ago
+            - button "More actions" [ref=e877]
+        - generic [ref=e886] [cursor=pointer]:
+          - link [ref=e887]:
+            - /url: /watch?v=YmQ7jRgf4f0
+            - generic [ref=e895]: LIVE
+          - generic [ref=e897]:
+            - button "Tap to watch live, Claude channel" [ref=e901]:
+              - generic [ref=e905]: LIVE
+            - generic [ref=e907]:
+              - heading "Claude FM 🎵 music for thinking and building" [level=3] [ref=e908]:
+                - link "Claude FM 🎵 music for thinking and building" [ref=e909]:
+                  - /url: /watch?v=YmQ7jRgf4f0
+              - generic [ref=e911]:
+                - group [ref=e912]:
+                  - link "Claude" [ref=e915]:
+                    - /url: /@claude
+                - group [ref=e916]:
+                  - generic [ref=e917]: 264 watching
+            - button "More actions" [ref=e920]
+        - generic [ref=e929] [cursor=pointer]:
+          - link [ref=e930]:
+            - /url: /watch?v=II4giR4vOOo&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI
+            - generic [ref=e942]: 90 lessons
+          - generic [ref=e945]:
+            - 'heading "MIT 6.S191: Introduction to Deep Learning" [level=3] [ref=e946]':
+              - 'link "MIT 6.S191: Introduction to Deep Learning" [ref=e947]':
+                - /url: /watch?v=II4giR4vOOo&list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI
+            - generic [ref=e949]:
+              - group [ref=e950]:
+                - link "Alexander Amini" [ref=e953]:
+                  - /url: /@AAmini
+                - generic [ref=e954]: •
+                - link "Course" [ref=e957]:
+                  - /url: /@AAmini
+              - group [ref=e958]:
+                - generic [ref=e959]: Updated 2 days ago
+              - group [ref=e960]:
+                - link "View full course" [ref=e963]:
+                  - /url: /playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI
+        - generic [ref=e967] [cursor=pointer]:
+          - link [ref=e968]:
+            - /url: /watch?v=BGW3Z2nCd4g&pp=ugUHEgVlbi1VUw%3D%3D
+            - generic [ref=e975]: 42:31
+          - generic [ref=e977]:
+            - button "Go to channel The Philly Captain" [ref=e981]
+            - generic [ref=e985]:
+              - heading "EMPTY CARNIVALS & LONG LINES - MEMORIAL DAY WEEKEND IN PHILADELPHIA 42 minutes" [level=3] [ref=e986]:
+                - link "EMPTY CARNIVALS & LONG LINES - MEMORIAL DAY WEEKEND IN PHILADELPHIA 42 minutes" [ref=e987]:
+                  - /url: /watch?v=BGW3Z2nCd4g&pp=ugUHEgVlbi1VUw%3D%3D
+                  - text: EMPTY CARNIVALS & LONG LINES - MEMORIAL DAY WEEKEND IN PHILADELPHIA
+              - generic [ref=e989]:
+                - group [ref=e990]:
+                  - link "The Philly Captain" [ref=e993]:
+                    - /url: /@ThePhillyCaptain
+                - group [ref=e994]:
+                  - generic [ref=e995]: 3.3K views
+                  - generic [ref=e996]: •
+                  - generic [ref=e997]: 4 hours ago
+            - button "More actions" [ref=e1000]
+        - generic [ref=e1012] [cursor=pointer]:
+          - img [ref=e1019]
+          - generic [ref=e1021]:
+            - generic [ref=e1022]:
+              - link "AI Accelerates Cyberattacks" [ref=e1026]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4V9Ys5wTauyMNsL6qMwPyPe1wQzGyPeDhwH68ce85BVkEAMgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGEu6v8AqgDBMgDCqoE1AFP0LWdwrkU3pWq7AJizfTIPxny16OdryyRvN5iynU7YyYVLdQ1WYaqqp5n2CFQdihgETpPHvgjajpD4Je5QlgdG1Us-N7xAJkbl9HrmatBsXsph7te95JzQvECagjPZPDXbrQ8ypB3s-TsDS0_XnVVA6FTTHS-nLQ7iuPqSp_1DejqddbakyylGcuTFQBzJhAlP85hCFAQqdACdo92ZXQKOvsUFrdeAxAwatAQBR2OzJSnVQ42keadWzvdBkTL_gqWNsD-0OKrciKpf0w0ux49VIBzZ4gFlYTcgFiSBQkIE2gBeMSl2jqgBm6AB5yO7TmQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY4J_fjpzTlANgAZoJOWh0dHBzOi8vZ28uY3Jvd2RzdHJpa2UuY29tLzIwMjYtZ2xvYmFsLXRocmVhdC1yZXBvcnQuaHRtbLEJqJBYJRnGPq7ICQDICYoCmAsBugs9CAIQBRgEIAgoATAZQAFIAFglYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAgW6AwV2aWF0bNALEtIMAhAB2gwlCgoQ0KjC35zh5MwiEgIBAxoNGJWE3IBYIOeU1b3PBUABSgIQH5oNARKqDQJVU8gNAdINigJodHRwczovL2dvLmNyb3dkc3RyaWtlLmNvbS8yMDI2LWdsb2JhbC10aHJlYXQtcmVwb3J0Lmh0bWw_dXRtX3NvdXJjZT1nb29nJnV0bV9tZWRpdW09ZGlzJnV0bV9jYW1wYWlnbj10aGloJnV0bV90ZXJtPXBzcF9sYWxfdGhpaCZ1dG1fbGFuZ3VhZ2U9ZW4tdXMmdXRtX2NvbnRlbnQ9Y3J3ZC1zYWlhLWFtZXItdXMtZW4tcHNwLWl0ZG0tcnB0LWd0ci1kZ2VuX3Y0X2MxX3gteC0yMDI2JmNxX3BsYWM9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzYyMzgyNzk4ObgT____________AbAUAsAVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcWCAMYASABKAEwATgBQAFIAVABWAFgAqAXAakXZvNsVG_-h1m6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYAyAAEgK2Q_D_BwE&num=3&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&sig=AOD64_2EwXMUcmPpriuBUAKtRUz8sUlVkw&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - link "New AI cyber threat tradecraft revealed in the industry's must-read cybersecurity report." [ref=e1029]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4V9Ys5wTauyMNsL6qMwPyPe1wQzGyPeDhwH68ce85BVkEAMgAGDJ7p6N7KSAEIIBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGEu6v8AqgDBMgDCqoE1AFP0LWdwrkU3pWq7AJizfTIPxny16OdryyRvN5iynU7YyYVLdQ1WYaqqp5n2CFQdihgETpPHvgjajpD4Je5QlgdG1Us-N7xAJkbl9HrmatBsXsph7te95JzQvECagjPZPDXbrQ8ypB3s-TsDS0_XnVVA6FTTHS-nLQ7iuPqSp_1DejqddbakyylGcuTFQBzJhAlP85hCFAQqdACdo92ZXQKOvsUFrdeAxAwatAQBR2OzJSnVQ42keadWzvdBkTL_gqWNsD-0OKrciKpf0w0ux49VIBzZ4gFlYTcgFiSBQkIE2gBeMSl2jqgBm6AB5yO7TmQBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgHvtmxAqgHq8UbqAe3obECqAfVqbECqAfetbECqAfqsbECqAe-t7ECqAeZtbECqAeFwbECqAfrpbECqAfKqbEC0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRY4J_fjpzTlANgAZoJOWh0dHBzOi8vZ28uY3Jvd2RzdHJpa2UuY29tLzIwMjYtZ2xvYmFsLXRocmVhdC1yZXBvcnQuaHRtbLEJqJBYJRnGPq7ICQDICYoCmAsBugs9CAIQBRgEIAgoATAZQAFIAFglYABoAHABiAEAmAEBogEICgCoAgHYAgKoAQHYAQGAAgGIAgW6AwV2aWF0bNALEtIMAhAB2gwlCgoQ0KjC35zh5MwiEgIBAxoNGJWE3IBYIOeU1b3PBUABSgIQH5oNARKqDQJVU8gNAdINigJodHRwczovL2dvLmNyb3dkc3RyaWtlLmNvbS8yMDI2LWdsb2JhbC10aHJlYXQtcmVwb3J0Lmh0bWw_dXRtX3NvdXJjZT1nb29nJnV0bV9tZWRpdW09ZGlzJnV0bV9jYW1wYWlnbj10aGloJnV0bV90ZXJtPXBzcF9sYWxfdGhpaCZ1dG1fbGFuZ3VhZ2U9ZW4tdXMmdXRtX2NvbnRlbnQ9Y3J3ZC1zYWlhLWFtZXItdXMtZW4tcHNwLWl0ZG0tcnB0LWd0ci1kZ2VuX3Y0X2MxX3gteC0yMDI2JmNxX3BsYWM9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzYyMzgyNzk4ObgT____________AbAUAsAVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcWCAMYASABKAEwATgBQAFIAVABWAFgAqAXAakXZvNsVG_-h1m6FwYoADAAOAHQGAHwGAHCGQIIAQ&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYAyAAEgK2Q_D_BwE&num=3&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&sig=AOD64_2EwXMUcmPpriuBUAKtRUz8sUlVkw&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - generic [ref=e1030]:
+                - generic [ref=e1032]:
+                  - generic [ref=e1033]: Sponsored
+                  - text: ·
+                - generic [ref=e1034]: CrowdStrike®
+            - button "My Ad Center" [ref=e1037]
+        - generic [ref=e1046] [cursor=pointer]:
+          - link [ref=e1047]:
+            - /url: /watch?v=eBSLhYnDXXM&pp=0gcJCQYLAYcqIYzv
+            - generic [ref=e1054]: 21:29
+          - generic [ref=e1056]:
+            - button "Go to channel The Deshbhakt" [ref=e1060]
+            - generic [ref=e1064]:
+              - heading "Modi Govt Trying To Exterminate Cockroach Janta Party? | Can CJP Bring Real Change? | Akash Banerjee 21 minutes" [level=3] [ref=e1065]:
+                - link "Modi Govt Trying To Exterminate Cockroach Janta Party? | Can CJP Bring Real Change? | Akash Banerjee 21 minutes" [ref=e1066]:
+                  - /url: /watch?v=eBSLhYnDXXM&pp=0gcJCQYLAYcqIYzv
+                  - text: Modi Govt Trying To Exterminate Cockroach Janta Party? | Can CJP Bring Real Change? | Akash Banerjee
+              - generic [ref=e1068]:
+                - group [ref=e1069]:
+                  - link "The Deshbhakt" [ref=e1072]:
+                    - /url: /@thedeshbhakt
+                    - text: The Deshbhakt
+                    - img [ref=e1075]
+                - group [ref=e1076]:
+                  - generic [ref=e1077]: 1.6M views
+                  - generic [ref=e1078]: •
+                  - generic [ref=e1079]: 1 day ago
+            - button "More actions" [ref=e1082]
+        - generic [ref=e1091] [cursor=pointer]:
+          - link [ref=e1092]:
+            - /url: /watch?v=8ib4Qnh2HFE&list=PLkDaE6sCZn6FcgHaPRSxhtcZDBHVoDMwi
+            - generic [ref=e1104]: 9 lessons
+          - generic [ref=e1107]:
+            - heading "DeepLearning.AI Lessons" [level=3] [ref=e1108]:
+              - link "DeepLearning.AI Lessons" [ref=e1109]:
+                - /url: /watch?v=8ib4Qnh2HFE&list=PLkDaE6sCZn6FcgHaPRSxhtcZDBHVoDMwi
+            - generic [ref=e1111]:
+              - group [ref=e1112]:
+                - link "DeepLearningAI" [ref=e1115]:
+                  - /url: /@Deeplearningai
+                - generic [ref=e1116]: •
+                - link "Course" [ref=e1119]:
+                  - /url: /@Deeplearningai
+              - group [ref=e1120]:
+                - generic [ref=e1121]: Updated 6 days ago
+              - group [ref=e1122]:
+                - link "View full course" [ref=e1125]:
+                  - /url: /playlist?list=PLkDaE6sCZn6FcgHaPRSxhtcZDBHVoDMwi
+        - generic [ref=e1129] [cursor=pointer]:
+          - link [ref=e1130]:
+            - /url: /watch?v=9OQ5vaYbGV0
+            - generic [ref=e1137]: 5:44
+          - generic [ref=e1139]:
+            - button "Go to channel Fireship" [ref=e1143]
+            - generic [ref=e1147]:
+              - heading "Google’s AI endgame is here… everything you missed at I/O 2026 5 minutes, 44 seconds" [level=3] [ref=e1148]:
+                - link "Google’s AI endgame is here… everything you missed at I/O 2026 5 minutes, 44 seconds" [ref=e1149]:
+                  - /url: /watch?v=9OQ5vaYbGV0
+                  - text: Google’s AI endgame is here… everything you missed at I/O 2026
+              - generic [ref=e1151]:
+                - group [ref=e1152]:
+                  - link "Fireship" [ref=e1155]:
+                    - /url: /@Fireship
+                    - text: Fireship
+                    - img [ref=e1158]
+                - group [ref=e1159]:
+                  - generic [ref=e1160]: 717K views
+                  - generic [ref=e1161]: •
+                  - generic [ref=e1162]: 2 days ago
+            - button "More actions" [ref=e1165]
+        - generic [ref=e1174] [cursor=pointer]:
+          - link [ref=e1175]:
+            - /url: /watch?v=sF2dj7ycZvA
+            - generic [ref=e1182]: 3:07
+          - generic [ref=e1184]:
+            - button "Go to channel Vriddhi Cinemas" [ref=e1188]
+            - generic [ref=e1192]:
+              - heading "Peddi Official Trailer (Telugu) | Ram Charan | Janhvi Kapoor | A R Rahman | Buchi Babu Sana 3 minutes, 7 seconds" [level=3] [ref=e1193]:
+                - link "Peddi Official Trailer (Telugu) | Ram Charan | Janhvi Kapoor | A R Rahman | Buchi Babu Sana 3 minutes, 7 seconds" [ref=e1194]:
+                  - /url: /watch?v=sF2dj7ycZvA
+                  - text: Peddi Official Trailer (Telugu) | Ram Charan | Janhvi Kapoor | A R Rahman | Buchi Babu Sana
+              - generic [ref=e1196]:
+                - group [ref=e1197]:
+                  - link "Vriddhi Cinemas" [ref=e1200]:
+                    - /url: /@VriddhiCinemas
+                    - text: Vriddhi Cinemas
+                    - img [ref=e1203]
+                - group [ref=e1204]:
+                  - generic [ref=e1205]: 54M views
+                  - generic [ref=e1206]: •
+                  - generic [ref=e1207]: 6 days ago
+            - button "More actions" [ref=e1210]
+        - generic [ref=e1219] [cursor=pointer]:
+          - link [ref=e1220]:
+            - /url: /watch?v=cvjtLTv5FLU
+            - generic [ref=e1228]: LIVE
+          - generic [ref=e1230]:
+            - button "Tap to watch live, Hidayah Al-Furqan channel" [ref=e1234]:
+              - generic [ref=e1238]: LIVE
+            - generic [ref=e1240]:
+              - heading "🔴 Makkah Live | مكة مباشر | الحرم المكي مباشر | قناة القران الكريم السعودية مباشر | مكه المكرمه" [level=3] [ref=e1241]:
+                - link "🔴 Makkah Live | مكة مباشر | الحرم المكي مباشر | قناة القران الكريم السعودية مباشر | مكه المكرمه" [ref=e1242]:
+                  - /url: /watch?v=cvjtLTv5FLU
+              - generic [ref=e1244]:
+                - group [ref=e1245]:
+                  - link "Hidayah Al-Furqan" [ref=e1248]:
+                    - /url: /@HidayahAl-Furqan
+                - group [ref=e1249]:
+                  - generic [ref=e1250]: 5.6K watching
+            - button "More actions" [ref=e1253]
+        - generic [ref=e1262] [cursor=pointer]:
+          - link [ref=e1263]:
+            - /url: /watch?v=iYFAG-uXlOk&pp=0gcJCQYLAYcqIYzv
+            - generic [ref=e1270]: 20:41
+          - generic [ref=e1272]:
+            - button "Go to channel Patrick Dang" [ref=e1276]
+            - generic [ref=e1280]:
+              - heading "I Asked Claude To Make Me as Much Money as Possible 20 minutes" [level=3] [ref=e1281]:
+                - link "I Asked Claude To Make Me as Much Money as Possible 20 minutes" [ref=e1282]:
+                  - /url: /watch?v=iYFAG-uXlOk&pp=0gcJCQYLAYcqIYzv
+                  - text: I Asked Claude To Make Me as Much Money as Possible
+              - generic [ref=e1284]:
+                - group [ref=e1285]:
+                  - link "Patrick Dang" [ref=e1288]:
+                    - /url: /@patrickdang
+                - group [ref=e1289]:
+                  - generic [ref=e1290]: 60K views
+                  - generic [ref=e1291]: •
+                  - generic [ref=e1292]: 3 days ago
+            - button "More actions" [ref=e1295]
+        - generic [ref=e1307] [cursor=pointer]:
+          - img [ref=e1314]
+          - generic [ref=e1316]:
+            - generic [ref=e1317]:
+              - link "Free Online CRM" [ref=e1321]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CNbT7s5wTauyMNsL6qMwPyPe1wQyCxKyUhwGl3NOwthWwkB8QBCAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAdyv5J8DqAMEyAMKqgTOAU_QtZ3CuRTelarsAmLN9Mg_GfLXo52vLJG83mLKdTtjJhUt1DVZhqqqnmfYIVB2KGAROk8e-CNqOkPgl7lCWB0bVSz43vEAmRuX0euZq0GxeymHu173knNC8QJqCM9k8NdutDzKkHez5OwNLT9edVUDoVNMdL6ctDuK4-pKn_UN6Op11tqTLKUZy5MVAHMmECU_zmE6VBCp1AJ2znFn_OvcUQc2RrzGGsFWMyY4gw_UjY3Rd06peq7fgGKCgfjO00S-Fs3qUDb4_3vDx76uiAXQ0JTuVJIFCQgTaAF4rNeFK6AGboAHzNuqKpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjgn9-OnNOUA2ABmgkhaHR0cHM6Ly93d3cuaHVic3BvdC5jb20vY3JtL2UwMTBhsQnexsicnubWkMgJAMgJigKYCwG6Cz0IAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDBXZpYXRs0AsSogw5YhsKGWNvbS5odWJzcG90LkNSTUFwcFJlbGVhc2VqFQoTY29tLmh1YnNwb3QuYW5kcm9pZHgAiAEA0gwCEAHaDCYKCxCA_vGCmKfHvM0BEgIBAxoNGNDQlO5UIMSIn8W6BUABSgIQH5oNARKqDQJVU8gNAdINiAJodHRwczovL3d3dy5odWJzcG90LmNvbS9jcm0vZTAxMGE_dXRtX3NvdXJjZT1kZW1hbmRnZW4mdXRtX21lZGl1bT1wYWlkJnV0bV9jYW1wYWlnbj1DUk1fUG9ydGFsc19FTl9OQU1fTkFNX0RlbWFuZEdlbl9WYXJpb3VzX2dnMDExMF9jXzIyNzc5NjAzMDI0XyZ1dG1faWQ9ODAwMTIzMTU1NjMxJnV0bV9jb250ZW50PXtjb250ZW50fSZjcV9jbXA9MjI3Nzk2MDMwMjQmY3FfcGxhYz0mY3FfbmV0PSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI3Nzk2MDMwMjS4E____________wGwFALAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpFxUyhWGlrvFeuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYBCAAEgJVePD_BwE&num=4&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&sig=AOD64_3iSN8Rys8aiBsId8vcUhb0XvOFDA&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - link "HubSpot's Smart CRM software is built to help you grow better." [ref=e1324]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CNbT7s5wTauyMNsL6qMwPyPe1wQyCxKyUhwGl3NOwthWwkB8QBCAAYMnuno3spIAQggEXY2EtcHViLTYyMTk4MTE3NDcwNDkzNzGgAdyv5J8DqAMEyAMKqgTOAU_QtZ3CuRTelarsAmLN9Mg_GfLXo52vLJG83mLKdTtjJhUt1DVZhqqqnmfYIVB2KGAROk8e-CNqOkPgl7lCWB0bVSz43vEAmRuX0euZq0GxeymHu173knNC8QJqCM9k8NdutDzKkHez5OwNLT9edVUDoVNMdL6ctDuK4-pKn_UN6Op11tqTLKUZy5MVAHMmECU_zmE6VBCp1AJ2znFn_OvcUQc2RrzGGsFWMyY4gw_UjY3Rd06peq7fgGKCgfjO00S-Fs3qUDb4_3vDx76uiAXQ0JTuVJIFCQgTaAF4rNeFK6AGboAHzNuqKpAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAe-2bECqAerxRuoB7ehsQKoB9WpsQKoB961sQKoB-qxsQKoB763sQKoB5m1sQKoB4XBsQKoB-ulsQKoB8qpsQLSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFjgn9-OnNOUA2ABmgkhaHR0cHM6Ly93d3cuaHVic3BvdC5jb20vY3JtL2UwMTBhsQnexsicnubWkMgJAMgJigKYCwG6Cz0IAhAFGAQgCCgBMBlAAUgAWCVgAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBroDBXZpYXRs0AsSogw5YhsKGWNvbS5odWJzcG90LkNSTUFwcFJlbGVhc2VqFQoTY29tLmh1YnNwb3QuYW5kcm9pZHgAiAEA0gwCEAHaDCYKCxCA_vGCmKfHvM0BEgIBAxoNGNDQlO5UIMSIn8W6BUABSgIQH5oNARKqDQJVU8gNAdINiAJodHRwczovL3d3dy5odWJzcG90LmNvbS9jcm0vZTAxMGE_dXRtX3NvdXJjZT1kZW1hbmRnZW4mdXRtX21lZGl1bT1wYWlkJnV0bV9jYW1wYWlnbj1DUk1fUG9ydGFsc19FTl9OQU1fTkFNX0RlbWFuZEdlbl9WYXJpb3VzX2dnMDExMF9jXzIyNzc5NjAzMDI0XyZ1dG1faWQ9ODAwMTIzMTU1NjMxJnV0bV9jb250ZW50PXtjb250ZW50fSZjcV9jbXA9MjI3Nzk2MDMwMjQmY3FfcGxhYz0mY3FfbmV0PSZnYWRfc291cmNlPTImZ2FkX2NhbXBhaWduaWQ9MjI3Nzk2MDMwMjS4E____________wGwFALAFYGAgEDQFQHYFQGYFgHiFgIIAYAXAYoXFggDGAEgASgBMAE4AUABSAFQAVgBYAKgFwGpFxUyhWGlrvFeuhcGKAAwADgB0BgB8BgBwhkCCAE&ase=2&gclid=EAIaIQobChMIrLLfjpzTlAMVQj2KAx3Iey3IEAEYBCAAEgJVePD_BwE&num=4&cid=CAASqwHkaNrcdXC933OpvpBuu6quSXeK_-GXZlmv_IxZd0wKggZDmDJbKBHXkjUyfzzKWGmoxFLlwV9zkQiFahOHi6khhYXca9tnUIssNgQmLyEic5Nf66TD1un7VQKMpWFyt77t3c4J7wsQCt5jzZl1g-YjxWM7bLPMgXfpEK9cT9EcQV0LXnNXlPgmmGE8WffzwCHFgnvf-t6zS3o-RZflMN7JJkHmssFtV3VpXRo&sig=AOD64_3iSN8Rys8aiBsId8vcUhb0XvOFDA&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+              - generic [ref=e1325]:
+                - generic [ref=e1327]:
+                  - generic [ref=e1328]: Sponsored
+                  - text: ·
+                - generic [ref=e1329]: HubSpot
+            - button "My Ad Center" [ref=e1332]
+        - generic [ref=e1341] [cursor=pointer]:
+          - link [ref=e1342]:
+            - /url: /watch?v=lstCjVoCRmM&pp=0gcJCQYLAYcqIYzv
+            - generic [ref=e1349]: 25:06
+          - generic [ref=e1351]:
+            - button "Go to channel Dhruv Rathee" [ref=e1355]
+            - generic [ref=e1359]:
+              - heading "Inside Sri Lanka's Mysterious Jungle | That Hides 40 Unknown Species | Dhruv Rathee 25 minutes" [level=3] [ref=e1360]:
+                - link "Inside Sri Lanka's Mysterious Jungle | That Hides 40 Unknown Species | Dhruv Rathee 25 minutes" [ref=e1361]:
+                  - /url: /watch?v=lstCjVoCRmM&pp=0gcJCQYLAYcqIYzv
+                  - text: Inside Sri Lanka's Mysterious Jungle | That Hides 40 Unknown Species | Dhruv Rathee
+              - generic [ref=e1363]:
+                - group [ref=e1364]:
+                  - link "Dhruv Rathee" [ref=e1367]:
+                    - /url: /@dhruvrathee
+                    - text: Dhruv Rathee
+                    - img [ref=e1370]
+                - group [ref=e1371]:
+                  - generic [ref=e1372]: 6M views
+                  - generic [ref=e1373]: •
+                  - generic [ref=e1374]: 1 day ago
+            - button "More actions" [ref=e1377]
+        - generic [ref=e1386] [cursor=pointer]:
+          - link [ref=e1387]:
+            - /url: /watch?v=FLcrvMfHUJM&pp=ugUHEgVlbi1VUw%3D%3D
+            - generic [ref=e1394]: 35:45
+          - generic [ref=e1396]:
+            - button "Go to channel Species | Documenting AGI" [ref=e1400]
+            - generic [ref=e1404]:
+              - heading "MIT Explains the 12 Possible Endings for AI 35 minutes" [level=3] [ref=e1405]:
+                - link "MIT Explains the 12 Possible Endings for AI 35 minutes" [ref=e1406]:
+                  - /url: /watch?v=FLcrvMfHUJM&pp=ugUHEgVlbi1VUw%3D%3D
+                  - text: MIT Explains the 12 Possible Endings for AI
+              - generic [ref=e1408]:
+                - group [ref=e1409]:
+                  - link "Species | Documenting AGI" [ref=e1412]:
+                    - /url: /@AISpecies
+                - group [ref=e1413]:
+                  - generic [ref=e1414]: 4M views
+                  - generic [ref=e1415]: •
+                  - generic [ref=e1416]: 1 month ago
+            - button "More actions" [ref=e1419]
+        - generic [ref=e1428] [cursor=pointer]:
+          - link [ref=e1429]:
+            - /url: /watch?v=CoFjr3pgjCg
+            - generic [ref=e1436]: 17:23
+          - generic [ref=e1438]:
+            - button "Go to channel Key & Peele" [ref=e1442]
+            - generic [ref=e1446]:
+              - heading "All-Time Most Watched Sketches - Key & Peele 17 minutes" [level=3] [ref=e1447]:
+                - link "All-Time Most Watched Sketches - Key & Peele 17 minutes" [ref=e1448]:
+                  - /url: /watch?v=CoFjr3pgjCg
+                  - text: All-Time Most Watched Sketches - Key & Peele
+              - generic [ref=e1450]:
+                - group [ref=e1451]:
+                  - link "Key & Peele" [ref=e1454]:
+                    - /url: /@KeyAndPeele
+                - group [ref=e1455]:
+                  - generic [ref=e1456]: 18M views
+                  - generic [ref=e1457]: •
+                  - generic [ref=e1458]: 3 years ago
+            - button "More actions" [ref=e1461]
+        - generic [ref=e1470] [cursor=pointer]:
+          - link [ref=e1471]:
+            - /url: /watch?v=96jN2OCOfLs&pp=ugUEEgJlbg%3D%3D
+            - generic [ref=e1478]: 29:49
+          - generic [ref=e1480]:
+            - button "Go to channel Sequoia Capital" [ref=e1484]
+            - generic [ref=e1488]:
+              - 'heading "Andrej Karpathy: From Vibe Coding to Agentic Engineering 29 minutes" [level=3] [ref=e1489]':
+                - 'link "Andrej Karpathy: From Vibe Coding to Agentic Engineering 29 minutes" [ref=e1490]':
+                  - /url: /watch?v=96jN2OCOfLs&pp=ugUEEgJlbg%3D%3D
+                  - text: "Andrej Karpathy: From Vibe Coding to Agentic Engineering"
+              - generic [ref=e1492]:
+                - group [ref=e1493]:
+                  - link "Sequoia Capital" [ref=e1496]:
+                    - /url: /@sequoiacapital
+                - group [ref=e1497]:
+                  - generic [ref=e1498]: 1M views
+                  - generic [ref=e1499]: •
+                  - generic [ref=e1500]: 3 weeks ago
+            - button "More actions" [ref=e1503]
+        - generic [ref=e1512] [cursor=pointer]:
+          - link [ref=e1513]:
+            - /url: /watch?v=unteoT9hT_c&pp=ugUHEgVlbi1VUw%3D%3D
+            - generic [ref=e1520]: 20:54
+          - generic [ref=e1522]:
+            - button "Go to channel Corpus Christi NEPA" [ref=e1526]
+            - generic [ref=e1530]:
+              - heading "Pentecost Sunday 20 minutes" [level=3] [ref=e1531]:
+                - link "Pentecost Sunday 20 minutes" [ref=e1532]:
+                  - /url: /watch?v=unteoT9hT_c&pp=ugUHEgVlbi1VUw%3D%3D
+                  - text: Pentecost Sunday
+              - generic [ref=e1534]:
+                - group [ref=e1535]:
+                  - link "Corpus Christi NEPA" [ref=e1538]:
+                    - /url: /@corpuschristinepa8968
+                - group [ref=e1539]:
+                  - generic [ref=e1540]: 709 views
+                  - generic [ref=e1541]: •
+                  - generic [ref=e1542]: 1 day ago
+            - button "More actions" [ref=e1545]
+        - generic [ref=e1554] [cursor=pointer]:
+          - link [ref=e1555]:
+            - /url: /watch?v=P5JMLIkaxak&pp=ugUEEgJlbg%3D%3D
+            - generic [ref=e1562]: 38:49
+          - generic [ref=e1564]:
+            - button "Go to channel WWE" [ref=e1568]
+            - generic [ref=e1572]:
+              - 'heading "FULL MATCH: John Cena vs. AJ Styles: Crown Jewel 2025 38 minutes" [level=3] [ref=e1573]':
+                - 'link "FULL MATCH: John Cena vs. AJ Styles: Crown Jewel 2025 38 minutes" [ref=e1574]':
+                  - /url: /watch?v=P5JMLIkaxak&pp=ugUEEgJlbg%3D%3D
+                  - text: "FULL MATCH: John Cena vs. AJ Styles: Crown Jewel 2025"
+              - generic [ref=e1576]:
+                - group [ref=e1577]:
+                  - link "WWE" [ref=e1580]:
+                    - /url: /@WWE
+                    - text: WWE
+                    - img [ref=e1583]
+                - group [ref=e1584]:
+                  - generic [ref=e1585]: 4M views
+                  - generic [ref=e1586]: •
+                  - generic [ref=e1587]: 5 months ago
+            - button "More actions" [ref=e1590]
+        - generic [ref=e1599] [cursor=pointer]:
+          - link [ref=e1600]:
+            - /url: /watch?v=SKuezL8z6-o&pp=ugUHEgVlbi1VU9IHCQkGCwGHKiGM7w%3D%3D
+            - generic [ref=e1607]: 19:51
+          - generic [ref=e1609]:
+            - button "Go to channel Clip Bujang" [ref=e1613]
+            - generic [ref=e1617]:
+              - heading "PASCOL WAS ANGER WHEN HIS GUARDIAN CHECK DIDN'T WORK!! EVERYONE ASKED ESLI TO CHECK THE GUARDIAN ... 19 minutes" [level=3] [ref=e1618]:
+                - link "PASCOL WAS ANGER WHEN HIS GUARDIAN CHECK DIDN'T WORK!! EVERYONE ASKED ESLI TO CHECK THE GUARDIAN ... 19 minutes" [ref=e1619]:
+                  - /url: /watch?v=SKuezL8z6-o&pp=ugUHEgVlbi1VU9IHCQkGCwGHKiGM7w%3D%3D
+                  - text: PASCOL WAS ANGER WHEN HIS GUARDIAN CHECK DIDN'T WORK!! EVERYONE ASKED ESLI TO CHECK THE GUARDIAN ...
+              - generic [ref=e1621]:
+                - group [ref=e1622]:
+                  - link "Clip Bujang" [ref=e1625]:
+                    - /url: /@clipbujang
+                - group [ref=e1626]:
+                  - generic [ref=e1627]: 56K views
+                  - generic [ref=e1628]: •
+                  - generic [ref=e1629]: 6 months ago
+                - group [ref=e1630]:
+                  - generic [ref=e1635]: Auto-dubbed
+            - button "More actions" [ref=e1638]
